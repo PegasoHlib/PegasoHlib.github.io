@@ -1,11 +1,11 @@
 {
-    "versionCode":  3700,
-    "versionName":  "0.37.0",
+    "versionCode":  3701,
+    "versionName":  "0.37.1",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "a4006ae6093178f2188a7e9c48108a62dc4a292968c78cd986c6f953bfbde065",
-    "size":  308197476,
+    "sha256":  "ab78cd7ec941ba6fdc3a7d424936a5a4498e0f172d13b0c1602c089e386dcdec",
+    "size":  308200753,
     "notes":  {
-                  "uk":  "Спокійніша мапа: земля не іскрить у русі, гори й тіні не перемикаються клаптями, гавані мають справжній розмір і зникають із відстанню, чіткі назви країн",
-                  "en":  "A steadier map: the land no longer sparkles while moving, hills and shadows do not switch in patches, harbours have one true size and shrink away with distance, crisp country names"
+                  "uk":  "Дерева більше не міняються під час руху камери, гори чіткі до країв екрана на середніх висотах",
+                  "en":  "Trees no longer change while the camera moves, hills stay sharp to the screen\u0027s edges at middle heights"
               }
 }
