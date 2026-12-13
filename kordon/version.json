@@ -1,11 +1,11 @@
 {
-    "versionCode":  3702,
-    "versionName":  "0.37.2",
+    "versionCode":  3703,
+    "versionName":  "0.37.3",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "0393c06fbd6869226bbd1084debdd4f6a6a5a9ee8945044c353fab6d9d55ffdd",
-    "size":  308201357,
+    "sha256":  "c1b7f832595489fdac4e755bb77768c96f7e9d8d6840bdd1210ad4b16307400f",
+    "size":  308203461,
     "notes":  {
-                  "uk":  "Спокійніший далекий глобус: гори й лінії в морі не блимають; у «Звіті» тепер є налаштування графіки",
-                  "en":  "A calmer far globe: mountains and sea lines no longer twinkle; the report now lists the graphics settings"
+                  "uk":  "Менше мерехтіння: рівні межі лісів замість дрібних острівців біля гір, спокійніші дерева здалеку, м\u0027якші лісові плями та пунктири меж.",
+                  "en":  "Less flicker: smooth forest edges instead of small islands by the mountains, calmer trees from afar, softer wood patches and border dashes."
               }
 }
