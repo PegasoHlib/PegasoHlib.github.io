@@ -1,11 +1,11 @@
 {
-    "versionCode":  3703,
-    "versionName":  "0.37.3",
+    "versionCode":  3704,
+    "versionName":  "0.37.4",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "c1b7f832595489fdac4e755bb77768c96f7e9d8d6840bdd1210ad4b16307400f",
-    "size":  308203461,
+    "sha256":  "0e52c048e926ab2afdb4ed15f1b7cd4a0ee71d53ca7c3cdd086fbaf755db36ac",
+    "size":  308206249,
     "notes":  {
-                  "uk":  "Менше мерехтіння: рівні межі лісів замість дрібних острівців біля гір, спокійніші дерева здалеку, м\u0027якші лісові плями та пунктири меж.",
-                  "en":  "Less flicker: smooth forest edges instead of small islands by the mountains, calmer trees from afar, softer wood patches and border dashes."
+                  "uk":  "Земля далеко від Європи (Японія, Америка, Аляска) більше не змазана смугами й мерехтить менше; рівніша штриховка нічийних земель і сніг здалеку.",
+                  "en":  "The ground far from Europe (Japan, the Americas, Alaska) is no longer smeared into streaks and flickers less; evener strokes on unclaimed land and snow from afar."
               }
 }
