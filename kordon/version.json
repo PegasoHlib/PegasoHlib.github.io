@@ -1,11 +1,11 @@
 {
-    "versionCode":  3800,
-    "versionName":  "0.38.0",
+    "versionCode":  3801,
+    "versionName":  "0.38.1",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "e0a9745ac01108f0ecf29dfdd8da07f243ec0c7a7e05fd0721dc5ba122a63129",
-    "size":  338698984,
+    "sha256":  "3972d6c250292a8b070aa8c921bfcd67b245c6bd994e80aa3f6931c9ae0fce8c",
+    "size":  342261452,
     "notes":  {
-                  "uk":  "Міста на мапі: готові 3D-моделі за епохою, краєм і розміром. Місто має один справжній розмір — зменшується з віддаленням і зникає. У бронзовій добі стоять відомі міста тих часів.",
-                  "en":  "Cities on the map: ready 3D models by age, land and size. A city is one true size — it shrinks with the distance and disappears. The Bronze Age shows the known cities of its time."
+                  "uk":  "Міста більше не іскрять на середній відстані; великі країни на карті світу не мерехтять — рельєф здалеку став спокійнішим.",
+                  "en":  "Cities no longer sparkle from middle distances; big countries on the world map no longer flicker — the far relief is calmer."
               }
 }
