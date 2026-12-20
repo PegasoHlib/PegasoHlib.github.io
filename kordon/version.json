@@ -1,11 +1,11 @@
 {
-    "versionCode":  4600,
-    "versionName":  "0.46.0",
+    "versionCode":  4700,
+    "versionName":  "0.47.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "83ba28adae56f6af44cd8bd00cc2be297fffa7e5535bd19840e344a37f15d4ca",
-    "size":  345170851,
+    "sha256":  "ccf6d28e0b54eb43c4d11b11d6fb18571739dbc029fe806e168ec86e1168e340",
+    "size":  345813332,
     "notes":  {
-                  "uk":  "Міста сучасного світу мають справжні розміри й обриси: Київ уздовж Дніпра, Токіо навколо затоки. Місто належить одній країні: Рим — це місто Італії, Ватикан — окреме містечко. Картки міста, провінції й країни з плитками. Нові торгові шляхи на мапі. Виправлено помилки.",
-                  "en":  "Cities of the modern world have their real size and outline: Kyiv along the Dnipro, Tokyo round its bay. A city belongs to one country: Rome is Italy\u0027s city, the Vatican a small town of its own. Cards of a city, a province and a country show tiles. New trade ways on the map. Faults mended."
+                  "uk":  "Міста виглядають по-новому: здалеку місто намальоване на землі за справжнім обрисом, зблизька з нього виростають будинки, без шестикутників і сірих плиток. Вибране місто обведене золотим. Гавр більше не стоїть у морі. Ліс не іскрить: листяні дерева мають суцільні крони.",
+                  "en":  "Cities look new: from afar a city is painted on the land by its real outline, close up its houses rise out of it, with no hexagons or grey plates. The picked city is outlined in gold. Le Havre no longer stands in the sea. Woods no longer sparkle: broadleaf trees have solid crowns."
               }
 }
