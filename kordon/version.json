@@ -1,11 +1,11 @@
 {
-    "versionCode":  3801,
-    "versionName":  "0.38.1",
+    "versionCode":  3900,
+    "versionName":  "0.39.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "3972d6c250292a8b070aa8c921bfcd67b245c6bd994e80aa3f6931c9ae0fce8c",
-    "size":  342261452,
+    "sha256":  "c34857d04aeee828390b31c02fcef1fdfe541c4e126e2f12e543fa19205ec365",
+    "size":  342464101,
     "notes":  {
-                  "uk":  "Міста більше не іскрять на середній відстані; великі країни на карті світу не мерехтять — рельєф здалеку став спокійнішим.",
-                  "en":  "Cities no longer sparkle from middle distances; big countries on the world map no longer flicker — the far relief is calmer."
+                  "uk":  "Назви міст на мапі та картка міста за дотиком. У містах більше не ростуть дерева. Великі міста тепер одне місто, а не кілька поруч.",
+                  "en":  "City names on the map and a city card on a tap. Trees no longer grow inside cities. A great city is now one city, not several side by side."
               }
 }
