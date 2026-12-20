@@ -1,11 +1,11 @@
 {
-    "versionCode":  4200,
-    "versionName":  "0.42.0",
+    "versionCode":  4400,
+    "versionName":  "0.44.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "03c68a97df4a25a0484e27efb77941f98e987fa8d7d65911de5975fa62e888f0",
-    "size":  342526396,
+    "sha256":  "ccc350b60e3203d7e5581b5a08d9ab47fa89b6d3681c37453fa7573488a35437",
+    "size":  344713910,
     "notes":  {
-                  "uk":  "Торгівля між містами: у картці міста — дохід від торгівлі й партнери, на мапі — шляхи торгівлі обраного міста. Закон «Мита» в картці країни. Порт тепер заробляє справжньою торгівлею; війна й блокада її рвуть.",
-                  "en":  "Trade between cities: a city\u0027s card shows what its trade pays and its partners, and the map shows the trade ways of the picked city. A tariffs law on your country\u0027s card. A port now earns by real trade; war and blockade cut it."
+                  "uk":  "Будівлі міста: зерносховище, ринок, фортеця — кнопка «Будівлі» в картці провінції, моделі на мапі поруч із містом. Дороги: похід 12 км на день бездоріжжям, 20 дорогами, 26 магістраллю; бюджет доріг у картці країни; магістраль ведеш пальцем своєю землею.",
+                  "en":  "City buildings: granary, market, fortress — the «Buildings» button on a province\u0027s card, models beside the city on the map. Roads: march 12 km a day off road, 20 on roads, 26 along a highway; a road budget on your country\u0027s card; draw a highway over your own land with a finger."
               }
 }
