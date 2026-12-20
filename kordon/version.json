@@ -1,11 +1,11 @@
 {
-    "versionCode":  4400,
-    "versionName":  "0.44.0",
+    "versionCode":  4500,
+    "versionName":  "0.45.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "ccc350b60e3203d7e5581b5a08d9ab47fa89b6d3681c37453fa7573488a35437",
-    "size":  344713910,
+    "sha256":  "b200ef90d5d5fbc9144ecce838190d517fb345be011c7dae0fe22a09555ce1a1",
+    "size":  344730782,
     "notes":  {
-                  "uk":  "Будівлі міста: зерносховище, ринок, фортеця — кнопка «Будівлі» в картці провінції, моделі на мапі поруч із містом. Дороги: похід 12 км на день бездоріжжям, 20 дорогами, 26 магістраллю; бюджет доріг у картці країни; магістраль ведеш пальцем своєю землею.",
-                  "en":  "City buildings: granary, market, fortress — the «Buildings» button on a province\u0027s card, models beside the city on the map. Roads: march 12 km a day off road, 20 on roads, 26 along a highway; a road budget on your country\u0027s card; draw a highway over your own land with a finger."
+                  "uk":  "Пори року: мороз, розпутиця й мусон сповільнюють похід, узимку річки під кригою; пору року видно біля дати. Погода: неврожай і голод. Епідемії: ідуть торгівлею, сусідами й арміями; кнопка «Карантин» у картці провінції.",
+                  "en":  "Seasons: frost, mud and monsoon slow a march, rivers freeze in winter; the season is shown beside the date. Weather: failed harvests and famine. Epidemics travel by trade, neighbours and armies; a «Quarantine» button on a province\u0027s card."
               }
 }
