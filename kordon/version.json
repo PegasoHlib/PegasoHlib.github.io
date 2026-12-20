@@ -1,11 +1,11 @@
 {
-    "versionCode":  4500,
-    "versionName":  "0.45.0",
+    "versionCode":  4600,
+    "versionName":  "0.46.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "b200ef90d5d5fbc9144ecce838190d517fb345be011c7dae0fe22a09555ce1a1",
-    "size":  344730782,
+    "sha256":  "83ba28adae56f6af44cd8bd00cc2be297fffa7e5535bd19840e344a37f15d4ca",
+    "size":  345170851,
     "notes":  {
-                  "uk":  "Пори року: мороз, розпутиця й мусон сповільнюють похід, узимку річки під кригою; пору року видно біля дати. Погода: неврожай і голод. Епідемії: ідуть торгівлею, сусідами й арміями; кнопка «Карантин» у картці провінції.",
-                  "en":  "Seasons: frost, mud and monsoon slow a march, rivers freeze in winter; the season is shown beside the date. Weather: failed harvests and famine. Epidemics travel by trade, neighbours and armies; a «Quarantine» button on a province\u0027s card."
+                  "uk":  "Міста сучасного світу мають справжні розміри й обриси: Київ уздовж Дніпра, Токіо навколо затоки. Місто належить одній країні: Рим — це місто Італії, Ватикан — окреме містечко. Картки міста, провінції й країни з плитками. Нові торгові шляхи на мапі. Виправлено помилки.",
+                  "en":  "Cities of the modern world have their real size and outline: Kyiv along the Dnipro, Tokyo round its bay. A city belongs to one country: Rome is Italy\u0027s city, the Vatican a small town of its own. Cards of a city, a province and a country show tiles. New trade ways on the map. Faults mended."
               }
 }
