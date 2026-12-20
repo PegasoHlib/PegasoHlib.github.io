@@ -1,11 +1,11 @@
 {
-    "versionCode":  3902,
-    "versionName":  "0.39.2",
+    "versionCode":  4000,
+    "versionName":  "0.40.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "583399ae42c67bd4db2ad74867d9ea4cf2f998f45e40ccf210eb76bb26bf8909",
-    "size":  342481005,
+    "sha256":  "e244e88e46ec53858480b3b5f7f0dcd37287ef1ac04112fba8be6904a31d2974",
+    "size":  342491473,
     "notes":  {
-                  "uk":  "Річка тепер тече крізь місто: квартали стоять на обох берегах (Будапешт, Каїр, Київ). Містечка й порти — на березі, як і раніше.",
-                  "en":  "A river now runs through a city: its quarters stand on both banks (Budapest, Cairo, Kyiv). Towns and ports stay on the bank and the shore, as before."
+                  "uk":  "Запас їжі й облоги міст: місто в облозі з\u0027їдає запас і здається без руйнувань, порт підвозить їжу. Через 10 днів облоги можна штурмувати — ціну у воїнах видно наперед, узяте штурмом місто розорене.",
+                  "en":  "Food stores and sieges of cities: a besieged city eats its store and gives itself up unharmed, a port brings it food. After 10 days of siege you may storm — the price in soldiers is shown beforehand, a stormed city is ravaged."
               }
 }
