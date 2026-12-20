@@ -1,11 +1,11 @@
 {
-    "versionCode":  3900,
-    "versionName":  "0.39.0",
+    "versionCode":  3901,
+    "versionName":  "0.39.1",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "c34857d04aeee828390b31c02fcef1fdfe541c4e126e2f12e543fa19205ec365",
-    "size":  342464101,
+    "sha256":  "4ea3ed5824ca434871b99bce53fb24e443aa16b9a420827bb3ffa5fa700d9654",
+    "size":  342478941,
     "notes":  {
-                  "uk":  "Назви міст на мапі та картка міста за дотиком. У містах більше не ростуть дерева. Великі міста тепер одне місто, а не кілька поруч.",
-                  "en":  "City names on the map and a city card on a tap. Trees no longer grow inside cities. A great city is now one city, not several side by side."
+                  "uk":  "Міста стоять біля води: на березі річки чи моря, порт — на набережній. Вибране місто видно на мапі: золоте кільце й назва на плашці, столиця із зіркою. Річки з висоти з\u0027являються плавно, без миготіння.",
+                  "en":  "Cities stand by the water: on a river bank or the shore, the harbour on the waterfront. A picked city shows on the map: a gold ring and its name on a plate, a capital with a star. Rivers come in smoothly from afar, without flicker."
               }
 }
