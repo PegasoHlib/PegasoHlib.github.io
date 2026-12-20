@@ -1,11 +1,11 @@
 {
-    "versionCode":  4001,
-    "versionName":  "0.40.1",
+    "versionCode":  4100,
+    "versionName":  "0.41.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "37ea494049d51c05e09574a282c21a9b88a1dd4038c7b82edb14f57b1bd9a3ed",
-    "size":  342493361,
+    "sha256":  "e4edc5ab4b9e93feafb90bd6a3c03817e0666e8038bb66da7f5320596815306a",
+    "size":  342500777,
     "notes":  {
-                  "uk":  "Облоги за планом гри: запас міста 3–6 місяців; відкритий порт годує місто, доки його не заблоковано; для облоги треба військо не менше 1% людей міста; штурм дає здобич.",
-                  "en":  "Sieges by the game\u0027s plan: a city\u0027s store is 3–6 months; an open port feeds the city until it is blockaded; a siege needs soldiers of at least 1% of the city\u0027s people; a storm brings loot."
+                  "uk":  "Люди йдуть у міста: частина приросту сіл переходить у міста, у картці міста — «Прийшло із сіл». Податки сповільнюють і ріст людей. Колонізація — до 120 км від своєї землі. Під час війни не можна перекроювати провінції біля ворожих армій.",
+                  "en":  "People move into cities: part of the countryside\u0027s growth goes to the cities, and a city\u0027s card shows how many came. Taxes slow the growth of people too. Settling reaches 120 km from your land. In war, provinces near enemy armies are not redrawn."
               }
 }
