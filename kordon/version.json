@@ -1,11 +1,11 @@
 {
-    "versionCode":  4000,
-    "versionName":  "0.40.0",
+    "versionCode":  4001,
+    "versionName":  "0.40.1",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "e244e88e46ec53858480b3b5f7f0dcd37287ef1ac04112fba8be6904a31d2974",
-    "size":  342491473,
+    "sha256":  "37ea494049d51c05e09574a282c21a9b88a1dd4038c7b82edb14f57b1bd9a3ed",
+    "size":  342493361,
     "notes":  {
-                  "uk":  "Запас їжі й облоги міст: місто в облозі з\u0027їдає запас і здається без руйнувань, порт підвозить їжу. Через 10 днів облоги можна штурмувати — ціну у воїнах видно наперед, узяте штурмом місто розорене.",
-                  "en":  "Food stores and sieges of cities: a besieged city eats its store and gives itself up unharmed, a port brings it food. After 10 days of siege you may storm — the price in soldiers is shown beforehand, a stormed city is ravaged."
+                  "uk":  "Облоги за планом гри: запас міста 3–6 місяців; відкритий порт годує місто, доки його не заблоковано; для облоги треба військо не менше 1% людей міста; штурм дає здобич.",
+                  "en":  "Sieges by the game\u0027s plan: a city\u0027s store is 3–6 months; an open port feeds the city until it is blockaded; a siege needs soldiers of at least 1% of the city\u0027s people; a storm brings loot."
               }
 }
