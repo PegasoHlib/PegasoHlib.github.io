@@ -1,11 +1,11 @@
 {
-    "versionCode":  4900,
-    "versionName":  "0.49.0",
+    "versionCode":  5000,
+    "versionName":  "0.50.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "d77066a5ee5728de25694ce0156211ffc183a0cbd8118356c4defe44063edcfc",
-    "size":  347159629,
+    "sha256":  "5c3b6fd3830578544b732ac8d5cc3c4ef4e855ad3b881dd6fbd7a80ac758506a",
+    "size":  347464677,
     "notes":  {
-                  "uk":  "Справжнє населення міст: Токіо 9,7 млн, Париж 2,1 млн, а передмістя показані окремо. Сусідні міста тепер на мапі, порожнечі біля Токіо й Парижа немає. Столиці стоять у своїх регіонах. Здалеку кордони на горах більше не з\u0027їжджають, ліси з висоти не мерехтять другим шаром. У бронзовій добі міста видно здалеку. Нове населення повністю видно в новій грі.",
-                  "en":  "Real city populations: Tokyo 9.7 million, Paris 2.1 million, with suburbs shown apart. Neighbouring towns are on the map, no more empty land by Tokyo and Paris. Capitals stand in their own regions. From afar borders on mountains no longer slide, and forests no longer flicker with a second layer. Bronze Age cities show from afar. Start a new game to see the new populations in full."
+                  "uk":  "Кожне місто тепер окреме: своя назва, картка, люди й будинки. Ватикан, Монако й малі острівні країни мають справжній розмір. Гори з висоти 2000 км і Єгипет із 200 км мерехтять значно менше. Міста більше не стоять у воді. Картка провінції показує, скільки людей живе в містах. У бронзовій добі міста видно здалеку, поселень стало 156 замість 71 (нові видно в новій грі).",
+                  "en":  "Every town is its own now: name, card, people and houses. The Vatican, Monaco and the small island countries have their real size. Mountains from 2000 km and Egypt from 200 km flicker much less. Towns no longer stand in water. A province\u0027s card shows how many of its people live in cities. Bronze Age cities show from afar, and there are 156 settlements instead of 71 (start a new game to see the new ones)."
               }
 }
