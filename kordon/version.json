@@ -1,11 +1,11 @@
 {
-    "versionCode":  4700,
-    "versionName":  "0.47.0",
+    "versionCode":  4800,
+    "versionName":  "0.48.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "ccf6d28e0b54eb43c4d11b11d6fb18571739dbc029fe806e168ec86e1168e340",
-    "size":  345813332,
+    "sha256":  "06325d9d79792862995cb354e3e2c3e1e3e2bf2e795cb90f13ff7162d8ca6593",
+    "size":  345896441,
     "notes":  {
-                  "uk":  "Міста виглядають по-новому: здалеку місто намальоване на землі за справжнім обрисом, зблизька з нього виростають будинки, без шестикутників і сірих плиток. Вибране місто обведене золотим. Гавр більше не стоїть у морі. Ліс не іскрить: листяні дерева мають суцільні крони.",
-                  "en":  "Cities look new: from afar a city is painted on the land by its real outline, close up its houses rise out of it, with no hexagons or grey plates. The picked city is outlined in gold. Le Havre no longer stands in the sea. Woods no longer sparkle: broadleaf trees have solid crowns."
+                  "uk":  "Міста тепер частина своєї провінції: фарбуються разом із нею, не заходять за межу провінції чи кордон країни, а зрослі міста (Токіо і Йокогама) стоять окремо. Будинки стоять рівно на забудові, круглих міст більше немає, розмір малих міст залежить від кількості людей. Другий дотик по місту вибирає провінцію під ним. Земля з висоти мерехтить менше. Нові міста повністю видно в новій грі.",
+                  "en":  "Cities are now part of their province: tinted with it, never crossing a province\u0027s or a country\u0027s border, and cities grown together (Tokyo and Yokohama) stand apart. Houses stand exactly on the built-up land, there are no round cities any more, and a small city\u0027s size follows its people. A second tap on a city picks the province under it. The land flickers less from above. Start a new game to see the new cities in full."
               }
 }
