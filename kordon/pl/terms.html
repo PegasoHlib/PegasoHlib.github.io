@@ -31,6 +31,7 @@
 <link rel="alternate" hreflang="pl" href="https://pegasohlib.com/kordon/pl/terms.html">
 <link rel="alternate" hreflang="cs" href="https://pegasohlib.com/kordon/cs/terms.html">
 <link rel="alternate" hreflang="sk" href="https://pegasohlib.com/kordon/sk/terms.html">
+<link rel="alternate" hreflang="ro" href="https://pegasohlib.com/kordon/ro/terms.html">
 <link rel="alternate" hreflang="da" href="https://pegasohlib.com/kordon/da/terms.html">
 <link rel="alternate" hreflang="sv" href="https://pegasohlib.com/kordon/sv/terms.html">
 <link rel="alternate" hreflang="tr" href="https://pegasohlib.com/kordon/tr/terms.html">
@@ -44,7 +45,9 @@
 <link rel="alternate" hreflang="ko" href="https://pegasohlib.com/kordon/ko/terms.html">
 <link rel="alternate" hreflang="ja" href="https://pegasohlib.com/kordon/ja/terms.html">
 <link rel="alternate" hreflang="kk" href="https://pegasohlib.com/kordon/kk/terms.html">
+<link rel="alternate" hreflang="ky" href="https://pegasohlib.com/kordon/ky/terms.html">
 <link rel="alternate" hreflang="be" href="https://pegasohlib.com/kordon/be/terms.html">
+<link rel="alternate" hreflang="bg" href="https://pegasohlib.com/kordon/bg/terms.html">
 <link rel="alternate" hreflang="ru" href="https://pegasohlib.com/kordon/ru/terms.html">
 <link rel="alternate" hreflang="x-default" href="https://pegasohlib.com/kordon/terms.html">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
@@ -70,6 +73,7 @@ h2.eyebrow{font-family:inherit}
 :root:lang(ar) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",sans-serif;line-height:1.45}
 :root:lang(ar) *{letter-spacing:0!important}
 :root:is(:lang(hi),:lang(zh),:lang(ar)) :is(h1,h2,h3){hyphens:manual}
+:root:is(:lang(kk),:lang(ky)) :is(h2.display,.app+h1,h1.ext){font-family:Onest,system-ui,sans-serif}
 [dir=rtl] .ic.flip{transform:scaleX(-1)}
 [dir=rtl] .ic.flip.down{transform:rotate(90deg)}
 [dir=rtl] .langdoc a[href^="mailto:"],[dir=rtl] .langdoc code,[dir=rtl] .ver,[dir=rtl] footer a[href^="mailto:"],[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}
@@ -114,8 +118,8 @@ tbody th{font-weight:600;color:var(--ink);width:38%}
 td{color:var(--ink2)}
 td:last-child{font-weight:600;color:var(--ink)}
 .perms{margin:10px 0 0;display:grid;gap:8px}
-.perms div{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:4px 14px;background:var(--surface2);border-radius:14px;padding:10px 14px}
-.perms dt{font-weight:700}
+.perms div{display:grid;grid-template-columns:minmax(min(150px,45%),34%) minmax(0,1fr);gap:4px 14px;background:var(--surface2);border-radius:14px;padding:10px 14px}
+.perms dt{font-weight:700;min-width:0;overflow-wrap:anywhere}
 .perms dd{margin:0;color:var(--ink2)}
 @media (max-width:620px){
   .card{padding:16px;border-radius:20px}
@@ -146,7 +150,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   <a class="home" href="../pl/"><img src="../logo.png?v=50aab45a" alt="" width="32" height="32"><span>KORDON</span></a>
   
   <label class="lang"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg><span class="sr" id="langlabel">Język</span>
-    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/kordon/terms.html">English</option><option value="uk" lang="uk" data-url="/kordon/uk/terms.html">Українська</option><option value="es" lang="es" data-url="/kordon/es/terms.html">Español</option><option value="pt" lang="pt" data-url="/kordon/pt/terms.html">Português</option><option value="pt-BR" lang="pt-BR" data-url="/kordon/pt-BR/terms.html">Português (Brasil)</option><option value="fr" lang="fr" data-url="/kordon/fr/terms.html">Français</option><option value="de" lang="de" data-url="/kordon/de/terms.html">Deutsch</option><option value="nl" lang="nl" data-url="/kordon/nl/terms.html">Nederlands</option><option value="it" lang="it" data-url="/kordon/it/terms.html">Italiano</option><option value="pl" lang="pl" data-url="/kordon/pl/terms.html" selected>Polski</option><option value="cs" lang="cs" data-url="/kordon/cs/terms.html">Čeština</option><option value="sk" lang="sk" data-url="/kordon/sk/terms.html">Slovenčina</option><option value="da" lang="da" data-url="/kordon/da/terms.html">Dansk</option><option value="sv" lang="sv" data-url="/kordon/sv/terms.html">Svenska</option><option value="tr" lang="tr" data-url="/kordon/tr/terms.html">Türkçe</option><option value="ar" lang="ar" data-url="/kordon/ar/terms.html">العربية</option><option value="hi" lang="hi" data-url="/kordon/hi/terms.html">हिन्दी</option><option value="id" lang="id" data-url="/kordon/id/terms.html">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/kordon/vi/terms.html">Tiếng Việt</option><option value="th" lang="th" data-url="/kordon/th/terms.html">ไทย</option><option value="zh" lang="zh" data-url="/kordon/zh/terms.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/kordon/zh-Hant/terms.html">繁體中文</option><option value="ko" lang="ko" data-url="/kordon/ko/terms.html">한국어</option><option value="ja" lang="ja" data-url="/kordon/ja/terms.html">日本語</option><option value="kk" lang="kk" data-url="/kordon/kk/terms.html">Қазақша</option><option value="be" lang="be" data-url="/kordon/be/terms.html">Беларуская</option><option value="ru" lang="ru" data-url="/kordon/ru/terms.html">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/kordon/terms.html">English</option><option value="uk" lang="uk" data-url="/kordon/uk/terms.html">Українська</option><option value="es" lang="es" data-url="/kordon/es/terms.html">Español</option><option value="pt" lang="pt" data-url="/kordon/pt/terms.html">Português</option><option value="pt-BR" lang="pt-BR" data-url="/kordon/pt-BR/terms.html">Português (Brasil)</option><option value="fr" lang="fr" data-url="/kordon/fr/terms.html">Français</option><option value="de" lang="de" data-url="/kordon/de/terms.html">Deutsch</option><option value="nl" lang="nl" data-url="/kordon/nl/terms.html">Nederlands</option><option value="it" lang="it" data-url="/kordon/it/terms.html">Italiano</option><option value="pl" lang="pl" data-url="/kordon/pl/terms.html" selected>Polski</option><option value="cs" lang="cs" data-url="/kordon/cs/terms.html">Čeština</option><option value="sk" lang="sk" data-url="/kordon/sk/terms.html">Slovenčina</option><option value="ro" lang="ro" data-url="/kordon/ro/terms.html">Română</option><option value="da" lang="da" data-url="/kordon/da/terms.html">Dansk</option><option value="sv" lang="sv" data-url="/kordon/sv/terms.html">Svenska</option><option value="tr" lang="tr" data-url="/kordon/tr/terms.html">Türkçe</option><option value="ar" lang="ar" data-url="/kordon/ar/terms.html">العربية</option><option value="hi" lang="hi" data-url="/kordon/hi/terms.html">हिन्दी</option><option value="id" lang="id" data-url="/kordon/id/terms.html">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/kordon/vi/terms.html">Tiếng Việt</option><option value="th" lang="th" data-url="/kordon/th/terms.html">ไทย</option><option value="zh" lang="zh" data-url="/kordon/zh/terms.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/kordon/zh-Hant/terms.html">繁體中文</option><option value="ko" lang="ko" data-url="/kordon/ko/terms.html">한국어</option><option value="ja" lang="ja" data-url="/kordon/ja/terms.html">日本語</option><option value="kk" lang="kk" data-url="/kordon/kk/terms.html">Қазақша</option><option value="ky" lang="ky" data-url="/kordon/ky/terms.html">Кыргызча</option><option value="be" lang="be" data-url="/kordon/be/terms.html">Беларуская</option><option value="bg" lang="bg" data-url="/kordon/bg/terms.html">Български</option><option value="ru" lang="ru" data-url="/kordon/ru/terms.html">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
   </label>
   <button class="theme" id="theme" type="button"></button>
 </div></div>

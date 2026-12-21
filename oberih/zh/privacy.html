@@ -31,6 +31,7 @@
 <link rel="alternate" hreflang="pl" href="https://pegasohlib.com/oberih/pl/privacy.html">
 <link rel="alternate" hreflang="cs" href="https://pegasohlib.com/oberih/cs/privacy.html">
 <link rel="alternate" hreflang="sk" href="https://pegasohlib.com/oberih/sk/privacy.html">
+<link rel="alternate" hreflang="ro" href="https://pegasohlib.com/oberih/ro/privacy.html">
 <link rel="alternate" hreflang="da" href="https://pegasohlib.com/oberih/da/privacy.html">
 <link rel="alternate" hreflang="sv" href="https://pegasohlib.com/oberih/sv/privacy.html">
 <link rel="alternate" hreflang="tr" href="https://pegasohlib.com/oberih/tr/privacy.html">
@@ -44,7 +45,9 @@
 <link rel="alternate" hreflang="ko" href="https://pegasohlib.com/oberih/ko/privacy.html">
 <link rel="alternate" hreflang="ja" href="https://pegasohlib.com/oberih/ja/privacy.html">
 <link rel="alternate" hreflang="kk" href="https://pegasohlib.com/oberih/kk/privacy.html">
+<link rel="alternate" hreflang="ky" href="https://pegasohlib.com/oberih/ky/privacy.html">
 <link rel="alternate" hreflang="be" href="https://pegasohlib.com/oberih/be/privacy.html">
+<link rel="alternate" hreflang="bg" href="https://pegasohlib.com/oberih/bg/privacy.html">
 <link rel="alternate" hreflang="ru" href="https://pegasohlib.com/oberih/ru/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://pegasohlib.com/oberih/privacy.html">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
@@ -70,6 +73,7 @@ h2.eyebrow{font-family:inherit}
 :root:lang(ar) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",sans-serif;line-height:1.45}
 :root:lang(ar) *{letter-spacing:0!important}
 :root:is(:lang(hi),:lang(zh),:lang(ar)) :is(h1,h2,h3){hyphens:manual}
+:root:is(:lang(kk),:lang(ky)) :is(h2.display,.app+h1,h1.ext){font-family:Onest,system-ui,sans-serif}
 [dir=rtl] .ic.flip{transform:scaleX(-1)}
 [dir=rtl] .ic.flip.down{transform:rotate(90deg)}
 [dir=rtl] .langdoc a[href^="mailto:"],[dir=rtl] .langdoc code,[dir=rtl] .ver,[dir=rtl] footer a[href^="mailto:"],[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}
@@ -114,8 +118,8 @@ tbody th{font-weight:600;color:var(--ink);width:38%}
 td{color:var(--ink2)}
 td:last-child{font-weight:600;color:var(--ink)}
 .perms{margin:10px 0 0;display:grid;gap:8px}
-.perms div{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:4px 14px;background:var(--surface2);border-radius:14px;padding:10px 14px}
-.perms dt{font-weight:700}
+.perms div{display:grid;grid-template-columns:minmax(min(150px,45%),34%) minmax(0,1fr);gap:4px 14px;background:var(--surface2);border-radius:14px;padding:10px 14px}
+.perms dt{font-weight:700;min-width:0;overflow-wrap:anywhere}
 .perms dd{margin:0;color:var(--ink2)}
 @media (max-width:620px){
   .card{padding:16px;border-radius:20px}
@@ -146,7 +150,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   <a class="home" href="../zh/"><img src="../icon-512.png?v=0ec41ac8" alt="" width="32" height="32"><span>Oberih</span></a>
   <nav class="links"><a href="../zh/">首页</a><a class="on" aria-current="page" href="../zh/privacy.html">隐私</a></nav>
   <label class="lang"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg><span class="sr" id="langlabel">语言</span>
-    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/oberih/privacy.html">English</option><option value="uk" lang="uk" data-url="/oberih/uk/privacy.html">Українська</option><option value="es" lang="es" data-url="/oberih/es/privacy.html">Español</option><option value="pt" lang="pt" data-url="/oberih/pt/privacy.html">Português</option><option value="pt-BR" lang="pt-BR" data-url="/oberih/pt-BR/privacy.html">Português (Brasil)</option><option value="fr" lang="fr" data-url="/oberih/fr/privacy.html">Français</option><option value="de" lang="de" data-url="/oberih/de/privacy.html">Deutsch</option><option value="nl" lang="nl" data-url="/oberih/nl/privacy.html">Nederlands</option><option value="it" lang="it" data-url="/oberih/it/privacy.html">Italiano</option><option value="pl" lang="pl" data-url="/oberih/pl/privacy.html">Polski</option><option value="cs" lang="cs" data-url="/oberih/cs/privacy.html">Čeština</option><option value="sk" lang="sk" data-url="/oberih/sk/privacy.html">Slovenčina</option><option value="da" lang="da" data-url="/oberih/da/privacy.html">Dansk</option><option value="sv" lang="sv" data-url="/oberih/sv/privacy.html">Svenska</option><option value="tr" lang="tr" data-url="/oberih/tr/privacy.html">Türkçe</option><option value="ar" lang="ar" data-url="/oberih/ar/privacy.html">العربية</option><option value="hi" lang="hi" data-url="/oberih/hi/privacy.html">हिन्दी</option><option value="id" lang="id" data-url="/oberih/id/privacy.html">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/oberih/vi/privacy.html">Tiếng Việt</option><option value="th" lang="th" data-url="/oberih/th/privacy.html">ไทย</option><option value="zh" lang="zh" data-url="/oberih/zh/privacy.html" selected>简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/oberih/zh-Hant/privacy.html">繁體中文</option><option value="ko" lang="ko" data-url="/oberih/ko/privacy.html">한국어</option><option value="ja" lang="ja" data-url="/oberih/ja/privacy.html">日本語</option><option value="kk" lang="kk" data-url="/oberih/kk/privacy.html">Қазақша</option><option value="be" lang="be" data-url="/oberih/be/privacy.html">Беларуская</option><option value="ru" lang="ru" data-url="/oberih/ru/privacy.html">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/oberih/privacy.html">English</option><option value="uk" lang="uk" data-url="/oberih/uk/privacy.html">Українська</option><option value="es" lang="es" data-url="/oberih/es/privacy.html">Español</option><option value="pt" lang="pt" data-url="/oberih/pt/privacy.html">Português</option><option value="pt-BR" lang="pt-BR" data-url="/oberih/pt-BR/privacy.html">Português (Brasil)</option><option value="fr" lang="fr" data-url="/oberih/fr/privacy.html">Français</option><option value="de" lang="de" data-url="/oberih/de/privacy.html">Deutsch</option><option value="nl" lang="nl" data-url="/oberih/nl/privacy.html">Nederlands</option><option value="it" lang="it" data-url="/oberih/it/privacy.html">Italiano</option><option value="pl" lang="pl" data-url="/oberih/pl/privacy.html">Polski</option><option value="cs" lang="cs" data-url="/oberih/cs/privacy.html">Čeština</option><option value="sk" lang="sk" data-url="/oberih/sk/privacy.html">Slovenčina</option><option value="ro" lang="ro" data-url="/oberih/ro/privacy.html">Română</option><option value="da" lang="da" data-url="/oberih/da/privacy.html">Dansk</option><option value="sv" lang="sv" data-url="/oberih/sv/privacy.html">Svenska</option><option value="tr" lang="tr" data-url="/oberih/tr/privacy.html">Türkçe</option><option value="ar" lang="ar" data-url="/oberih/ar/privacy.html">العربية</option><option value="hi" lang="hi" data-url="/oberih/hi/privacy.html">हिन्दी</option><option value="id" lang="id" data-url="/oberih/id/privacy.html">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/oberih/vi/privacy.html">Tiếng Việt</option><option value="th" lang="th" data-url="/oberih/th/privacy.html">ไทย</option><option value="zh" lang="zh" data-url="/oberih/zh/privacy.html" selected>简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/oberih/zh-Hant/privacy.html">繁體中文</option><option value="ko" lang="ko" data-url="/oberih/ko/privacy.html">한국어</option><option value="ja" lang="ja" data-url="/oberih/ja/privacy.html">日本語</option><option value="kk" lang="kk" data-url="/oberih/kk/privacy.html">Қазақша</option><option value="ky" lang="ky" data-url="/oberih/ky/privacy.html">Кыргызча</option><option value="be" lang="be" data-url="/oberih/be/privacy.html">Беларуская</option><option value="bg" lang="bg" data-url="/oberih/bg/privacy.html">Български</option><option value="ru" lang="ru" data-url="/oberih/ru/privacy.html">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
   </label>
   <button class="theme" id="theme" type="button"></button>
 </div></div>
@@ -156,13 +160,13 @@ td:last-child{font-weight:600;color:var(--ink)}
     <img class="logo" src="../icon-512.png?v=0ec41ac8" alt="" width="76" height="76">
     <p class="app">Oberih</p>
     <h1>隐私政策</h1>
-    <p class="date">最后更新：2026年11月6日</p>
+    <p class="date">最后更新：2026年12月21日</p>
     <p class="lead">Oberih 是 PegasoHlib 推出的一款免费 Windows 应用，用于显示 Windows 内置杀毒软件 Microsoft Defender 的状态、管理其设置并提供安全建议。本政策说明 Oberih 如何处理数据。简而言之：一切都留在你的电脑上，不会向开发者发送任何内容。</p>
   </header>
 
   <section class="glance" aria-labelledby="zh-glance">
     <h2 id="zh-glance" class="eyebrow">要点速览</h2>
-    <ul><li class="t6"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13.5" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Oberih 直接在你的电脑上从 Windows 读取防护状态。这些信息都不会离开这台电脑。</span></li><li class="t6"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="6.5" rx="2"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="2"/><path d="M7 7.2h.01M7 16.8h.01M4 4l16 16"/></svg><span>Oberih 没有服务器、没有账户，也没有分析统计。开发者从不接收任何数据。</span></li><li class="t2"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><span>它只在检查更新和从 GitHub 下载更新时才会联网。自动检查默认开启，可以关闭。</span></li><li class="t2"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg><span>它的设置、错误日志和简短的音效文件保存在你的电脑上，位于 <code>%LOCALAPPDATA%\Oberih</code>。</span></li><li class="t6"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20 3M16.5 6.5l2.5 2.5M14.5 8.5l2 2"/></svg><span>只有当你点击“解锁”时才会请求管理员权限，这些权限会持续到你关闭窗口为止。</span></li><li class="t2"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.2 8.3-7.5 9.8-4.3-1.5-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg><span>Microsoft Defender 自身向 Microsoft 发送的内容受 Microsoft 隐私声明约束，而不是由 Oberih 决定。</span></li></ul>
+    <ul><li class="t6"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13.5" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Oberih 直接在你的电脑上从 Windows 读取防护状态。这些信息都不会离开这台电脑。</span></li><li class="t6"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="6.5" rx="2"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="2"/><path d="M7 7.2h.01M7 16.8h.01M4 4l16 16"/></svg><span>Oberih 没有服务器、没有账户，也没有分析统计。开发者从不接收任何数据。</span></li><li class="t2"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><span>它只在检查更新和从 GitHub 下载更新时才会联网。自动检查默认开启，可以关闭。</span></li><li class="t2"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg><span>它的设置、错误日志和简短的音效文件保存在你的电脑上，位于 <code>%LOCALAPPDATA%\Oberih</code>。</span></li><li class="t6"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20 3M16.5 6.5l2.5 2.5M14.5 8.5l2 2"/></svg><span>只有当你点击“解锁”时才会请求管理员权限，这些权限会持续到你关闭窗口为止。安装和更新时也需要这些权限。</span></li><li class="t2"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.2 8.3-7.5 9.8-4.3-1.5-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg><span>Microsoft Defender 自身向 Microsoft 发送的内容受 Microsoft 隐私声明约束，而不是由 Oberih 决定。</span></li></ul>
   </section>
 
   <nav class="toc" aria-label="本页内容">
@@ -190,7 +194,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   </section>
   <section class="card sec" id="zh-install">
     <div class="sechead"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><h2>安装</h2></div>
-    <p>如果你选择安装 Oberih，它会把自己复制到 <code>%LOCALAPPDATA%\Programs\Oberih</code>，创建一个开始菜单快捷方式和一个桌面快捷方式（后者你可以删除），并在 Windows 已安装应用列表中添加一项（在注册表中属于你的用户的部分）。这些操作不需要管理员权限。Oberih 不会随 Windows 启动，也不会添加任何计划任务。</p>
+    <p>如果你选择安装 Oberih，它会把自己复制到 <code>%ProgramFiles%\Oberih</code>，创建一个开始菜单快捷方式和一个桌面快捷方式（后者你可以删除），并在 Windows 已安装应用列表中添加一项（在注册表中）。Windows 会为此请求你的许可。Oberih 不会随 Windows 启动，也不会添加任何计划任务。</p>
     
   </section>
   <section class="card sec" id="zh-internet">
@@ -206,7 +210,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   <section class="card sec" id="zh-admin">
     <div class="sechead"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20 3M16.5 6.5l2.5 2.5M14.5 8.5l2 2"/></svg><h2>管理员权限</h2></div>
     <p>Oberih 以普通权限启动；它的程序文件不会向 Windows 请求更多权限。要更改 Defender 设置、管理排除项、允许威胁、查看或恢复隔离区、启动离线扫描或停止正在运行的扫描，你需要点击<b>解锁</b>：在 Windows 请你确认之后，Oberih 会以管理员权限重新启动，这些权限只持续到你关闭窗口为止。Oberih 不安装后台服务，窗口关闭时也不会运行。在请求权限之前，它会检查自己的文件自启动以来是否被更改过。</p><p>Oberih 在你的电脑上使用什么：</p>
-    <dl class="perms"><div><dt>普通权限</dt><dd>读取 Defender 的状态、扫描、病毒库更新、Defender 事件日志、Windows 安全设置（防火墙、UAC、SmartScreen、内存完整性、驱动器加密、最近一次 Windows 更新），以及你自己的用于设置和安装的文件夹。</dd></div><div><dt>管理员权限，仅在解锁之后</dt><dd>更改 Defender 设置和排除项、允许威胁、隔离区、离线扫描以及停止扫描。</dd></div><div><dt>Windows 注册表</dt><dd>只写入它自己在已安装应用列表中的条目，位于你的用户部分。其他一切都是只读的。</dd></div><div><dt>互联网</dt><dd>只有上面描述的更新检查和下载。</dd></div></dl>
+    <dl class="perms"><div><dt>普通权限</dt><dd>读取 Defender 的状态、扫描、病毒库更新、Defender 事件日志、Windows 安全设置（防火墙、UAC、SmartScreen、内存完整性、驱动器加密、最近一次 Windows 更新），以及你自己的用于设置和安装的文件夹。</dd></div><div><dt>管理员权限，仅在解锁之后</dt><dd>更改 Defender 设置和排除项、允许威胁、隔离区、离线扫描以及停止扫描。</dd></div><div><dt>Windows 注册表</dt><dd>只写入它自己在已安装应用列表中的条目。其他一切都是只读的。</dd></div><div><dt>互联网</dt><dd>只有上面描述的更新检查和下载。</dd></div></dl>
   </section>
   <section class="card sec" id="zh-not">
     <div class="sechead"><svg class="ic tile t7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg><h2>Oberih 不会做的事</h2></div>

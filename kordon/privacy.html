@@ -7,7 +7,7 @@
 <script>try{var t=localStorage.getItem("pegasohlib-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <script>
 (function () {
-  var low = {}, codes = ["en","uk","es","pt","pt-BR","fr","de","nl","it","pl","cs","sk","da","sv","tr","ar","hi","id","vi","th","zh","zh-Hant","ko","ja","kk","be","ru"], KEYS = ["siteLang","kordon-lang"];
+  var low = {}, codes = ["en","uk","es","pt","pt-BR","fr","de","nl","it","pl","cs","sk","ro","da","sv","tr","ar","hi","id","vi","th","zh","zh-Hant","ko","ja","kk","ky","be","bg","ru"], KEYS = ["siteLang","kordon-lang"];
   for (var i = 0; i < codes.length; i++) low[codes[i].toLowerCase()] = codes[i];
   // Chinese: zh-TW, zh-HK, zh-MO and zh-Hant… take "zh-Hant" (Traditional); zh-CN, zh-Hans, zh-SG and plain zh take "zh"
   // (Simplified) through the first part of the code, and so does Traditional on a site without zh-Hant.
@@ -57,6 +57,7 @@
 <link rel="alternate" hreflang="pl" href="https://pegasohlib.com/kordon/pl/privacy.html">
 <link rel="alternate" hreflang="cs" href="https://pegasohlib.com/kordon/cs/privacy.html">
 <link rel="alternate" hreflang="sk" href="https://pegasohlib.com/kordon/sk/privacy.html">
+<link rel="alternate" hreflang="ro" href="https://pegasohlib.com/kordon/ro/privacy.html">
 <link rel="alternate" hreflang="da" href="https://pegasohlib.com/kordon/da/privacy.html">
 <link rel="alternate" hreflang="sv" href="https://pegasohlib.com/kordon/sv/privacy.html">
 <link rel="alternate" hreflang="tr" href="https://pegasohlib.com/kordon/tr/privacy.html">
@@ -70,7 +71,9 @@
 <link rel="alternate" hreflang="ko" href="https://pegasohlib.com/kordon/ko/privacy.html">
 <link rel="alternate" hreflang="ja" href="https://pegasohlib.com/kordon/ja/privacy.html">
 <link rel="alternate" hreflang="kk" href="https://pegasohlib.com/kordon/kk/privacy.html">
+<link rel="alternate" hreflang="ky" href="https://pegasohlib.com/kordon/ky/privacy.html">
 <link rel="alternate" hreflang="be" href="https://pegasohlib.com/kordon/be/privacy.html">
+<link rel="alternate" hreflang="bg" href="https://pegasohlib.com/kordon/bg/privacy.html">
 <link rel="alternate" hreflang="ru" href="https://pegasohlib.com/kordon/ru/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://pegasohlib.com/kordon/privacy.html">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
@@ -96,6 +99,7 @@ h2.eyebrow{font-family:inherit}
 :root:lang(ar) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",sans-serif;line-height:1.45}
 :root:lang(ar) *{letter-spacing:0!important}
 :root:is(:lang(hi),:lang(zh),:lang(ar)) :is(h1,h2,h3){hyphens:manual}
+:root:is(:lang(kk),:lang(ky)) :is(h2.display,.app+h1,h1.ext){font-family:Onest,system-ui,sans-serif}
 [dir=rtl] .ic.flip{transform:scaleX(-1)}
 [dir=rtl] .ic.flip.down{transform:rotate(90deg)}
 [dir=rtl] .langdoc a[href^="mailto:"],[dir=rtl] .langdoc code,[dir=rtl] .ver,[dir=rtl] footer a[href^="mailto:"],[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}
@@ -140,8 +144,8 @@ tbody th{font-weight:600;color:var(--ink);width:38%}
 td{color:var(--ink2)}
 td:last-child{font-weight:600;color:var(--ink)}
 .perms{margin:10px 0 0;display:grid;gap:8px}
-.perms div{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:4px 14px;background:var(--surface2);border-radius:14px;padding:10px 14px}
-.perms dt{font-weight:700}
+.perms div{display:grid;grid-template-columns:minmax(min(150px,45%),34%) minmax(0,1fr);gap:4px 14px;background:var(--surface2);border-radius:14px;padding:10px 14px}
+.perms dt{font-weight:700;min-width:0;overflow-wrap:anywhere}
 .perms dd{margin:0;color:var(--ink2)}
 @media (max-width:620px){
   .card{padding:16px;border-radius:20px}
@@ -172,7 +176,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   <a class="home" href="./"><img src="logo.png?v=50aab45a" alt="" width="32" height="32"><span>KORDON</span></a>
   
   <label class="lang"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg><span class="sr" id="langlabel">Language</span>
-    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/kordon/privacy.html" selected>English</option><option value="uk" lang="uk" data-url="/kordon/uk/privacy.html">Українська</option><option value="es" lang="es" data-url="/kordon/es/privacy.html">Español</option><option value="pt" lang="pt" data-url="/kordon/pt/privacy.html">Português</option><option value="pt-BR" lang="pt-BR" data-url="/kordon/pt-BR/privacy.html">Português (Brasil)</option><option value="fr" lang="fr" data-url="/kordon/fr/privacy.html">Français</option><option value="de" lang="de" data-url="/kordon/de/privacy.html">Deutsch</option><option value="nl" lang="nl" data-url="/kordon/nl/privacy.html">Nederlands</option><option value="it" lang="it" data-url="/kordon/it/privacy.html">Italiano</option><option value="pl" lang="pl" data-url="/kordon/pl/privacy.html">Polski</option><option value="cs" lang="cs" data-url="/kordon/cs/privacy.html">Čeština</option><option value="sk" lang="sk" data-url="/kordon/sk/privacy.html">Slovenčina</option><option value="da" lang="da" data-url="/kordon/da/privacy.html">Dansk</option><option value="sv" lang="sv" data-url="/kordon/sv/privacy.html">Svenska</option><option value="tr" lang="tr" data-url="/kordon/tr/privacy.html">Türkçe</option><option value="ar" lang="ar" data-url="/kordon/ar/privacy.html">العربية</option><option value="hi" lang="hi" data-url="/kordon/hi/privacy.html">हिन्दी</option><option value="id" lang="id" data-url="/kordon/id/privacy.html">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/kordon/vi/privacy.html">Tiếng Việt</option><option value="th" lang="th" data-url="/kordon/th/privacy.html">ไทย</option><option value="zh" lang="zh" data-url="/kordon/zh/privacy.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/kordon/zh-Hant/privacy.html">繁體中文</option><option value="ko" lang="ko" data-url="/kordon/ko/privacy.html">한국어</option><option value="ja" lang="ja" data-url="/kordon/ja/privacy.html">日本語</option><option value="kk" lang="kk" data-url="/kordon/kk/privacy.html">Қазақша</option><option value="be" lang="be" data-url="/kordon/be/privacy.html">Беларуская</option><option value="ru" lang="ru" data-url="/kordon/ru/privacy.html">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/kordon/privacy.html" selected>English</option><option value="uk" lang="uk" data-url="/kordon/uk/privacy.html">Українська</option><option value="es" lang="es" data-url="/kordon/es/privacy.html">Español</option><option value="pt" lang="pt" data-url="/kordon/pt/privacy.html">Português</option><option value="pt-BR" lang="pt-BR" data-url="/kordon/pt-BR/privacy.html">Português (Brasil)</option><option value="fr" lang="fr" data-url="/kordon/fr/privacy.html">Français</option><option value="de" lang="de" data-url="/kordon/de/privacy.html">Deutsch</option><option value="nl" lang="nl" data-url="/kordon/nl/privacy.html">Nederlands</option><option value="it" lang="it" data-url="/kordon/it/privacy.html">Italiano</option><option value="pl" lang="pl" data-url="/kordon/pl/privacy.html">Polski</option><option value="cs" lang="cs" data-url="/kordon/cs/privacy.html">Čeština</option><option value="sk" lang="sk" data-url="/kordon/sk/privacy.html">Slovenčina</option><option value="ro" lang="ro" data-url="/kordon/ro/privacy.html">Română</option><option value="da" lang="da" data-url="/kordon/da/privacy.html">Dansk</option><option value="sv" lang="sv" data-url="/kordon/sv/privacy.html">Svenska</option><option value="tr" lang="tr" data-url="/kordon/tr/privacy.html">Türkçe</option><option value="ar" lang="ar" data-url="/kordon/ar/privacy.html">العربية</option><option value="hi" lang="hi" data-url="/kordon/hi/privacy.html">हिन्दी</option><option value="id" lang="id" data-url="/kordon/id/privacy.html">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/kordon/vi/privacy.html">Tiếng Việt</option><option value="th" lang="th" data-url="/kordon/th/privacy.html">ไทย</option><option value="zh" lang="zh" data-url="/kordon/zh/privacy.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/kordon/zh-Hant/privacy.html">繁體中文</option><option value="ko" lang="ko" data-url="/kordon/ko/privacy.html">한국어</option><option value="ja" lang="ja" data-url="/kordon/ja/privacy.html">日本語</option><option value="kk" lang="kk" data-url="/kordon/kk/privacy.html">Қазақша</option><option value="ky" lang="ky" data-url="/kordon/ky/privacy.html">Кыргызча</option><option value="be" lang="be" data-url="/kordon/be/privacy.html">Беларуская</option><option value="bg" lang="bg" data-url="/kordon/bg/privacy.html">Български</option><option value="ru" lang="ru" data-url="/kordon/ru/privacy.html">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
   </label>
   <button class="theme" id="theme" type="button"></button>
 </div></div>
@@ -227,7 +231,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   <section class="card sec" id="en-permissions">
     <div class="sechead"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20 3M16.5 6.5l2.5 2.5M14.5 8.5l2 2"/></svg><h2>Permissions of the test APK</h2></div>
     <p>The test APK declares these Android permissions. None of them is a runtime question: Android shows no pop-up for them, except the install switch.</p>
-    <dl class="perms"><div><dt>Internet (&lt;code&gt;INTERNET&lt;/code&gt;)</dt><dd>To read <code>version.json</code> and download a new build, as described above.</dd></div><div><dt>Network state (&lt;code&gt;ACCESS_NETWORK_STATE&lt;/code&gt;)</dt><dd>To tell Wi-Fi from mobile data, so a big download does not start by itself on mobile data.</dd></div><div><dt>Install apps (&lt;code&gt;REQUEST_INSTALL_PACKAGES&lt;/code&gt;)</dt><dd>To hand the downloaded update to Android’s installer. Android asks you once to allow installs from KORDON; you can turn that off in Android settings.</dd></div></dl>
+    <dl class="perms"><div><dt>Internet (<code>INTERNET</code>)</dt><dd>To read <code>version.json</code> and download a new build, as described above.</dd></div><div><dt>Network state (<code>ACCESS_NETWORK_STATE</code>)</dt><dd>To tell Wi-Fi from mobile data, so a big download does not start by itself on mobile data.</dd></div><div><dt>Install apps (<code>REQUEST_INSTALL_PACKAGES</code>)</dt><dd>To hand the downloaded update to Android’s installer. Android asks you once to allow installs from KORDON; you can turn that off in Android settings.</dd></div></dl>
   </section>
   <section class="card sec" id="en-storage">
     <div class="sechead"><svg class="ic tile t7" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M9.5 6.5V4h5v2.5M6 6.5l1 14h10l1-14M10 10.5v6M14 10.5v6"/></svg><h2>Deleting your data</h2></div>

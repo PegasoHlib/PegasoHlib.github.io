@@ -18,7 +18,7 @@
 <meta property="og:title" content="PegasoHlib — 应用与游戏">
 <meta property="og:description" content="Khronometr、Kraplya、Slid、Kolys、Oberih、Kadr、ZORYT 和 KORDON：PegasoHlib 为 Android、Windows 和 Roblox 制作的应用和游戏。还有在浏览器中玩的 SOTY: Honeycomb Kingdoms。">
 <meta property="og:url" content="https://pegasohlib.com/zh/">
-<meta property="og:image" content="https://pegasohlib.com/assets/og.png?v=82b8ad94">
+<meta property="og:image" content="https://pegasohlib.com/assets/og.png?v=b434237c">
 <link rel="icon" href="../assets/mark.svg?v=c27ad04f" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-48.png?v=e1b64f27" type="image/png" sizes="48x48">
 <link rel="icon" href="../assets/favicon-96.png?v=6506d764" type="image/png" sizes="96x96">
@@ -37,6 +37,7 @@
 <link rel="alternate" hreflang="pl" href="https://pegasohlib.com/pl/">
 <link rel="alternate" hreflang="cs" href="https://pegasohlib.com/cs/">
 <link rel="alternate" hreflang="sk" href="https://pegasohlib.com/sk/">
+<link rel="alternate" hreflang="ro" href="https://pegasohlib.com/ro/">
 <link rel="alternate" hreflang="da" href="https://pegasohlib.com/da/">
 <link rel="alternate" hreflang="sv" href="https://pegasohlib.com/sv/">
 <link rel="alternate" hreflang="tr" href="https://pegasohlib.com/tr/">
@@ -50,7 +51,9 @@
 <link rel="alternate" hreflang="ko" href="https://pegasohlib.com/ko/">
 <link rel="alternate" hreflang="ja" href="https://pegasohlib.com/ja/">
 <link rel="alternate" hreflang="kk" href="https://pegasohlib.com/kk/">
+<link rel="alternate" hreflang="ky" href="https://pegasohlib.com/ky/">
 <link rel="alternate" hreflang="be" href="https://pegasohlib.com/be/">
+<link rel="alternate" hreflang="bg" href="https://pegasohlib.com/bg/">
 <link rel="alternate" hreflang="ru" href="https://pegasohlib.com/ru/">
 <link rel="alternate" hreflang="x-default" href="https://pegasohlib.com/">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
@@ -76,6 +79,7 @@ h2.eyebrow{font-family:inherit}
 :root:lang(ar) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",sans-serif;line-height:1.45}
 :root:lang(ar) *{letter-spacing:0!important}
 :root:is(:lang(hi),:lang(zh),:lang(ar)) :is(h1,h2,h3){hyphens:manual}
+:root:is(:lang(kk),:lang(ky)) :is(h2.display,.app+h1,h1.ext){font-family:Onest,system-ui,sans-serif}
 [dir=rtl] .ic.flip{transform:scaleX(-1)}
 [dir=rtl] .ic.flip.down{transform:rotate(90deg)}
 [dir=rtl] .langdoc a[href^="mailto:"],[dir=rtl] .langdoc code,[dir=rtl] .ver,[dir=rtl] footer a[href^="mailto:"],[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}
@@ -261,7 +265,7 @@ main{max-width:960px}
   <a class="home" href=".././zh/"><img src="../assets/mark.svg?v=c27ad04f" alt="" width="32" height="32"><span>PegasoHlib</span></a>
   <nav class="links"><a href="#apps">应用</a><a href="#about">关于</a><a href="#contact">联系</a></nav>
   <label class="lang"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg><span class="sr" id="langlabel">语言</span>
-    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/">English</option><option value="uk" lang="uk" data-url="/uk/">Українська</option><option value="es" lang="es" data-url="/es/">Español</option><option value="pt" lang="pt" data-url="/pt/">Português</option><option value="pt-BR" lang="pt-BR" data-url="/pt-BR/">Português (Brasil)</option><option value="fr" lang="fr" data-url="/fr/">Français</option><option value="de" lang="de" data-url="/de/">Deutsch</option><option value="nl" lang="nl" data-url="/nl/">Nederlands</option><option value="it" lang="it" data-url="/it/">Italiano</option><option value="pl" lang="pl" data-url="/pl/">Polski</option><option value="cs" lang="cs" data-url="/cs/">Čeština</option><option value="sk" lang="sk" data-url="/sk/">Slovenčina</option><option value="da" lang="da" data-url="/da/">Dansk</option><option value="sv" lang="sv" data-url="/sv/">Svenska</option><option value="tr" lang="tr" data-url="/tr/">Türkçe</option><option value="ar" lang="ar" data-url="/ar/">العربية</option><option value="hi" lang="hi" data-url="/hi/">हिन्दी</option><option value="id" lang="id" data-url="/id/">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/vi/">Tiếng Việt</option><option value="th" lang="th" data-url="/th/">ไทย</option><option value="zh" lang="zh" data-url="/zh/" selected>简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/zh-Hant/">繁體中文</option><option value="ko" lang="ko" data-url="/ko/">한국어</option><option value="ja" lang="ja" data-url="/ja/">日本語</option><option value="kk" lang="kk" data-url="/kk/">Қазақша</option><option value="be" lang="be" data-url="/be/">Беларуская</option><option value="ru" lang="ru" data-url="/ru/">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/">English</option><option value="uk" lang="uk" data-url="/uk/">Українська</option><option value="es" lang="es" data-url="/es/">Español</option><option value="pt" lang="pt" data-url="/pt/">Português</option><option value="pt-BR" lang="pt-BR" data-url="/pt-BR/">Português (Brasil)</option><option value="fr" lang="fr" data-url="/fr/">Français</option><option value="de" lang="de" data-url="/de/">Deutsch</option><option value="nl" lang="nl" data-url="/nl/">Nederlands</option><option value="it" lang="it" data-url="/it/">Italiano</option><option value="pl" lang="pl" data-url="/pl/">Polski</option><option value="cs" lang="cs" data-url="/cs/">Čeština</option><option value="sk" lang="sk" data-url="/sk/">Slovenčina</option><option value="ro" lang="ro" data-url="/ro/">Română</option><option value="da" lang="da" data-url="/da/">Dansk</option><option value="sv" lang="sv" data-url="/sv/">Svenska</option><option value="tr" lang="tr" data-url="/tr/">Türkçe</option><option value="ar" lang="ar" data-url="/ar/">العربية</option><option value="hi" lang="hi" data-url="/hi/">हिन्दी</option><option value="id" lang="id" data-url="/id/">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/vi/">Tiếng Việt</option><option value="th" lang="th" data-url="/th/">ไทย</option><option value="zh" lang="zh" data-url="/zh/" selected>简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/zh-Hant/">繁體中文</option><option value="ko" lang="ko" data-url="/ko/">한국어</option><option value="ja" lang="ja" data-url="/ja/">日本語</option><option value="kk" lang="kk" data-url="/kk/">Қазақша</option><option value="ky" lang="ky" data-url="/ky/">Кыргызча</option><option value="be" lang="be" data-url="/be/">Беларуская</option><option value="bg" lang="bg" data-url="/bg/">Български</option><option value="ru" lang="ru" data-url="/ru/">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
   </label>
   <button class="theme" id="theme" type="button"></button>
 </div></div>
@@ -288,9 +292,9 @@ main{max-width:960px}
       </div>
       <p class="tl">屏幕使用时间，全部记录</p>
       <p class="ld">你在每个应用和游戏上花了多少时间——不只是最近几周，而是有史以来的全部。手机、平板和电脑汇总在一起。</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="khronometr">v0.50.1 · 5.6 MB</span></div>
+      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="khronometr">v0.50.2 · 5.7 MB</span></div>
       <div class="acts">
-        <a class="btn primary" data-dl="khronometr" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/khronometr-v0.50.1/Khronometr-0.50.1.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载 APK</span></a>
+        <a class="btn primary" data-dl="khronometr" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/khronometr-v0.50.2/Khronometr-0.50.2.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载 APK</span></a>
         <a class="btn" href="../khronometr/zh/"><span>关于应用</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn" href="../khronometr/pc/zh/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><span>适用于 Windows</span></a>
       </div></article>
@@ -304,9 +308,9 @@ main{max-width:960px}
       </div>
       <p class="tl">带计时器的习惯追踪应用</p>
       <p class="ld">为每个习惯设定目标，练习时启动计时器，看着这一周一滴一滴被填满。简单、安静、私密。</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kraplya">v0.9.23 · 10 MB</span></div>
+      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kraplya">v0.9.24 · 11 MB</span></div>
       <div class="acts">
-        <a class="btn primary" data-dl="kraplya" href="https://github.com/PegasoHlib/kraplya/releases/download/v0.9.23/Kraplya-0.9.23.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载 APK</span></a>
+        <a class="btn primary" data-dl="kraplya" href="https://github.com/PegasoHlib/kraplya/releases/download/v0.9.24/Kraplya-0.9.24.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载 APK</span></a>
         <a class="btn" href="../kraplya/zh/"><span>关于应用</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
       </div></article>
@@ -320,9 +324,9 @@ main{max-width:960px}
       </div>
       <p class="tl">你的时间线，一天又一天</p>
       <p class="ld">Slid 保存你的地点的故事：你去过哪里、中间走的路线，以及你在那里拍的照片。时间线保存在你的手机上。</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="slid">v0.9.21 · 29 MB</span></div>
+      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="slid">v0.9.22 · 29 MB</span></div>
       <div class="acts">
-        <a class="btn primary" data-dl="slid" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/slid-v0.9.21/Slid-0.9.21.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载 APK</span></a>
+        <a class="btn primary" data-dl="slid" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/slid-v0.9.22/Slid-0.9.22.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载 APK</span></a>
         <a class="btn" href="../slid/zh/"><span>关于应用</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
       </div></article>
@@ -336,9 +340,9 @@ main{max-width:960px}
       </div>
       <p class="tl">写给未来自己的信</p>
       <p class="ld">给自己写一封信，附上照片，封存到你选定的那一天。在那之前 Kolys 不会显示它，到了那天，一条通知会告诉你它已经准备好了。</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kolys">v0.9.4 · 5.7 MB</span></div>
+      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kolys">v0.9.5 · 5.8 MB</span></div>
       <div class="acts">
-        <a class="btn primary" data-dl="kolys" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kolys-v0.9.4/Kolys-0.9.4.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载 APK</span></a>
+        <a class="btn primary" data-dl="kolys" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kolys-v0.9.5/Kolys-0.9.5.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载 APK</span></a>
         <a class="btn" href="../kolys/zh/"><span>关于应用</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
       </div></article>
@@ -352,9 +356,9 @@ main{max-width:960px}
       </div>
       <p class="tl">适用于 Microsoft Defender 的独立应用</p>
       <p class="ld">负责防护的是 Windows 内置的杀毒软件 Microsoft Defender。Oberih 显示它的状态、运行扫描、用通俗的语言解释每一项设置，并告诉你如何更安全。</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="oberih">v0.4.0 · 63 MB</span></div>
+      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="oberih">v0.4.1 · 63 MB</span></div>
       <div class="acts">
-        <a class="btn primary" data-dl="oberih" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/oberih-v0.4.0/Oberih-0.4.0.exe"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><span>下载 Windows 版</span></a>
+        <a class="btn primary" data-dl="oberih" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/oberih-v0.4.1/Oberih-0.4.1.exe"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><span>下载 Windows 版</span></a>
         <a class="btn" href="../oberih/zh/"><span>关于应用</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
       </div></article>
@@ -368,9 +372,9 @@ main{max-width:960px}
       </div>
       <p class="tl">为 Shorts 和 YouTube 打造的免费视频和照片编辑器</p>
       <p class="ld">剪辑适用于 TikTok、Shorts 和 Reels 的竖屏视频或常规 YouTube 视频，还能制作缩略图、拼贴图和帖子。照片的背景移除和 AI 增强都在你自己的电脑上运行。</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="kadr">v2.10.0 · 102 MB</span></div>
+      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="kadr">v2.10.1 · 102 MB</span></div>
       <div class="acts">
-        <a class="btn primary" data-dl="kadr" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kadr-v2.10.0/Kadr-Setup-2.10.0.exe"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><span>下载 Windows 版</span></a>
+        <a class="btn primary" data-dl="kadr" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kadr-v2.10.1/Kadr-Setup-2.10.1.exe"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><span>下载 Windows 版</span></a>
         <a class="btn" href="../kadr/zh/"><span>关于应用</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
       </div></article>
@@ -400,7 +404,7 @@ main{max-width:960px}
       </div>
       <p class="tl">世界历史策略游戏</p>
       <p class="ld">一款建立在真实地球之上、由六边形单元构成的大战略游戏。你可以在地球仪或平面世界地图上单人游玩：经营一个国家的经济，发动战争并缔结条约。</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kordon">v0.37.3 · 308 MB</span></div>
+      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kordon">v0.50.1 · 347 MB</span></div>
       <div class="acts">
         <a class="btn primary" data-dl="kordon" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>下载测试版</span></a>
         <a class="btn" href="../kordon/zh/"><span>关于游戏</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -415,7 +419,7 @@ main{max-width:960px}
         </div>
       </div>
       <p class="tl">在六边形格子上列国争雄的回合制策略游戏</p>
-      <p class="ld">在六边形地图上率领 2–4 个国家中的一个。与电脑对战，或者和朋友在同一台设备上轮流游玩。从四个民族中选择一个，围攻筑有城墙的城市，在战争、和平与结盟之间做出选择。</p>
+      <p class="ld">在六边形地图上率领 2–4 个国家中的一个。与电脑对战，和朋友在同一台设备上轮流游玩，或通过链接和朋友们在线对战。从四个民族中选择一个，围攻筑有城墙的城市，在战争、和平与结盟之间做出选择。</p>
       <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg>浏览器</span><span class="ver" data-ver="soty"></span></div>
       <div class="acts">
         <a class="btn primary" href="../soty/play/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>在浏览器中游玩</span></a>

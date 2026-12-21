@@ -31,6 +31,7 @@
 <link rel="alternate" hreflang="pl" href="https://pegasohlib.com/kordon/pl/">
 <link rel="alternate" hreflang="cs" href="https://pegasohlib.com/kordon/cs/">
 <link rel="alternate" hreflang="sk" href="https://pegasohlib.com/kordon/sk/">
+<link rel="alternate" hreflang="ro" href="https://pegasohlib.com/kordon/ro/">
 <link rel="alternate" hreflang="da" href="https://pegasohlib.com/kordon/da/">
 <link rel="alternate" hreflang="sv" href="https://pegasohlib.com/kordon/sv/">
 <link rel="alternate" hreflang="tr" href="https://pegasohlib.com/kordon/tr/">
@@ -44,7 +45,9 @@
 <link rel="alternate" hreflang="ko" href="https://pegasohlib.com/kordon/ko/">
 <link rel="alternate" hreflang="ja" href="https://pegasohlib.com/kordon/ja/">
 <link rel="alternate" hreflang="kk" href="https://pegasohlib.com/kordon/kk/">
+<link rel="alternate" hreflang="ky" href="https://pegasohlib.com/kordon/ky/">
 <link rel="alternate" hreflang="be" href="https://pegasohlib.com/kordon/be/">
+<link rel="alternate" hreflang="bg" href="https://pegasohlib.com/kordon/bg/">
 <link rel="alternate" hreflang="ru" href="https://pegasohlib.com/kordon/ru/">
 <link rel="alternate" hreflang="x-default" href="https://pegasohlib.com/kordon/">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
@@ -70,6 +73,7 @@ h2.eyebrow{font-family:inherit}
 :root:lang(ar) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",sans-serif;line-height:1.45}
 :root:lang(ar) *{letter-spacing:0!important}
 :root:is(:lang(hi),:lang(zh),:lang(ar)) :is(h1,h2,h3){hyphens:manual}
+:root:is(:lang(kk),:lang(ky)) :is(h2.display,.app+h1,h1.ext){font-family:Onest,system-ui,sans-serif}
 [dir=rtl] .ic.flip{transform:scaleX(-1)}
 [dir=rtl] .ic.flip.down{transform:rotate(90deg)}
 [dir=rtl] .langdoc a[href^="mailto:"],[dir=rtl] .langdoc code,[dir=rtl] .ver,[dir=rtl] footer a[href^="mailto:"],[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}
@@ -203,7 +207,7 @@ main{max-width:960px}
   <a class="home" href="../uk/"><img src="../logo.png?v=50aab45a" alt="" width="32" height="32"><span>KORDON</span></a>
   
   <label class="lang"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg><span class="sr" id="langlabel">Мова</span>
-    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/kordon/">English</option><option value="uk" lang="uk" data-url="/kordon/uk/" selected>Українська</option><option value="es" lang="es" data-url="/kordon/es/">Español</option><option value="pt" lang="pt" data-url="/kordon/pt/">Português</option><option value="pt-BR" lang="pt-BR" data-url="/kordon/pt-BR/">Português (Brasil)</option><option value="fr" lang="fr" data-url="/kordon/fr/">Français</option><option value="de" lang="de" data-url="/kordon/de/">Deutsch</option><option value="nl" lang="nl" data-url="/kordon/nl/">Nederlands</option><option value="it" lang="it" data-url="/kordon/it/">Italiano</option><option value="pl" lang="pl" data-url="/kordon/pl/">Polski</option><option value="cs" lang="cs" data-url="/kordon/cs/">Čeština</option><option value="sk" lang="sk" data-url="/kordon/sk/">Slovenčina</option><option value="da" lang="da" data-url="/kordon/da/">Dansk</option><option value="sv" lang="sv" data-url="/kordon/sv/">Svenska</option><option value="tr" lang="tr" data-url="/kordon/tr/">Türkçe</option><option value="ar" lang="ar" data-url="/kordon/ar/">العربية</option><option value="hi" lang="hi" data-url="/kordon/hi/">हिन्दी</option><option value="id" lang="id" data-url="/kordon/id/">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/kordon/vi/">Tiếng Việt</option><option value="th" lang="th" data-url="/kordon/th/">ไทย</option><option value="zh" lang="zh" data-url="/kordon/zh/">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/kordon/zh-Hant/">繁體中文</option><option value="ko" lang="ko" data-url="/kordon/ko/">한국어</option><option value="ja" lang="ja" data-url="/kordon/ja/">日本語</option><option value="kk" lang="kk" data-url="/kordon/kk/">Қазақша</option><option value="be" lang="be" data-url="/kordon/be/">Беларуская</option><option value="ru" lang="ru" data-url="/kordon/ru/">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/kordon/">English</option><option value="uk" lang="uk" data-url="/kordon/uk/" selected>Українська</option><option value="es" lang="es" data-url="/kordon/es/">Español</option><option value="pt" lang="pt" data-url="/kordon/pt/">Português</option><option value="pt-BR" lang="pt-BR" data-url="/kordon/pt-BR/">Português (Brasil)</option><option value="fr" lang="fr" data-url="/kordon/fr/">Français</option><option value="de" lang="de" data-url="/kordon/de/">Deutsch</option><option value="nl" lang="nl" data-url="/kordon/nl/">Nederlands</option><option value="it" lang="it" data-url="/kordon/it/">Italiano</option><option value="pl" lang="pl" data-url="/kordon/pl/">Polski</option><option value="cs" lang="cs" data-url="/kordon/cs/">Čeština</option><option value="sk" lang="sk" data-url="/kordon/sk/">Slovenčina</option><option value="ro" lang="ro" data-url="/kordon/ro/">Română</option><option value="da" lang="da" data-url="/kordon/da/">Dansk</option><option value="sv" lang="sv" data-url="/kordon/sv/">Svenska</option><option value="tr" lang="tr" data-url="/kordon/tr/">Türkçe</option><option value="ar" lang="ar" data-url="/kordon/ar/">العربية</option><option value="hi" lang="hi" data-url="/kordon/hi/">हिन्दी</option><option value="id" lang="id" data-url="/kordon/id/">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/kordon/vi/">Tiếng Việt</option><option value="th" lang="th" data-url="/kordon/th/">ไทย</option><option value="zh" lang="zh" data-url="/kordon/zh/">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/kordon/zh-Hant/">繁體中文</option><option value="ko" lang="ko" data-url="/kordon/ko/">한국어</option><option value="ja" lang="ja" data-url="/kordon/ja/">日本語</option><option value="kk" lang="kk" data-url="/kordon/kk/">Қазақша</option><option value="ky" lang="ky" data-url="/kordon/ky/">Кыргызча</option><option value="be" lang="be" data-url="/kordon/be/">Беларуская</option><option value="bg" lang="bg" data-url="/kordon/bg/">Български</option><option value="ru" lang="ru" data-url="/kordon/ru/">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
   </label>
   <button class="theme" id="theme" type="button"></button>
 </div></div>

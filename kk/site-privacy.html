@@ -12,7 +12,7 @@
 <meta property="og:title" content="Сайттың құпиялығы · PegasoHlib">
 <meta property="og:description" content="Бұл бет pegasohlib.com сайты туралы: басты бет және қолданба беттері. Қысқаша: аккаунтсыз, cookie-сіз, жарнамасыз және аналитикасыз. Әр қолданба немесе ойын деректермен не істейтіні олардың өз құпиялылық саясатында түсіндірілген, тізімі төменде.">
 <meta property="og:url" content="https://pegasohlib.com/kk/site-privacy.html">
-<meta property="og:image" content="https://pegasohlib.com/assets/og.png?v=82b8ad94">
+<meta property="og:image" content="https://pegasohlib.com/assets/og.png?v=b434237c">
 <link rel="icon" href="../assets/mark.svg?v=c27ad04f" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-48.png?v=e1b64f27" type="image/png" sizes="48x48">
 <link rel="icon" href="../assets/favicon-96.png?v=6506d764" type="image/png" sizes="96x96">
@@ -31,6 +31,7 @@
 <link rel="alternate" hreflang="pl" href="https://pegasohlib.com/pl/site-privacy.html">
 <link rel="alternate" hreflang="cs" href="https://pegasohlib.com/cs/site-privacy.html">
 <link rel="alternate" hreflang="sk" href="https://pegasohlib.com/sk/site-privacy.html">
+<link rel="alternate" hreflang="ro" href="https://pegasohlib.com/ro/site-privacy.html">
 <link rel="alternate" hreflang="da" href="https://pegasohlib.com/da/site-privacy.html">
 <link rel="alternate" hreflang="sv" href="https://pegasohlib.com/sv/site-privacy.html">
 <link rel="alternate" hreflang="tr" href="https://pegasohlib.com/tr/site-privacy.html">
@@ -44,7 +45,9 @@
 <link rel="alternate" hreflang="ko" href="https://pegasohlib.com/ko/site-privacy.html">
 <link rel="alternate" hreflang="ja" href="https://pegasohlib.com/ja/site-privacy.html">
 <link rel="alternate" hreflang="kk" href="https://pegasohlib.com/kk/site-privacy.html">
+<link rel="alternate" hreflang="ky" href="https://pegasohlib.com/ky/site-privacy.html">
 <link rel="alternate" hreflang="be" href="https://pegasohlib.com/be/site-privacy.html">
+<link rel="alternate" hreflang="bg" href="https://pegasohlib.com/bg/site-privacy.html">
 <link rel="alternate" hreflang="ru" href="https://pegasohlib.com/ru/site-privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://pegasohlib.com/site-privacy.html">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
@@ -70,6 +73,7 @@ h2.eyebrow{font-family:inherit}
 :root:lang(ar) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",sans-serif;line-height:1.45}
 :root:lang(ar) *{letter-spacing:0!important}
 :root:is(:lang(hi),:lang(zh),:lang(ar)) :is(h1,h2,h3){hyphens:manual}
+:root:is(:lang(kk),:lang(ky)) :is(h2.display,.app+h1,h1.ext){font-family:Onest,system-ui,sans-serif}
 [dir=rtl] .ic.flip{transform:scaleX(-1)}
 [dir=rtl] .ic.flip.down{transform:rotate(90deg)}
 [dir=rtl] .langdoc a[href^="mailto:"],[dir=rtl] .langdoc code,[dir=rtl] .ver,[dir=rtl] footer a[href^="mailto:"],[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}
@@ -114,8 +118,8 @@ tbody th{font-weight:600;color:var(--ink);width:38%}
 td{color:var(--ink2)}
 td:last-child{font-weight:600;color:var(--ink)}
 .perms{margin:10px 0 0;display:grid;gap:8px}
-.perms div{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:4px 14px;background:var(--surface2);border-radius:14px;padding:10px 14px}
-.perms dt{font-weight:700}
+.perms div{display:grid;grid-template-columns:minmax(min(150px,45%),34%) minmax(0,1fr);gap:4px 14px;background:var(--surface2);border-radius:14px;padding:10px 14px}
+.perms dt{font-weight:700;min-width:0;overflow-wrap:anywhere}
 .perms dd{margin:0;color:var(--ink2)}
 @media (max-width:620px){
   .card{padding:16px;border-radius:20px}
@@ -146,7 +150,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   <a class="home" href="../kk/"><img src="../assets/mark.svg?v=c27ad04f" alt="" width="32" height="32"><span>PegasoHlib</span></a>
   <nav class="links"><a href="../kk/">Басты бет</a></nav>
   <label class="lang"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg><span class="sr" id="langlabel">Тіл</span>
-    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/site-privacy.html">English</option><option value="uk" lang="uk" data-url="/uk/site-privacy.html">Українська</option><option value="es" lang="es" data-url="/es/site-privacy.html">Español</option><option value="pt" lang="pt" data-url="/pt/site-privacy.html">Português</option><option value="pt-BR" lang="pt-BR" data-url="/pt-BR/site-privacy.html">Português (Brasil)</option><option value="fr" lang="fr" data-url="/fr/site-privacy.html">Français</option><option value="de" lang="de" data-url="/de/site-privacy.html">Deutsch</option><option value="nl" lang="nl" data-url="/nl/site-privacy.html">Nederlands</option><option value="it" lang="it" data-url="/it/site-privacy.html">Italiano</option><option value="pl" lang="pl" data-url="/pl/site-privacy.html">Polski</option><option value="cs" lang="cs" data-url="/cs/site-privacy.html">Čeština</option><option value="sk" lang="sk" data-url="/sk/site-privacy.html">Slovenčina</option><option value="da" lang="da" data-url="/da/site-privacy.html">Dansk</option><option value="sv" lang="sv" data-url="/sv/site-privacy.html">Svenska</option><option value="tr" lang="tr" data-url="/tr/site-privacy.html">Türkçe</option><option value="ar" lang="ar" data-url="/ar/site-privacy.html">العربية</option><option value="hi" lang="hi" data-url="/hi/site-privacy.html">हिन्दी</option><option value="id" lang="id" data-url="/id/site-privacy.html">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/vi/site-privacy.html">Tiếng Việt</option><option value="th" lang="th" data-url="/th/site-privacy.html">ไทย</option><option value="zh" lang="zh" data-url="/zh/site-privacy.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/zh-Hant/site-privacy.html">繁體中文</option><option value="ko" lang="ko" data-url="/ko/site-privacy.html">한국어</option><option value="ja" lang="ja" data-url="/ja/site-privacy.html">日本語</option><option value="kk" lang="kk" data-url="/kk/site-privacy.html" selected>Қазақша</option><option value="be" lang="be" data-url="/be/site-privacy.html">Беларуская</option><option value="ru" lang="ru" data-url="/ru/site-privacy.html">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/site-privacy.html">English</option><option value="uk" lang="uk" data-url="/uk/site-privacy.html">Українська</option><option value="es" lang="es" data-url="/es/site-privacy.html">Español</option><option value="pt" lang="pt" data-url="/pt/site-privacy.html">Português</option><option value="pt-BR" lang="pt-BR" data-url="/pt-BR/site-privacy.html">Português (Brasil)</option><option value="fr" lang="fr" data-url="/fr/site-privacy.html">Français</option><option value="de" lang="de" data-url="/de/site-privacy.html">Deutsch</option><option value="nl" lang="nl" data-url="/nl/site-privacy.html">Nederlands</option><option value="it" lang="it" data-url="/it/site-privacy.html">Italiano</option><option value="pl" lang="pl" data-url="/pl/site-privacy.html">Polski</option><option value="cs" lang="cs" data-url="/cs/site-privacy.html">Čeština</option><option value="sk" lang="sk" data-url="/sk/site-privacy.html">Slovenčina</option><option value="ro" lang="ro" data-url="/ro/site-privacy.html">Română</option><option value="da" lang="da" data-url="/da/site-privacy.html">Dansk</option><option value="sv" lang="sv" data-url="/sv/site-privacy.html">Svenska</option><option value="tr" lang="tr" data-url="/tr/site-privacy.html">Türkçe</option><option value="ar" lang="ar" data-url="/ar/site-privacy.html">العربية</option><option value="hi" lang="hi" data-url="/hi/site-privacy.html">हिन्दी</option><option value="id" lang="id" data-url="/id/site-privacy.html">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/vi/site-privacy.html">Tiếng Việt</option><option value="th" lang="th" data-url="/th/site-privacy.html">ไทย</option><option value="zh" lang="zh" data-url="/zh/site-privacy.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/zh-Hant/site-privacy.html">繁體中文</option><option value="ko" lang="ko" data-url="/ko/site-privacy.html">한국어</option><option value="ja" lang="ja" data-url="/ja/site-privacy.html">日本語</option><option value="kk" lang="kk" data-url="/kk/site-privacy.html" selected>Қазақша</option><option value="ky" lang="ky" data-url="/ky/site-privacy.html">Кыргызча</option><option value="be" lang="be" data-url="/be/site-privacy.html">Беларуская</option><option value="bg" lang="bg" data-url="/bg/site-privacy.html">Български</option><option value="ru" lang="ru" data-url="/ru/site-privacy.html">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
   </label>
   <button class="theme" id="theme" type="button"></button>
 </div></div>
