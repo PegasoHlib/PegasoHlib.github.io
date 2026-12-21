@@ -1,11 +1,11 @@
 {
-    "versionCode":  5000,
-    "versionName":  "0.50.0",
+    "versionCode":  5001,
+    "versionName":  "0.50.1",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "5c3b6fd3830578544b732ac8d5cc3c4ef4e855ad3b881dd6fbd7a80ac758506a",
-    "size":  347464677,
+    "sha256":  "2914e96701416d8fd18ad79d4188e87e20a60a648e7a54327177d0f23ee1575c",
+    "size":  347479346,
     "notes":  {
-                  "uk":  "Кожне місто тепер окреме: своя назва, картка, люди й будинки. Ватикан, Монако й малі острівні країни мають справжній розмір. Гори з висоти 2000 км і Єгипет із 200 км мерехтять значно менше. Міста більше не стоять у воді. Картка провінції показує, скільки людей живе в містах. У бронзовій добі міста видно здалеку, поселень стало 156 замість 71 (нові видно в новій грі).",
-                  "en":  "Every town is its own now: name, card, people and houses. The Vatican, Monaco and the small island countries have their real size. Mountains from 2000 km and Egypt from 200 km flicker much less. Towns no longer stand in water. A province\u0027s card shows how many of its people live in cities. Bronze Age cities show from afar, and there are 156 settlements instead of 71 (start a new game to see the new ones)."
+                  "uk":  "Міста більше не накладаються одне на одного: кожен шматок забудови належить рівно одному місту, і нічиїх передмість не лишилося. Обране місто трохи світліше за сусідів, а натиснути можна на будь-який його шматок. Мілан стоїть на своїй землі, а Лондон, Гонконг і Сінгапур цілі, разом із людьми своїх районів.",
+                  "en":  "Cities no longer overlap: every piece of built-up land belongs to exactly one town, and no suburb is left without one. The city you pick is a little brighter than its neighbours, and you can tap any part of it. Milan stands on its own land, and London, Hong Kong and Singapore are whole, together with the people of their districts."
               }
 }
