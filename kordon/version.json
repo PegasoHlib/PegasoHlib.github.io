@@ -1,11 +1,11 @@
 {
-    "versionCode":  5400,
-    "versionName":  "0.54.0",
+    "versionCode":  5500,
+    "versionName":  "0.55.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "d42d6eadb68b5120190bdc88dc1b809928e01858a23686b3df33bbc9e61e972d",
-    "size":  368260060,
+    "sha256":  "652242f0c28b019cc50d36d0c50182f27944451b56193b1f88f6458d3e85827f",
+    "size":  389257097,
     "notes":  {
-                  "uk":  "Оновлення тепер менші: музика більше не качається щоразу. Перший раз вона завантажиться сама через Wi-Fi й далі залишиться; на мобільному інтернеті є кнопка в налаштуваннях.",
-                  "en":  "Updates are smaller now: the music no longer comes with each of them. It downloads once by itself on Wi-Fi and stays; on mobile data there is a button in the settings."
+                  "uk":  "Справжні дерева й заново зроблені міста, спокійні гори згори, вода без смужок. Гра малює менше зайвого, тож має йти легше. У налаштуваннях з\u0027явилася гучність музики й звуків, а в грі самі звуки.",
+                  "en":  "Real trees and cities made anew, calm mountains from high up, water without stripes. The game draws less that is not seen, so it should run lighter. Settings now have the volume of music and sounds, and the game has sounds."
               }
 }
