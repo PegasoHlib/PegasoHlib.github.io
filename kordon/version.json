@@ -1,11 +1,11 @@
 {
-    "versionCode":  5100,
-    "versionName":  "0.51.0",
+    "versionCode":  5200,
+    "versionName":  "0.52.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "8a97cfa05e9b446b37052adf61264390324723d5bdcb1aa85e6fb13fd6e2dfcc",
-    "size":  391965828,
+    "sha256":  "2d601aba23008f692f84bedd67db18bef634799630ae02b27ed7686edb96af66",
+    "size":  413121677,
     "notes":  {
-                  "uk":  "Мапа більше не мерехтить: гори, ліси й міста спокійні на всіх висотах, а смужка між верхньою та нижньою картою зникла. Музика: 26 нових мелодій, окремо для сучасного світу й бронзової доби, для миру й для війни.",
-                  "en":  "The map no longer flickers: mountains, woods and cities stay calm at every height, and the stripe between the upper and lower map is gone. Music: 26 new tracks, separate ones for the modern world and the Bronze Age, for peace and for war."
+                  "uk":  "Екран завантаження: 61 справжня картина з усього світу, від давнини до 1940 року, поруч підпис із місцем, роком, автором і короткою історією. Українські тексти про війну й дипломатію виправлено: назви країн і числа тепер стоять правильно.",
+                  "en":  "Loading screen: 61 real paintings from all over the world, from antiquity to 1940, each with its place, year, painter and a short story. Ukrainian texts about war and diplomacy corrected."
               }
 }
