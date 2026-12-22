@@ -160,7 +160,7 @@ td:last-child{font-weight:600;color:var(--ink)}
     <img class="logo" src="../icon-256.png?v=5d3f24cc" alt="" width="76" height="76">
     <p class="app">Kadr</p>
     <h1>隱私權政策</h1>
-    <p class="date">最後更新：2026年11月6日</p>
+    <p class="date">最後更新：2026年12月22日</p>
     <p class="lead">Kadr 是 PegasoHlib 開發的一款免費 Windows 影片與相片編輯器。本政策說明 Kadr 如何處理資料。簡單來說：你的影片、相片和專案留在你的電腦上，不會傳送任何內容給開發者。</p>
   </header>
 
@@ -184,12 +184,12 @@ td:last-child{font-weight:600;color:var(--ink)}
 
   <section class="card sec" id="zh-Hant-data">
     <div class="sechead"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="M16 10.5l5.5-3v9l-5.5-3z"/></svg><h2>你的影片、相片和專案</h2></div>
-    <p>Kadr 會開啟你新增到專案中的影片、相片和音樂，以及你在相片編輯器中開啟的相片，並直接在你的電腦上處理它們。專案（<code>.kadr</code>、<code>.kadrimg</code>）、匯出的 MP4、GIF 和 MP3 檔案以及圖片，都儲存在你選擇的位置。專案檔案包含你的媒體檔案的路徑，相片專案包含圖層。Kadr 不會上傳它們，不會把它們複製到其他任何地方，也不會把它們傳送給開發者。匯出時，它會在 Windows 暫存資料夾中使用暫存檔，並在之後刪除它們。</p>
+    <p>Kadr 會開啟你新增到專案中的影片、相片和音樂，以及你在相片編輯器中開啟的相片，並直接在你的電腦上處理它們。專案（<code>.kadr</code>、<code>.kadrimg</code>）、匯出的 MP4、GIF 和 MP3 檔案以及圖片，都儲存在你選擇的位置。專案檔案包含你的媒體檔案的路徑，相片專案包含圖層。Kadr 不會上傳它們，也不會把它們傳送給開發者。靜止影格和倒轉播放的片段會以新檔案的形式儲存在 <code>Videos\Kadr</code>。匯出時，它會在 Windows 暫存資料夾中使用暫存檔，並在之後刪除它們。</p>
     
   </section>
   <section class="card sec" id="zh-Hant-stored">
     <div class="sechead"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg><h2>Kadr 在你的電腦上儲存什麼</h2></div>
-    <ul><li>在 Windows 登錄的 <code>HKCU\Software\PegasoHlib\Kadr</code> 下：設定（主題、文字大小、語言、更新的自動下載、在顯示卡上執行 AI）、最多 20 個最近專案的路徑、你最近使用的資料夾、視窗位置，以及（如果你輸入了的話）你的 ElevenLabs API 金鑰，它用 Windows DPAPI 加密，只有這台電腦上你的 Windows 使用者才能解密；</li><li>在 <code>%LOCALAPPDATA%\Kadr</code> 中：開啟的影片專案的自動儲存（用於當機後復原；相片專案不會自動儲存）、畫面縮圖和音訊波形的快取、你最近專案的小預覽圖、已下載的 AI 模型，以及最近下載的安裝程式。</li></ul><p>舊版的應用程式使用資料夾 <code>%LOCALAPPDATA%\PegasoCut</code>；Kadr 會自動把它移到新的位置。</p><p>安裝程式只為你的 Windows 使用者安裝 Kadr，不需要管理員權限，只寫入你自己的使用者區域。如果你勾選了該選項，它還會為你的使用者註冊 <code>.kadr</code> 和 <code>.kadrimg</code> 檔案。Kadr 不宣告任何特殊權限，也沒有裝置識別碼：它的檔名中沒有任何內容來自你的電腦。</p>
+    <ul><li>在 Windows 登錄的 <code>HKCU\Software\PegasoHlib\Kadr</code> 下：設定（主題、文字大小、語言、更新的自動下載、在顯示卡上執行 AI）、最多 20 個最近專案的路徑、你最近使用的資料夾、視窗位置，以及（如果你輸入了的話）你的 ElevenLabs API 金鑰，它用 Windows DPAPI 加密，只有這台電腦上你的 Windows 使用者才能解密；</li><li>在 <code>%LOCALAPPDATA%\Kadr</code> 中：開啟的影片專案的自動儲存（用於當機後復原；相片專案不會自動儲存）、畫面縮圖和音訊波形的快取、你最近專案的小預覽圖、已下載的 AI 模型，以及最近下載的安裝程式。</li></ul><p><code>%LOCALAPPDATA%\Kadr</code> 資料夾還保存匯入的色彩檔案（LUT）、已儲存的預設，以及靜止影格和倒轉片段的清單（含檔案路徑）。</p><p>舊版的應用程式使用資料夾 <code>%LOCALAPPDATA%\PegasoCut</code>；Kadr 會自動把它移到新的位置。</p><p>安裝程式只為你的 Windows 使用者安裝 Kadr，不需要管理員權限，只寫入你自己的使用者區域。如果你勾選了該選項，它還會為你的使用者註冊 <code>.kadr</code> 和 <code>.kadrimg</code> 檔案。Kadr 不宣告任何特殊權限，也沒有裝置識別碼：它的檔名中沒有任何內容來自你的電腦。</p>
     
   </section>
   <section class="card sec" id="zh-Hant-internet">
@@ -219,7 +219,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   </section>
   <section class="card sec" id="zh-Hant-delete">
     <div class="sechead"><svg class="ic tile t7" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M9.5 6.5V4h5v2.5M6 6.5l1 14h10l1-14M10 10.5v6M14 10.5v6"/></svg><h2>刪除 Kadr 及其資料</h2></div>
-    <p>在 Windows 設定 → 應用程式中解除安裝 Kadr。解除安裝程式會移除程式和檔案關聯，但不會移除登錄機碼 <code>HKCU\Software\PegasoHlib\Kadr</code>（設定、最近專案的路徑和加密的 ElevenLabs 金鑰）或資料夾 <code>%LOCALAPPDATA%\Kadr</code>（自動儲存、快取、預覽圖、模型、最近的安裝程式）。</p><p>要把它們也一併移除，請刪除該資料夾，並在登錄編輯程式（<code>regedit</code>）中刪除該登錄機碼。如果你只想讓它忘記 ElevenLabs 金鑰，也可以在 Kadr 的「設定」中清除它。你自己的影片、相片、專案和匯出檔案會留在你儲存的位置，直到你把它們刪除。</p>
+    <p>在 Windows 設定 → 應用程式中解除安裝 Kadr。解除安裝程式會移除程式和檔案關聯，但不會移除登錄機碼 <code>HKCU\Software\PegasoHlib\Kadr</code>（設定、最近專案的路徑和加密的 ElevenLabs 金鑰）或資料夾 <code>%LOCALAPPDATA%\Kadr</code>（自動儲存、快取、預覽圖、模型、最近的安裝程式）。</p><p>要把它們也一併移除，請刪除該資料夾，並在登錄編輯程式（<code>regedit</code>）中刪除該登錄機碼。如果你只想讓它忘記 ElevenLabs 金鑰，也可以在 Kadr 的「設定」中清除它。你自己的影片、相片、專案和匯出檔案會留在你儲存的位置，直到你把它們刪除。<code>Videos\Kadr</code> 中的靜止影格和倒轉片段也會保留。</p>
     
   </section>
   <section class="card sec" id="zh-Hant-changes">

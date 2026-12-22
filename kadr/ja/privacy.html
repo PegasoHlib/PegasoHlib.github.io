@@ -160,7 +160,7 @@ td:last-child{font-weight:600;color:var(--ink)}
     <img class="logo" src="../icon-256.png?v=5d3f24cc" alt="" width="76" height="76">
     <p class="app">Kadr</p>
     <h1>プライバシーポリシー</h1>
-    <p class="date">最終更新: 2026年11月6日</p>
+    <p class="date">最終更新: 2026年12月22日</p>
     <p class="lead">Kadr は、PegasoHlib が作った Windows 向けの無料動画・写真編集ソフトです。このポリシーでは、Kadr がデータをどう扱うかを説明します。要するに、動画、写真、プロジェクトはあなたのコンピューターに残り、開発者には何も送られません。</p>
   </header>
 
@@ -184,12 +184,12 @@ td:last-child{font-weight:600;color:var(--ink)}
 
   <section class="card sec" id="ja-data">
     <div class="sechead"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="M16 10.5l5.5-3v9l-5.5-3z"/></svg><h2>あなたの動画、写真、プロジェクト</h2></div>
-    <p>Kadr は、プロジェクトに追加した動画、写真、音楽と、写真エディターで開いた写真を開き、あなたのコンピューター上でそのまま処理します。プロジェクト(<code>.kadr</code>、<code>.kadrimg</code>)、書き出した MP4、GIF、MP3 のファイルと画像は、あなたが選んだ場所に保存されます。プロジェクトファイルにはメディアファイルのパスが、写真プロジェクトにはレイヤーが含まれます。Kadr がそれらをアップロードしたり、ほかの場所にコピーしたり、開発者に送信したりすることはありません。書き出し中は、Windows の一時フォルダに一時ファイルを使い、終わったら削除します。</p>
+    <p>Kadr は、プロジェクトに追加した動画、写真、音楽と、写真エディターで開いた写真を開き、あなたのコンピューター上でそのまま処理します。プロジェクト(<code>.kadr</code>、<code>.kadrimg</code>)、書き出した MP4、GIF、MP3 のファイルと画像は、あなたが選んだ場所に保存されます。プロジェクトファイルにはメディアファイルのパスが、写真プロジェクトにはレイヤーが含まれます。Kadr がそれらをアップロードしたり、開発者に送信したりすることはありません。フリーズフレームと逆再生クリップは、新しいファイルとして <code>Videos\Kadr</code> に保存されます。書き出し中は、Windows の一時フォルダに一時ファイルを使い、終わったら削除します。</p>
     
   </section>
   <section class="card sec" id="ja-stored">
     <div class="sechead"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg><h2>Kadr が PC に保存するもの</h2></div>
-    <ul><li>Windows レジストリの <code>HKCU\Software\PegasoHlib\Kadr</code> に: 設定(テーマ、文字サイズ、言語、アップデートの自動ダウンロード、グラフィックスカードでの AI)、最近のプロジェクト最大20件のパス、最後に使ったフォルダ、ウィンドウの位置、そして入力した場合は ElevenLabs の API キー。このキーは、この PC のあなたの Windows ユーザーだけが復号できるよう、Windows DPAPI で暗号化されます。</li><li><code>%LOCALAPPDATA%\Kadr</code> に: 開いている動画プロジェクトの自動保存(クラッシュ後の復元用です。写真プロジェクトは自動保存されません)、フレームのサムネイルと音声の波形のキャッシュ、最近のプロジェクトの小さなプレビュー画像、一度ダウンロードした AI モデル、最後にダウンロードしたインストーラー。</li></ul><p>以前のバージョンのアプリは <code>%LOCALAPPDATA%\PegasoCut</code> フォルダーを使っていました。Kadr はこれを自動で新しい場所に移します。</p><p>インストーラーは、あなたの Windows ユーザーにだけ Kadr をインストールし、管理者権限は不要で、あなた自身のユーザー領域にしか書き込みません。オプションにチェックを入れると、あなたのユーザー用に <code>.kadr</code> と <code>.kadrimg</code> ファイルも関連付けます。Kadr は特別な権限を宣言せず、デバイスの識別子も持ちません。ファイル名に、あなたの PC から得られたものは何もありません。</p>
+    <ul><li>Windows レジストリの <code>HKCU\Software\PegasoHlib\Kadr</code> に: 設定(テーマ、文字サイズ、言語、アップデートの自動ダウンロード、グラフィックスカードでの AI)、最近のプロジェクト最大20件のパス、最後に使ったフォルダ、ウィンドウの位置、そして入力した場合は ElevenLabs の API キー。このキーは、この PC のあなたの Windows ユーザーだけが復号できるよう、Windows DPAPI で暗号化されます。</li><li><code>%LOCALAPPDATA%\Kadr</code> に: 開いている動画プロジェクトの自動保存(クラッシュ後の復元用です。写真プロジェクトは自動保存されません)、フレームのサムネイルと音声の波形のキャッシュ、最近のプロジェクトの小さなプレビュー画像、一度ダウンロードした AI モデル、最後にダウンロードしたインストーラー。</li></ul><p><code>%LOCALAPPDATA%\Kadr</code> フォルダには、読み込んだカラーファイル（LUT）、保存したプリセット、フリーズフレームと逆再生クリップの一覧（ファイルのパス付き）も保存されます。</p><p>以前のバージョンのアプリは <code>%LOCALAPPDATA%\PegasoCut</code> フォルダーを使っていました。Kadr はこれを自動で新しい場所に移します。</p><p>インストーラーは、あなたの Windows ユーザーにだけ Kadr をインストールし、管理者権限は不要で、あなた自身のユーザー領域にしか書き込みません。オプションにチェックを入れると、あなたのユーザー用に <code>.kadr</code> と <code>.kadrimg</code> ファイルも関連付けます。Kadr は特別な権限を宣言せず、デバイスの識別子も持ちません。ファイル名に、あなたの PC から得られたものは何もありません。</p>
     
   </section>
   <section class="card sec" id="ja-internet">
@@ -219,7 +219,7 @@ td:last-child{font-weight:600;color:var(--ink)}
   </section>
   <section class="card sec" id="ja-delete">
     <div class="sechead"><svg class="ic tile t7" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M9.5 6.5V4h5v2.5M6 6.5l1 14h10l1-14M10 10.5v6M14 10.5v6"/></svg><h2>Kadr とそのデータの削除</h2></div>
-    <p>Windows の設定 → アプリで Kadr をアンインストールしてください。アンインストーラーは、プログラムとファイルの関連付けを削除しますが、レジストリキー <code>HKCU\Software\PegasoHlib\Kadr</code>(設定、最近のプロジェクトのパス、暗号化された ElevenLabs のキー)と、フォルダ <code>%LOCALAPPDATA%\Kadr</code>(自動保存、キャッシュ、プレビュー、モデル、最後のインストーラー)は削除しません。</p><p>これらも削除するには、そのフォルダを削除し、レジストリエディター(<code>regedit</code>)でレジストリキーを削除してください。ElevenLabs のキーだけを消したい場合は、Kadr の設定で消去することもできます。あなた自身の動画、写真、プロジェクト、書き出したファイルは、あなたが削除するまで、保存した場所に残ります。</p>
+    <p>Windows の設定 → アプリで Kadr をアンインストールしてください。アンインストーラーは、プログラムとファイルの関連付けを削除しますが、レジストリキー <code>HKCU\Software\PegasoHlib\Kadr</code>(設定、最近のプロジェクトのパス、暗号化された ElevenLabs のキー)と、フォルダ <code>%LOCALAPPDATA%\Kadr</code>(自動保存、キャッシュ、プレビュー、モデル、最後のインストーラー)は削除しません。</p><p>これらも削除するには、そのフォルダを削除し、レジストリエディター(<code>regedit</code>)でレジストリキーを削除してください。ElevenLabs のキーだけを消したい場合は、Kadr の設定で消去することもできます。あなた自身の動画、写真、プロジェクト、書き出したファイルは、あなたが削除するまで、保存した場所に残ります。<code>Videos\Kadr</code> のフリーズフレームと逆再生クリップも残ります。</p>
     
   </section>
   <section class="card sec" id="ja-changes">
