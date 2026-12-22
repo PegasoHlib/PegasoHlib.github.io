@@ -141,7 +141,6 @@ main{max-width:960px}
 .qr p{margin:0;font-size:14px;color:var(--ink2)}
 @media (min-width:900px) and (hover:hover){.qr{display:flex}}
 .also{margin:28px 0 0;color:var(--ink2);font-size:15px;text-align:center;text-wrap:balance}
-.grid.n2>:last-child:nth-child(odd){grid-column:1/-1}
 .count .mini{width:15px;height:15px}
 .count b{color:var(--ink2);font-variant-numeric:tabular-nums}
 .pill{display:inline-block;margin:18px 0 0;font-size:13px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:999px;padding:4px 12px}
@@ -170,11 +169,34 @@ main{max-width:960px}
 .steps p{margin:0;color:rgba(255,255,255,.75);font-size:15px}
 .features{margin-top:48px}
 .sub{margin:-4px 0 14px;color:var(--ink2)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (min-width:760px){.grid.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:900px){.grid.n4{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.feat h3{margin:12px 0 4px;font-size:17.5px;line-height:1.3}
-.feat p{margin:0;color:var(--ink2);font-size:15.5px}
+.spots{display:grid;gap:14px;margin-bottom:34px}
+.spot{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:24px;background:color-mix(in srgb,var(--g1) 16%,var(--surface))}
+.say{padding:26px 26px 0}
+.say h3{margin:0 0 6px;font:700 20px/1.25 Unbounded,Onest,system-ui,sans-serif;letter-spacing:-.01em}
+.say p{margin:0;font-size:16px}
+.see{position:relative;margin-top:22px;overflow:hidden;flex:1}
+.see img{display:block;height:auto}
+.tall .see{height:330px;flex:none;margin-top:auto;padding-top:24px}
+.tall .see img{width:252px;margin:0 auto;border-radius:30px;border:6px solid #0B0D12;background:#0B0D12}
+.low .see img{height:330px;object-fit:cover;object-position:0 100%}
+.land .see img{width:calc(100% - 26px);margin-inline-start:26px;border-start-start-radius:12px}
+.land .see{display:flex;align-items:flex-end}
+@media (min-width:780px){
+  .spots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spot.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .spot.wide .say{padding:30px}
+  .spot.wide .say h3{font-size:24px}
+  .spot.wide .see{margin:0;padding-top:34px;height:340px}
+  .spot.wide.land{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .spot.wide.land .see{display:block;height:360px}
+  .spot.wide.land .see img{width:max(100% + 20px,620px);max-width:none;margin:0}
+}
+.list{display:grid;gap:22px 40px}
+@media (min-width:700px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 14px}
+.li .ic{width:24px;height:24px;color:var(--accent)}
+.li h3{margin:0 0 3px;font-size:17px;line-height:1.4}
+.li p{margin:0;color:var(--ink2);font-size:15.5px}
 .faq{margin-top:40px}
 .faqs{border-top:1px solid var(--line)}
 .faqs details{border-bottom:1px solid var(--line)}
@@ -200,10 +222,7 @@ main{max-width:960px}
   .steps h3{margin:4px 0 4px}
   .private{flex-direction:column;padding:22px}
   .private .btn{width:100%}
-  .grid,.grid.n3,.grid.n4{grid-template-columns:1fr;gap:10px}
-  .feat{display:grid;grid-template-columns:40px 1fr;gap:2px 14px;padding:16px}
-  .feat .tile{grid-row:span 2}
-  .feat h3{margin:0;align-self:end}
+  .say{padding:22px 20px 0}
   .faqs summary{padding:14px 16px}
   .faqs details p{padding:0 16px 16px}
 }
@@ -219,31 +238,47 @@ main{max-width:960px}
 .apps{margin-top:40px;scroll-margin-top:76px}
 .appgrid{display:grid;gap:14px}
 @media (min-width:780px){.appgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.card.app{display:flex;flex-direction:column;padding:22px;border-radius:24px;scroll-margin-top:84px;min-width:0}
+.card.app{display:flex;flex-direction:column;padding:0;overflow:hidden;border-radius:24px;scroll-margin-top:84px;min-width:0}
+.card.app .body{display:flex;flex-direction:column;flex:1;min-width:0;padding:20px 22px 22px}
+.pic{display:block;overflow:hidden}
+.field{display:block;position:relative;height:264px;overflow:hidden;background:color-mix(in srgb,var(--a) 20%,var(--surface2))}
+.field img{position:absolute;display:block;height:auto;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.field .ph{width:172px;border-radius:22px;border:5px solid #0B0D12;background:#0B0D12}
+.field .pc{border-radius:12px}
+.two .ph{left:calc(50% - 184px);top:30px}
+.two .ph+.ph{left:calc(50% + 12px);top:66px}
+.win .pc{width:calc(100% + 16px);left:28px;top:30px}
+.mix .pc{width:calc(100% - 74px);left:24px;top:30px}
+.mix .ph{width:132px;left:auto;right:24px;top:62px;border-radius:18px;border-width:4px;border-color:#3A4254}
+@media (hover:hover){.card.app:hover .field img{transform:translateY(-6px)}}
 .card.app .top{display:flex;align-items:center;gap:14px}
 .card.app .ico{flex:none;display:block;border-radius:18px}
-.card.app .ico img{display:block;width:60px;height:60px;border-radius:18px;box-shadow:0 10px 24px -12px var(--a)}
+.card.app .ico img{display:block;width:60px;height:60px;border-radius:18px}
 .card.app .id{min-width:0}
-.cat{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:0;font-size:14px;font-weight:600;color:color-mix(in srgb,var(--a) 60%,var(--ink))}
-.cat .badge{padding:2px 9px;border-radius:99px;background:color-mix(in srgb,var(--a) 16%,transparent);border:1px solid color-mix(in srgb,var(--a) 45%,transparent)}
-.card.app h3{margin:2px 0 0;font:700 22px/1.2 Unbounded,Onest,system-ui,sans-serif;letter-spacing:-.01em}
+.card.app h3{margin:0;font:700 22px/1.2 Unbounded,Onest,system-ui,sans-serif;letter-spacing:-.01em}
 .card.app h3 a{color:var(--ink);text-decoration:none}
-.card.app .tl{margin:16px 0 4px;font-size:17px;font-weight:700;line-height:1.4}
-.card.app .ld{margin:0;color:var(--ink2);font-size:15.5px}
+.card.app .tl{margin:4px 0 0;font-size:16px;font-weight:600;line-height:1.35}
+.card.app .ld{margin:14px 0 0;color:var(--ink2);font-size:15.5px}
 .card.app .chips{margin-top:14px}
-.card.app .chips span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink2);background:var(--surface2);padding:4px 12px}
+.card.app .chips span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink2);background:var(--surface2);border-color:transparent;padding:4px 12px}
+.card.app .chips .badge{color:var(--ink);background:color-mix(in srgb,var(--a) 22%,var(--surface))}
 .card.app .chips .ic{width:15px;height:15px}
 .card.app .chips .ver{font-variant-numeric:tabular-nums}
 .card.app .chips .ver:empty,.card.app .chips span[hidden]{display:none}
 .card.app .chips .count b{font-weight:600;font-variant-numeric:tabular-nums}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:18px}
-.acts .btn{width:auto;flex:1 1 180px;min-height:50px;font-size:15.5px}
-.acts .btn.primary{min-height:52px;font-size:16px;flex-basis:100%}
-.card.app.wide{grid-column:1/-1;display:grid;gap:20px}
-@media (min-width:780px){.card.app.wide{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:28px}}
-.wide .body{display:flex;flex-direction:column;min-width:0}
-.pic{display:block;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:var(--surface2)}
-.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.acts .btn{width:auto;flex:1 1 auto;min-height:48px;padding:10px 14px;font-size:15px}
+.acts .btn.primary{flex-basis:100%}
+.card.app.wide{grid-column:1/-1}
+.wide .pic img{display:block;width:100%;height:100%;object-fit:cover}
+.wide .pic{aspect-ratio:16/9;background:var(--surface2)}
+@media (min-width:780px){
+  .card.app.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+  .wide .body{padding:28px;justify-content:center}
+  .wide .acts{margin-top:0}
+  .wide .pic{order:1;aspect-ratio:auto;min-height:320px;position:relative}
+  .wide .pic img{position:absolute;inset:0}
+}
 .private{background:var(--surface);border-color:var(--line);color:var(--ink);box-shadow:var(--shadow)}
 .private p{color:var(--ink2)}
 .private .me{flex:none;width:56px;height:56px;border-radius:16px}
@@ -257,7 +292,12 @@ main{max-width:960px}
 .reach .actions{margin-top:18px}
 @media (max-width:620px){
   .row img{width:60px;height:60px;border-radius:17px}
-  .card.app{padding:18px}
+  .field{height:228px}
+  .field .ph{width:150px}
+  .two .ph{left:calc(50% - 160px);top:26px}
+  .two .ph+.ph{left:calc(50% + 10px);top:56px}
+  .mix .ph{width:112px;right:18px;top:58px}
+  .card.app .body{padding:18px}
 }</style>
 </head>
 <body>
@@ -282,150 +322,141 @@ main{max-width:960px}
     <h2 class="eyebrow" id="a-ro">Aplicații și jocuri</h2>
     <p class="sub">Aplicațiile găsesc singure versiunile noi, iar tu le instalezi cu o singură atingere.</p>
     <div class="appgrid">
-<article class="card app" id="ro-khronometr" style="--g1:#1A73E8;--g2:#4285F4;--on-accent:#fff;--a:#1A73E8">
+<article class="card app" id="ro-khronometr" style="--g1:#1A73E8;--g2:#4285F4;--on-accent:#fff;--a:#1A73E8"><a class="pic" href="../khronometr/ro/" tabindex="-1" aria-hidden="true"><span class="field mix"><img class="pc" src="../assets/cards/khronometr-pc-home.webp?v=a23f3257" alt="" width="1180" height="772" loading="lazy"><img class="ph" src="../assets/cards/khronometr-phone-home.webp?v=8aafa223" alt="" width="540" height="1165" loading="lazy"></span></a><div class="body">
       <div class="top">
         <a class="ico" href="../khronometr/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/khronometr.svg?v=231fb045" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Timp pe ecran</p>
           <h3><a href="../khronometr/ro/">Khronometr</a></h3>
+          <p class="tl">Timpul tău pe ecran, dintotdeauna</p>
         </div>
       </div>
-      <p class="tl">Timpul tău pe ecran, dintotdeauna</p>
       <p class="ld">Cât timp ai petrecut în fiecare aplicație și joc – nu doar în ultimele săptămâni, ci pe toată perioada. De pe telefon, tabletă și PC, împreună.</p>
       <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="khronometr">v0.50.3 · 5,7 MB</span></div>
       <div class="acts">
         <a class="btn primary" data-dl="khronometr" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/khronometr-v0.50.3/Khronometr-0.50.3.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>Descarcă APK</span></a>
         <a class="btn" href="../khronometr/ro/"><span>Despre aplicație</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn" href="../khronometr/pc/ro/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><span>Pentru Windows</span></a>
-      </div></article>
-<article class="card app" id="ro-kraplya" style="--g1:#2F7BFF;--g2:#13A77E;--on-accent:#fff;--a:#3A8DFF">
+      </div></div></article>
+<article class="card app" id="ro-kraplya" style="--g1:#2F7BFF;--g2:#13A77E;--on-accent:#fff;--a:#3A8DFF"><a class="pic" href="../kraplya/ro/" tabindex="-1" aria-hidden="true"><span class="field two"><img class="ph" src="../assets/cards/kraplya-today.webp?v=42cc3209" alt="" width="540" height="1165" loading="lazy"><img class="ph" src="../assets/cards/kraplya-timer.webp?v=8211dc3b" alt="" width="540" height="1165" loading="lazy"></span></a><div class="body">
       <div class="top">
         <a class="ico" href="../kraplya/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/kraplya.svg?v=7dfae9d3" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Obiceiuri</p>
           <h3><a href="../kraplya/ro/">Kraplya</a></h3>
+          <p class="tl">Urmărirea obiceiurilor cu cronometru</p>
         </div>
       </div>
-      <p class="tl">Urmărirea obiceiurilor cu cronometru</p>
       <p class="ld">Stabilește un obiectiv pentru fiecare obicei, pornește cronometrul când exersezi și privește cum săptămâna se umple picătură cu picătură. Simplu, calm și privat.</p>
       <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kraplya">v0.9.25 · 11 MB</span></div>
       <div class="acts">
         <a class="btn primary" data-dl="kraplya" href="https://github.com/PegasoHlib/kraplya/releases/download/v0.9.25/Kraplya-0.9.25.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>Descarcă APK</span></a>
         <a class="btn" href="../kraplya/ro/"><span>Despre aplicație</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
-      </div></article>
-<article class="card app" id="ro-slid" style="--g1:#E8552C;--g2:#FF8A4C;--on-accent:#fff;--a:#FF6A3D">
+      </div></div></article>
+<article class="card app" id="ro-slid" style="--g1:#E8552C;--g2:#FF8A4C;--on-accent:#fff;--a:#FF6A3D"><a class="pic" href="../slid/ro/" tabindex="-1" aria-hidden="true"><span class="field two"><img class="ph" src="../assets/cards/slid-day.webp?v=5fcc7f63" alt="" width="540" height="1165" loading="lazy"><img class="ph" src="../assets/cards/slid-overview.webp?v=3b7e83a3" alt="" width="540" height="1165" loading="lazy"></span></a><div class="body">
       <div class="top">
         <a class="ico" href="../slid/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/slid.svg?v=0b30694d" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Cronologie</p>
           <h3><a href="../slid/ro/">Slid</a></h3>
+          <p class="tl">Cronologia ta, zi de zi</p>
         </div>
       </div>
-      <p class="tl">Cronologia ta, zi de zi</p>
       <p class="ld">Slid păstrează povestea locurilor tale: unde mergi, drumurile dintre ele și fotografiile făcute acolo. Cronologia este stocată pe telefonul tău.</p>
       <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="slid">v0.9.23 · 29 MB</span></div>
       <div class="acts">
         <a class="btn primary" data-dl="slid" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/slid-v0.9.23/Slid-0.9.23.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>Descarcă APK</span></a>
         <a class="btn" href="../slid/ro/"><span>Despre aplicație</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
-      </div></article>
-<article class="card app" id="ro-kolys" style="--g1:#FFC673;--g2:#FF9550;--on-accent:#2A1606;--a:#FFB65C">
+      </div></div></article>
+<article class="card app" id="ro-kolys" style="--g1:#FFC673;--g2:#FF9550;--on-accent:#2A1606;--a:#FFB65C"><a class="pic" href="../kolys/ro/" tabindex="-1" aria-hidden="true"><span class="field two"><img class="ph" src="../assets/cards/kolys-sealed.webp?v=78ea3edf" alt="" width="540" height="1165" loading="lazy"><img class="ph" src="../assets/cards/kolys-home.webp?v=7de0150d" alt="" width="540" height="1165" loading="lazy"></span></a><div class="body">
       <div class="top">
         <a class="ico" href="../kolys/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/kolys.svg?v=7ca832e7" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Capsula timpului</p>
           <h3><a href="../kolys/ro/">Kolys</a></h3>
+          <p class="tl">O scrisoare pentru tine, în viitor</p>
         </div>
       </div>
-      <p class="tl">O scrisoare pentru tine, în viitor</p>
       <p class="ld">Scrie-ți o scrisoare, adaugă fotografii și sigileaz-o până în ziua aleasă. Kolys nu o arată mai devreme, iar în acea zi o notificare îți spune că este gata.</p>
       <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kolys">v0.9.6 · 5,8 MB</span></div>
       <div class="acts">
         <a class="btn primary" data-dl="kolys" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kolys-v0.9.6/Kolys-0.9.6.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>Descarcă APK</span></a>
         <a class="btn" href="../kolys/ro/"><span>Despre aplicație</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
-      </div></article>
-<article class="card app" id="ro-oberih" style="--g1:#2FD9FF;--g2:#2BF5A0;--on-accent:#04131A;--a:#1FB8C9">
+      </div></div></article>
+<article class="card app" id="ro-oberih" style="--g1:#2FD9FF;--g2:#2BF5A0;--on-accent:#04131A;--a:#1FB8C9"><a class="pic" href="../oberih/ro/" tabindex="-1" aria-hidden="true"><span class="field win"><img class="pc" src="../assets/cards/oberih-home.webp?v=00febb62" alt="" width="1180" height="772" loading="lazy"></span></a><div class="body">
       <div class="top">
         <a class="ico" href="../oberih/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/oberih-160.webp?v=458cbd6e" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Securitate</p>
           <h3><a href="../oberih/ro/">Oberih</a></h3>
+          <p class="tl">O aplicație independentă pentru Microsoft Defender</p>
         </div>
       </div>
-      <p class="tl">O aplicație independentă pentru Microsoft Defender</p>
       <p class="ld">Protecția o asigură Microsoft Defender, antivirusul integrat în Windows. Oberih îi arată starea, pornește scanări, explică fiecare setare în cuvinte simple și sugerează cum să fii mai în siguranță.</p>
       <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="oberih">v0.4.2 · 63 MB</span></div>
       <div class="acts">
         <a class="btn primary" data-dl="oberih" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/oberih-v0.4.2/Oberih-0.4.2.exe"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><span>Descarcă pentru Windows</span></a>
         <a class="btn" href="../oberih/ro/"><span>Despre aplicație</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
-      </div></article>
-<article class="card app" id="ro-kadr" style="--g1:#8B5CFF;--g2:#22B8F0;--on-accent:#fff;--a:#7B61FF">
+      </div></div></article>
+<article class="card app" id="ro-kadr" style="--g1:#8B5CFF;--g2:#22B8F0;--on-accent:#fff;--a:#7B61FF"><a class="pic" href="../kadr/ro/" tabindex="-1" aria-hidden="true"><span class="field win"><img class="pc" src="../assets/cards/kadr-text.webp?v=b18872da" alt="" width="1180" height="772" loading="lazy"></span></a><div class="body">
       <div class="top">
         <a class="ico" href="../kadr/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/kadr-160.webp?v=1367a180" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Editor video și foto</p>
           <h3><a href="../kadr/ro/">Kadr</a></h3>
+          <p class="tl">Un editor video și foto gratuit pentru Shorts și YouTube</p>
         </div>
       </div>
-      <p class="tl">Un editor video și foto gratuit pentru Shorts și YouTube</p>
       <p class="ld">Montează videoclipuri verticale pentru TikTok, Shorts și Reels sau videoclipuri obișnuite pentru YouTube și creează miniaturi, colaje și postări. Eliminarea fundalului și îmbunătățirea fotografiilor cu AI rulează pe propriul tău PC.</p>
       <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg>Windows</span><span class="ver" data-ver="kadr">v3.2.0 · 109 MB</span></div>
       <div class="acts">
         <a class="btn primary" data-dl="kadr" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kadr-v3.2.0/Kadr-Setup-3.2.0.exe"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8l7-1v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 12.5h7v6.7l-7-1zM12 12.5h8.5v8L12 19.4z"/></svg><span>Descarcă pentru Windows</span></a>
         <a class="btn" href="../kadr/ro/"><span>Despre aplicație</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
-      </div></article>
-<article class="card app wide" id="ro-zoryt" style="--g1:#FF7EB6;--g2:#A77BFF;--on-accent:#1E0F2E;--a:#E0559A"><div class="body">
+      </div></div></article>
+<article class="card app wide" id="ro-zoryt" style="--g1:#FF7EB6;--g2:#A77BFF;--on-accent:#1E0F2E;--a:#E0559A"><a class="pic" href="../zoryt/ro/" tabindex="-1" aria-hidden="true"><img src="../zoryt/img/live-hero.webp?v=47446823" alt="" width="1280" height="720" loading="lazy"></a><div class="body">
       <div class="top">
         <a class="ico" href="../zoryt/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/zoryt-160.webp?v=61e81d96" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Joc Roblox<span class="badge">În dezvoltare</span></p>
           <h3><a href="../zoryt/ro/">ZORYT</a></h3>
+          <p class="tl">Anime Training Simulator</p>
         </div>
       </div>
-      <p class="tl">Anime Training Simulator</p>
       <p class="ld">Satul tău a ars într-o singură noapte. Antrenează-te cu sensei Hanzo, capătă mai multă forță cu fiecare antrenament, învinge boși în lupte cu combo-uri și eliberează din întuneric lume după lume.</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.3 2.8l14.9 4-4 14.9-14.9-4z"/><path d="M10.7 9.2l4.1 1.1-1.1 4.1-4.1-1.1z"/></svg>Roblox</span><span class="ver" data-ver="zoryt"></span></div>
+      <div class="chips"><span class="badge">În dezvoltare</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.3 2.8l14.9 4-4 14.9-14.9-4z"/><path d="M10.7 9.2l4.1 1.1-1.1 4.1-4.1-1.1z"/></svg>Roblox</span><span class="ver" data-ver="zoryt"></span></div>
       <div class="acts">
         
         <a class="btn" href="../zoryt/ro/"><span>Despre joc</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
-      </div></div><a class="pic" href="../zoryt/ro/" tabindex="-1" aria-hidden="true"><img src="../zoryt/img/live-hero.webp?v=47446823" alt="" width="1280" height="720" loading="lazy"></a></article>
-<article class="card app wide" id="ro-kordon" style="--g1:#F7D46A;--g2:#E9A23B;--on-accent:#1D1405;--a:#F0C04A"><div class="body">
+      </div></div></article>
+<article class="card app wide" id="ro-kordon" style="--g1:#F7D46A;--g2:#E9A23B;--on-accent:#1D1405;--a:#F0C04A"><a class="pic" href="../kordon/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/kordon-alps.webp?v=92d19bbe" alt="" width="1280" height="720" style="object-position:0 50%" loading="lazy"></a><div class="body">
       <div class="top">
         <a class="ico" href="../kordon/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/kordon-160.webp?v=5da22dad" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Joc de strategie<span class="badge">În dezvoltare</span></p>
           <h3><a href="../kordon/ro/">KORDON</a></h3>
+          <p class="tl">Strategie prin istoria lumii</p>
         </div>
       </div>
-      <p class="tl">Strategie prin istoria lumii</p>
       <p class="ld">Un joc de strategie globală pe Pământul real, alcătuit din celule hexagonale. Joacă pe cont propriu, pe glob sau pe o hartă plată a lumii: condu economia unei țări, poartă războaie și încheie tratate.</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kordon">v0.52.0 · 413 MB</span></div>
+      <div class="chips"><span class="badge">În dezvoltare</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.5a6 6 0 0 1 12 0v7H6z"/><path d="M8 5l1.3 2M16 5l-1.3 2M9.5 13.5h.01M14.5 13.5h.01M3.5 11v5M20.5 11v5M9 17.5v3M15 17.5v3"/></svg>Android</span><span class="ver" data-ver="kordon">v0.54.0 · 368 MB</span></div>
       <div class="acts">
         <a class="btn primary" data-dl="kordon" href="https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><span>Descarcă versiunea de test</span></a>
         <a class="btn" href="../kordon/ro/"><span>Despre joc</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
-      </div></div><a class="pic" href="../kordon/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/kordon-alps.webp?v=92d19bbe" alt="" width="1280" height="720" loading="lazy"></a></article>
-<article class="card app wide" id="ro-soty" style="--g1:#F2C14E;--g2:#E9A23B;--on-accent:#0F1622;--a:#5B95F0"><div class="body">
+      </div></div></article>
+<article class="card app wide" id="ro-soty" style="--g1:#F2C14E;--g2:#E9A23B;--on-accent:#0F1622;--a:#5B95F0"><a class="pic" href="../soty/ro/" tabindex="-1" aria-hidden="true"><img src="../soty/img/shot-pc.webp?v=313dd279" alt="" width="1280" height="720" style="object-position:0 50%" loading="lazy"></a><div class="body">
       <div class="top">
         <a class="ico" href="../soty/ro/" tabindex="-1" aria-hidden="true"><img src="../assets/soty-160.webp?v=8eb2ac6d" alt="" width="60" height="60" loading="lazy"></a>
         <div class="id">
-          <p class="cat">Joc în browser<span class="badge">Versiune timpurie</span></p>
           <h3><a href="../soty/ro/">SOTY: Honeycomb Kingdoms</a></h3>
+          <p class="tl">O strategie pe ture despre state rivale, pe hexagoane</p>
         </div>
       </div>
-      <p class="tl">O strategie pe ture despre state rivale, pe hexagoane</p>
       <p class="ld">Condu unul dintre cele 2–4 state pe o hartă cu hexagoane. Joacă împotriva boților, cu un prieten pe același dispozitiv sau online cu prietenii, printr-un link. Alege unul dintre cele patru popoare, asediază orașe cu ziduri și alege între război, pace și alianțe.</p>
-      <div class="chips"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg>Browser</span><span class="ver" data-ver="soty"></span></div>
+      <div class="chips"><span class="badge">Versiune timpurie</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg>Browser</span><span class="ver" data-ver="soty"></span></div>
       <div class="acts">
         <a class="btn primary" href="../soty/play/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>Joacă în browser</span></a>
         <a class="btn" href="../soty/ro/"><span>Despre joc</span><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         
-      </div></div><a class="pic" href="../soty/ro/" tabindex="-1" aria-hidden="true"><img src="../soty/img/shot-pc.webp?v=313dd279" alt="" width="1280" height="720" loading="lazy"></a></article>
+      </div></div></article>
     </div>
   </section>
 

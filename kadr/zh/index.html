@@ -135,7 +135,6 @@ main{max-width:960px}
 .qr p{margin:0;font-size:14px;color:var(--ink2)}
 @media (min-width:900px) and (hover:hover){.qr{display:flex}}
 .also{margin:28px 0 0;color:var(--ink2);font-size:15px;text-align:center;text-wrap:balance}
-.grid.n2>:last-child:nth-child(odd){grid-column:1/-1}
 .count .mini{width:15px;height:15px}
 .count b{color:var(--ink2);font-variant-numeric:tabular-nums}
 .pill{display:inline-block;margin:18px 0 0;font-size:13px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:999px;padding:4px 12px}
@@ -164,11 +163,34 @@ main{max-width:960px}
 .steps p{margin:0;color:rgba(255,255,255,.75);font-size:15px}
 .features{margin-top:48px}
 .sub{margin:-4px 0 14px;color:var(--ink2)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (min-width:760px){.grid.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:900px){.grid.n4{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.feat h3{margin:12px 0 4px;font-size:17.5px;line-height:1.3}
-.feat p{margin:0;color:var(--ink2);font-size:15.5px}
+.spots{display:grid;gap:14px;margin-bottom:34px}
+.spot{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:24px;background:color-mix(in srgb,var(--g1) 16%,var(--surface))}
+.say{padding:26px 26px 0}
+.say h3{margin:0 0 6px;font:700 20px/1.25 Unbounded,Onest,system-ui,sans-serif;letter-spacing:-.01em}
+.say p{margin:0;font-size:16px}
+.see{position:relative;margin-top:22px;overflow:hidden;flex:1}
+.see img{display:block;height:auto}
+.tall .see{height:330px;flex:none;margin-top:auto;padding-top:24px}
+.tall .see img{width:252px;margin:0 auto;border-radius:30px;border:6px solid #0B0D12;background:#0B0D12}
+.low .see img{height:330px;object-fit:cover;object-position:0 100%}
+.land .see img{width:calc(100% - 26px);margin-inline-start:26px;border-start-start-radius:12px}
+.land .see{display:flex;align-items:flex-end}
+@media (min-width:780px){
+  .spots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spot.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .spot.wide .say{padding:30px}
+  .spot.wide .say h3{font-size:24px}
+  .spot.wide .see{margin:0;padding-top:34px;height:340px}
+  .spot.wide.land{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .spot.wide.land .see{display:block;height:360px}
+  .spot.wide.land .see img{width:max(100% + 20px,620px);max-width:none;margin:0}
+}
+.list{display:grid;gap:22px 40px}
+@media (min-width:700px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 14px}
+.li .ic{width:24px;height:24px;color:var(--accent)}
+.li h3{margin:0 0 3px;font-size:17px;line-height:1.4}
+.li p{margin:0;color:var(--ink2);font-size:15.5px}
 .faq{margin-top:40px}
 .faqs{border-top:1px solid var(--line)}
 .faqs details{border-bottom:1px solid var(--line)}
@@ -194,10 +216,7 @@ main{max-width:960px}
   .steps h3{margin:4px 0 4px}
   .private{flex-direction:column;padding:22px}
   .private .btn{width:100%}
-  .grid,.grid.n3,.grid.n4{grid-template-columns:1fr;gap:10px}
-  .feat{display:grid;grid-template-columns:40px 1fr;gap:2px 14px;padding:16px}
-  .feat .tile{grid-row:span 2}
-  .feat h3{margin:0;align-self:end}
+  .say{padding:22px 20px 0}
   .faqs summary{padding:14px 16px}
   .faqs details p{padding:0 16px 16px}
 }</style>
@@ -230,9 +249,9 @@ main{max-width:960px}
     
     </div>
     <div class="herofig"><div class="car" role="group" aria-roledescription="carousel">
-    <div class="track" tabindex="0"><figure class="slide"><img class="heroart" src="../img/en/text.webp?v=b18872da" alt="" width="1300" height="700"></figure><figure class="slide"><img class="heroart" src="../img/en/effects.webp?v=47862087" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/motion.webp?v=0a4e2f47" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/transitions.webp?v=cd9b7e2d" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/colour.webp?v=fece1567" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/words.webp?v=b3fbdbc4" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/translate.webp?v=c1ca7d53" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/cutout.webp?v=f28c4bea" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/export.webp?v=dd3ddeea" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/photo.webp?v=1df58c1c" alt="" width="1300" height="700" loading="lazy"></figure></div>
+    <div class="track" tabindex="0"><figure class="slide"><img class="heroart" src="../img/en/text.webp?v=b18872da" alt="" width="1300" height="700"></figure><figure class="slide"><img class="heroart" src="../img/en/effects.webp?v=47862087" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/motion.webp?v=0a4e2f47" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/words.webp?v=b3fbdbc4" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/cutout.webp?v=f28c4bea" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/export.webp?v=dd3ddeea" alt="" width="1300" height="700" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/photo.webp?v=1df58c1c" alt="" width="1300" height="700" loading="lazy"></figure></div>
     <button class="nav prev" type="button" tabindex="-1" aria-hidden="true"><svg class="ic flip flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="nav next" type="button" tabindex="-1" aria-hidden="true"><svg class="ic flip flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-    <div class="dots"><button type="button" aria-label="1 / 10" aria-current="true"></button><button type="button" aria-label="2 / 10"></button><button type="button" aria-label="3 / 10"></button><button type="button" aria-label="4 / 10"></button><button type="button" aria-label="5 / 10"></button><button type="button" aria-label="6 / 10"></button><button type="button" aria-label="7 / 10"></button><button type="button" aria-label="8 / 10"></button><button type="button" aria-label="9 / 10"></button><button type="button" aria-label="10 / 10"></button></div>
+    <div class="dots"><button type="button" aria-label="1 / 7" aria-current="true"></button><button type="button" aria-label="2 / 7"></button><button type="button" aria-label="3 / 7"></button><button type="button" aria-label="4 / 7"></button><button type="button" aria-label="5 / 7"></button><button type="button" aria-label="6 / 7"></button><button type="button" aria-label="7 / 7"></button></div>
   </div></div>
   </header>
 
@@ -243,18 +262,19 @@ main{max-width:960px}
 
   <section class="section features" aria-labelledby="f-zh">
     <h2 class="eyebrow" id="f-zh">视频编辑器</h2>
-    <div class="grid n4"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9 4.5-9 4.5-9-4.5z"/><path d="M3 12.5l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></svg><h3>多轨时间线</h3><p>大量视频和音频轨道，带有缩略图和波形。分割、修剪、编组、复合片段、多机位、标记，以及轨道锁定和独奏。</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19l5-14h1l5 14M5.8 14h7.4M15.5 19l2.8-7.5h.4L21.5 19M16.4 16.5h4.2"/></svg><h3>标题</h3><p>样式预设、你电脑上的任何字体、描边、背景框和动画出现效果。</p></div><div class="card feat"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><h3>转场和速度</h3><p>溶解、淡入黑场、滑动和缩放。速度从 0.1× 到 8×，并保持音高，还有片段内部的速度曲线。</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M20.5 16l-5-5-8.5 8.5"/></svg><h3>竖屏取景</h3><p>适应或填充，在预览中拖动图层，以及为照片和视频提供缓慢的缩放和平移。</p></div><div class="card feat"><svg class="ic tile t3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.2 0 1.8-.9 1.8-1.8 0-1.1-.9-1.5-.9-2.5s.8-1.7 1.8-1.7h2.3a3.5 3.5 0 0 0 3.5-3.5c0-4.2-3.8-7.5-8.5-7.5z"/><path d="M7.5 11.5h.01M10 7.5h.01M14.5 7.5h.01"/></svg><h3>色彩</h3><p>曲线、色轮、单一颜色调整、LUT、预设风格和自动校正。</p></div><div class="card feat"><svg class="ic tile t4" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><h3>声音</h3><p>录制人声、混音器、按视频时长调整音乐、人声与音乐分离、变声、降噪、均衡器、回声、节拍标记。音量最高可达 200%，导出时可以把响度调平到 −14 LUFS。</p></div><div class="card feat"><svg class="ic tile t7" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg><h3>字幕</h3><p>Kadr 在你的电脑上识别语音并自动排布字幕。导入和导出 <code>.srt</code>。也可以选择通过 ElevenLabs 识别，使用你自己的 API 密钥。Kadr 还能在你的电脑上把做好的字幕在 27 种语言之间互译。</p></div><div class="card feat"><svg class="ic tile t5" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="M16 10.5l5.5-3v9l-5.5-3z"/></svg><h3>导出</h3><p>MP4（H.264、H.265、AV1）、MOV（ProRes）、GIF、MP3 或 WAV，最高 4K、60 帧/秒。后台队列、显卡编码、指定文件大小、自定义配置。4K 有 AI 放大功能，没有受支持的显卡时会很慢。</p></div></div>
+    <div class="spots"><div class="spot land wide"><div class="say"><h3>转场和速度</h3><p>溶解、淡入黑场、滑动和缩放。速度从 0.1× 到 8×，并保持音高，还有片段内部的速度曲线。</p></div><div class="see"><img src="../img/en/transitions.webp?v=cd9b7e2d" alt="" width="1300" height="700" loading="lazy"></div></div><div class="spot land"><div class="say"><h3>色彩</h3><p>曲线、色轮、单一颜色调整、LUT、预设风格和自动校正。</p></div><div class="see"><img src="../img/en/colour.webp?v=fece1567" alt="" width="1300" height="700" loading="lazy"></div></div><div class="spot land"><div class="say"><h3>字幕</h3><p>Kadr 在你的电脑上识别语音并自动排布字幕。导入和导出 <code>.srt</code>。也可以选择通过 ElevenLabs 识别，使用你自己的 API 密钥。Kadr 还能在你的电脑上把做好的字幕在 27 种语言之间互译。</p></div><div class="see"><img src="../img/en/translate.webp?v=c1ca7d53" alt="" width="1300" height="700" loading="lazy"></div></div></div>
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9 4.5-9 4.5-9-4.5z"/><path d="M3 12.5l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></svg><div><h3>多轨时间线</h3><p>大量视频和音频轨道，带有缩略图和波形。分割、修剪、编组、复合片段、多机位、标记，以及轨道锁定和独奏。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19l5-14h1l5 14M5.8 14h7.4M15.5 19l2.8-7.5h.4L21.5 19M16.4 16.5h4.2"/></svg><div><h3>标题</h3><p>样式预设、你电脑上的任何字体、描边、背景框和动画出现效果。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M20.5 16l-5-5-8.5 8.5"/></svg><div><h3>竖屏取景</h3><p>适应或填充，在预览中拖动图层，以及为照片和视频提供缓慢的缩放和平移。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><div><h3>声音</h3><p>录制人声、混音器、按视频时长调整音乐、人声与音乐分离、变声、降噪、均衡器、回声、节拍标记。音量最高可达 200%，导出时可以把响度调平到 −14 LUFS。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="M16 10.5l5.5-3v9l-5.5-3z"/></svg><div><h3>导出</h3><p>MP4（H.264、H.265、AV1）、MOV（ProRes）、GIF、MP3 或 WAV，最高 4K、60 帧/秒。后台队列、显卡编码、指定文件大小、自定义配置。4K 有 AI 放大功能，没有受支持的显卡时会很慢。</p></div></div></div>
   </section>
 
   <section class="section features" aria-labelledby="m0-zh">
     <h2 class="eyebrow" id="m0-zh">动画与特效</h2>
     
-    <div class="grid n2"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><h3>动画</h3><p>位置、大小、旋转、不透明度、特效和色彩的关键帧，缓动曲线，现成的入场与出场动画。</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.2 0 1.8-.9 1.8-1.8 0-1.1-.9-1.5-.9-2.5s.8-1.7 1.8-1.7h2.3a3.5 3.5 0 0 0 3.5-3.5c0-4.2-3.8-7.5-8.5-7.5z"/><path d="M7.5 11.5h.01M10 7.5h.01M14.5 7.5h.01"/></svg><h3>特效与转场</h3><p>56 种特效和 21 种转场：每一种都可调整、保存为自己的预设，并复制到其他片段。</p></div><div class="card feat"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="M16 10.5l5.5-3v9l-5.5-3z"/></svg><h3>快速剪辑</h3><p>定格帧、倒放、防抖、按场景拆分、剪掉停顿、调整图层、蒙版、绿幕抠像。</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19l5-14h1l5 14M5.8 14h7.4M15.5 19l2.8-7.5h.4L21.5 19M16.4 16.5h4.2"/></svg><h3>按文字剪辑</h3><p>视频里的文字显示在窗口中：选中不要的部分或所有停顿，剪掉，视频会自动衔接。</p></div><div class="card feat"><svg class="ic tile t3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><h3>智能工具</h3><p>从视频中抠出人物或物体、对象跟踪、按画幅重新构图、平滑慢动作。全部在你的电脑上完成。</p></div></div>
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><div><h3>动画</h3><p>位置、大小、旋转、不透明度、特效和色彩的关键帧，缓动曲线，现成的入场与出场动画。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.2 0 1.8-.9 1.8-1.8 0-1.1-.9-1.5-.9-2.5s.8-1.7 1.8-1.7h2.3a3.5 3.5 0 0 0 3.5-3.5c0-4.2-3.8-7.5-8.5-7.5z"/><path d="M7.5 11.5h.01M10 7.5h.01M14.5 7.5h.01"/></svg><div><h3>特效与转场</h3><p>56 种特效和 21 种转场：每一种都可调整、保存为自己的预设，并复制到其他片段。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="M16 10.5l5.5-3v9l-5.5-3z"/></svg><div><h3>快速剪辑</h3><p>定格帧、倒放、防抖、按场景拆分、剪掉停顿、调整图层、蒙版、绿幕抠像。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19l5-14h1l5 14M5.8 14h7.4M15.5 19l2.8-7.5h.4L21.5 19M16.4 16.5h4.2"/></svg><div><h3>按文字剪辑</h3><p>视频里的文字显示在窗口中：选中不要的部分或所有停顿，剪掉，视频会自动衔接。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><div><h3>智能工具</h3><p>从视频中抠出人物或物体、对象跟踪、按画幅重新构图、平滑慢动作。全部在你的电脑上完成。</p></div></div></div>
   </section>
   <section class="section features" aria-labelledby="m1-zh">
     <h2 class="eyebrow" id="m1-zh">照片编辑器</h2>
     <p class="sub">适用于 YouTube 封面图、拼图和帖子。</p>
-    <div class="grid n4"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9 4.5-9 4.5-9-4.5z"/><path d="M3 12.5l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></svg><h3>图层和画布尺寸</h3><p>照片和文字都作为图层。提供缩略图、方形帖子和快拍（Story）的现成尺寸。</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><h3>背景移除</h3><p>一键完成，在你的电脑上运行。约 115 MB 的模型只需下载一次。另有模糊画笔和<b>模糊背景</b>。</p></div><div class="card feat"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M20.5 16l-5-5-8.5 8.5"/></svg><h3>AI 增强 ×2 或 ×4</h3><p>2–5 MB 的 Real-ESRGAN 模型，只需下载一次。你的照片绝不会被上传。</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.6L15.8 4.8a2.1 2.1 0 0 1 3 0l.4.4a2.1 2.1 0 0 1 0 3L8.6 18.8z"/><path d="M13.8 6.8l3.4 3.4M4 20h16"/></svg><h3>画笔、形状和剪贴板</h3><p>画笔、橡皮擦、箭头和形状。<b>Ctrl+V</b> 粘贴屏幕截图，<b>Ctrl+Shift+C</b> 复制结果。</p></div></div>
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9 4.5-9 4.5-9-4.5z"/><path d="M3 12.5l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></svg><div><h3>图层和画布尺寸</h3><p>照片和文字都作为图层。提供缩略图、方形帖子和快拍（Story）的现成尺寸。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><div><h3>背景移除</h3><p>一键完成，在你的电脑上运行。约 115 MB 的模型只需下载一次。另有模糊画笔和<b>模糊背景</b>。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M20.5 16l-5-5-8.5 8.5"/></svg><div><h3>AI 增强 ×2 或 ×4</h3><p>2–5 MB 的 Real-ESRGAN 模型，只需下载一次。你的照片绝不会被上传。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.6L15.8 4.8a2.1 2.1 0 0 1 3 0l.4.4a2.1 2.1 0 0 1 0 3L8.6 18.8z"/><path d="M13.8 6.8l3.4 3.4M4 20h16"/></svg><div><h3>画笔、形状和剪贴板</h3><p>画笔、橡皮擦、箭头和形状。<b>Ctrl+V</b> 粘贴屏幕截图，<b>Ctrl+Shift+C</b> 复制结果。</p></div></div></div>
   </section>
 
   <p class="also">免费，没有广告 · 视频项目自动保存 · 签名更新</p>

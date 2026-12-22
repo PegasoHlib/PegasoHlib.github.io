@@ -135,7 +135,6 @@ main{max-width:960px}
 .qr p{margin:0;font-size:14px;color:var(--ink2)}
 @media (min-width:900px) and (hover:hover){.qr{display:flex}}
 .also{margin:28px 0 0;color:var(--ink2);font-size:15px;text-align:center;text-wrap:balance}
-.grid.n2>:last-child:nth-child(odd){grid-column:1/-1}
 .count .mini{width:15px;height:15px}
 .count b{color:var(--ink2);font-variant-numeric:tabular-nums}
 .pill{display:inline-block;margin:18px 0 0;font-size:13px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:999px;padding:4px 12px}
@@ -164,11 +163,34 @@ main{max-width:960px}
 .steps p{margin:0;color:rgba(255,255,255,.75);font-size:15px}
 .features{margin-top:48px}
 .sub{margin:-4px 0 14px;color:var(--ink2)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (min-width:760px){.grid.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:900px){.grid.n4{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.feat h3{margin:12px 0 4px;font-size:17.5px;line-height:1.3}
-.feat p{margin:0;color:var(--ink2);font-size:15.5px}
+.spots{display:grid;gap:14px;margin-bottom:34px}
+.spot{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:24px;background:color-mix(in srgb,var(--g1) 16%,var(--surface))}
+.say{padding:26px 26px 0}
+.say h3{margin:0 0 6px;font:700 20px/1.25 Unbounded,Onest,system-ui,sans-serif;letter-spacing:-.01em}
+.say p{margin:0;font-size:16px}
+.see{position:relative;margin-top:22px;overflow:hidden;flex:1}
+.see img{display:block;height:auto}
+.tall .see{height:330px;flex:none;margin-top:auto;padding-top:24px}
+.tall .see img{width:252px;margin:0 auto;border-radius:30px;border:6px solid #0B0D12;background:#0B0D12}
+.low .see img{height:330px;object-fit:cover;object-position:0 100%}
+.land .see img{width:calc(100% - 26px);margin-inline-start:26px;border-start-start-radius:12px}
+.land .see{display:flex;align-items:flex-end}
+@media (min-width:780px){
+  .spots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spot.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .spot.wide .say{padding:30px}
+  .spot.wide .say h3{font-size:24px}
+  .spot.wide .see{margin:0;padding-top:34px;height:340px}
+  .spot.wide.land{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .spot.wide.land .see{display:block;height:360px}
+  .spot.wide.land .see img{width:max(100% + 20px,620px);max-width:none;margin:0}
+}
+.list{display:grid;gap:22px 40px}
+@media (min-width:700px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 14px}
+.li .ic{width:24px;height:24px;color:var(--accent)}
+.li h3{margin:0 0 3px;font-size:17px;line-height:1.4}
+.li p{margin:0;color:var(--ink2);font-size:15.5px}
 .faq{margin-top:40px}
 .faqs{border-top:1px solid var(--line)}
 .faqs details{border-bottom:1px solid var(--line)}
@@ -194,10 +216,7 @@ main{max-width:960px}
   .steps h3{margin:4px 0 4px}
   .private{flex-direction:column;padding:22px}
   .private .btn{width:100%}
-  .grid,.grid.n3,.grid.n4{grid-template-columns:1fr;gap:10px}
-  .feat{display:grid;grid-template-columns:40px 1fr;gap:2px 14px;padding:16px}
-  .feat .tile{grid-row:span 2}
-  .feat h3{margin:0;align-self:end}
+  .say{padding:22px 20px 0}
   .faqs summary{padding:14px 16px}
   .faqs details p{padding:0 16px 16px}
 }</style>
@@ -243,7 +262,8 @@ main{max-width:960px}
 
   <section class="section features" aria-labelledby="f-da">
     <h2 class="eyebrow" id="f-da">Det kan den</h2>
-    <div class="grid n3"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M7 17V11M12 17V6M17 17v-4"/></svg><h3>Al statistikken</h3><p>Dag, uge, måned, år og al tid: grafer, kategorier, hver app for sig — alle enheder samlet eller én ad gangen.</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5M12 8v4.5l3 2"/></svg><h3>Hele din historik</h3><p>Tid fra din telefon og tablet, ældre Android-historik og spilletid fra Steam. Windows’ eget journal kan tilføje cirka den seneste måned eller to af tid og datatrafik, hvis du tillader det.</p></div><div class="card feat"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M7.5 3v3.5a4 4 0 0 0 1.6 3.2L12 12l2.9-2.3a4 4 0 0 0 1.6-3.2V3M7.5 21v-3.5a4 4 0 0 1 1.6-3.2L12 12l2.9 2.3a4 4 0 0 1 1.6 3.2V21"/></svg><h3>Grænser også her</h3><p>Opret og ændr grænser direkte på pc’en. Når du er logget ind, virker de også på din telefon; uden login gælder de kun på denne pc. Skærmen „Tiden er gået“ kan altid lukkes.</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><h3>Rekorder og trafik</h3><p>Din største dag, din længste session, de mest brugte programmer nogensinde og datatrafik pr. program. Datatrafik vises, når du har importeret Windows’ journal, hvilket kræver administratorrettigheder én gang.</p></div><div class="card feat"><svg class="ic tile t3" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><h3>Opdaterer sig selv</h3><p>Der søges efter nye versioner hver 6. time, og de installeres af sig selv; en fil uden forfatterens digitale signatur installeres aldrig.</p></div><div class="card feat"><svg class="ic tile t4" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5h10a4.5 4.5 0 0 0 .6-8.96A6 6 0 0 0 6.1 10.6 4 4 0 0 0 7 18.5z"/></svg><h3>Kun dit Google Drev</h3><p>Synkronisering sker via en skjult mappe på dit eget Drev. Ingen servere, ingen reklamer.</p></div></div>
+    
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M7 17V11M12 17V6M17 17v-4"/></svg><div><h3>Al statistikken</h3><p>Dag, uge, måned, år og al tid: grafer, kategorier, hver app for sig — alle enheder samlet eller én ad gangen.</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5M12 8v4.5l3 2"/></svg><div><h3>Hele din historik</h3><p>Tid fra din telefon og tablet, ældre Android-historik og spilletid fra Steam. Windows’ eget journal kan tilføje cirka den seneste måned eller to af tid og datatrafik, hvis du tillader det.</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M7.5 3v3.5a4 4 0 0 0 1.6 3.2L12 12l2.9-2.3a4 4 0 0 0 1.6-3.2V3M7.5 21v-3.5a4 4 0 0 1 1.6-3.2L12 12l2.9 2.3a4 4 0 0 1 1.6 3.2V21"/></svg><div><h3>Grænser også her</h3><p>Opret og ændr grænser direkte på pc’en. Når du er logget ind, virker de også på din telefon; uden login gælder de kun på denne pc. Skærmen „Tiden er gået“ kan altid lukkes.</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><div><h3>Rekorder og trafik</h3><p>Din største dag, din længste session, de mest brugte programmer nogensinde og datatrafik pr. program. Datatrafik vises, når du har importeret Windows’ journal, hvilket kræver administratorrettigheder én gang.</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><div><h3>Opdaterer sig selv</h3><p>Der søges efter nye versioner hver 6. time, og de installeres af sig selv; en fil uden forfatterens digitale signatur installeres aldrig.</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5h10a4.5 4.5 0 0 0 .6-8.96A6 6 0 0 0 6.1 10.6 4 4 0 0 0 7 18.5z"/></svg><div><h3>Kun dit Google Drev</h3><p>Synkronisering sker via en skjult mappe på dit eget Drev. Ingen servere, ingen reklamer.</p></div></div></div>
   </section>
 
 

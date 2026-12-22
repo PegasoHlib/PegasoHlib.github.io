@@ -135,7 +135,6 @@ main{max-width:960px}
 .qr p{margin:0;font-size:14px;color:var(--ink2)}
 @media (min-width:900px) and (hover:hover){.qr{display:flex}}
 .also{margin:28px 0 0;color:var(--ink2);font-size:15px;text-align:center;text-wrap:balance}
-.grid.n2>:last-child:nth-child(odd){grid-column:1/-1}
 .count .mini{width:15px;height:15px}
 .count b{color:var(--ink2);font-variant-numeric:tabular-nums}
 .pill{display:inline-block;margin:18px 0 0;font-size:13px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:999px;padding:4px 12px}
@@ -164,11 +163,34 @@ main{max-width:960px}
 .steps p{margin:0;color:rgba(255,255,255,.75);font-size:15px}
 .features{margin-top:48px}
 .sub{margin:-4px 0 14px;color:var(--ink2)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (min-width:760px){.grid.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:900px){.grid.n4{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.feat h3{margin:12px 0 4px;font-size:17.5px;line-height:1.3}
-.feat p{margin:0;color:var(--ink2);font-size:15.5px}
+.spots{display:grid;gap:14px;margin-bottom:34px}
+.spot{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:24px;background:color-mix(in srgb,var(--g1) 16%,var(--surface))}
+.say{padding:26px 26px 0}
+.say h3{margin:0 0 6px;font:700 20px/1.25 Unbounded,Onest,system-ui,sans-serif;letter-spacing:-.01em}
+.say p{margin:0;font-size:16px}
+.see{position:relative;margin-top:22px;overflow:hidden;flex:1}
+.see img{display:block;height:auto}
+.tall .see{height:330px;flex:none;margin-top:auto;padding-top:24px}
+.tall .see img{width:252px;margin:0 auto;border-radius:30px;border:6px solid #0B0D12;background:#0B0D12}
+.low .see img{height:330px;object-fit:cover;object-position:0 100%}
+.land .see img{width:calc(100% - 26px);margin-inline-start:26px;border-start-start-radius:12px}
+.land .see{display:flex;align-items:flex-end}
+@media (min-width:780px){
+  .spots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spot.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .spot.wide .say{padding:30px}
+  .spot.wide .say h3{font-size:24px}
+  .spot.wide .see{margin:0;padding-top:34px;height:340px}
+  .spot.wide.land{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .spot.wide.land .see{display:block;height:360px}
+  .spot.wide.land .see img{width:max(100% + 20px,620px);max-width:none;margin:0}
+}
+.list{display:grid;gap:22px 40px}
+@media (min-width:700px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 14px}
+.li .ic{width:24px;height:24px;color:var(--accent)}
+.li h3{margin:0 0 3px;font-size:17px;line-height:1.4}
+.li p{margin:0;color:var(--ink2);font-size:15.5px}
 .faq{margin-top:40px}
 .faqs{border-top:1px solid var(--line)}
 .faqs details{border-bottom:1px solid var(--line)}
@@ -194,10 +216,7 @@ main{max-width:960px}
   .steps h3{margin:4px 0 4px}
   .private{flex-direction:column;padding:22px}
   .private .btn{width:100%}
-  .grid,.grid.n3,.grid.n4{grid-template-columns:1fr;gap:10px}
-  .feat{display:grid;grid-template-columns:40px 1fr;gap:2px 14px;padding:16px}
-  .feat .tile{grid-row:span 2}
-  .feat h3{margin:0;align-self:end}
+  .say{padding:22px 20px 0}
   .faqs summary{padding:14px 16px}
   .faqs details p{padding:0 16px 16px}
 }</style>
@@ -243,13 +262,14 @@ main{max-width:960px}
 
   <section class="section features" aria-labelledby="f-zh">
     <h2 class="eyebrow" id="f-zh">玩法</h2>
-    <div class="grid n4"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5L4.5 13.5h7l-1 8 8.5-11h-7z"/></svg><h3>小游戏式修炼</h3><p>每个训练场玩法都不一样：戳泡泡、敲太鼓、凭记忆重复图案、追踪萤火虫、潜水寻找珍珠。每一轮都让你更强，自动修炼也能让你一直进步。</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/></svg><h3>连招 Boss 战</h3><p>躲开攻击，发起反击，时机一到，就用点击、滑动和节奏精准完成连招。每个世界的大门都有小 Boss 把守。</p></div><div class="card feat"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5l-5.5 2v13l5.5-2 6 2 5.5-2v-13l-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/></svg><h3>等你解放的世界</h3><p>从被烧毁的樱花村，经过火山、天空山峰和雾气弥漫的森林，一直到港口、礁石和风暴肆虐的灯塔。每个世界都有自己的故事、任务和秘密，在某些任务中，你还要解救被囚禁的人们。</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><h3>转生与「道」</h3><p>用金币购买剑和光环。当你的力量足够高时，可以转生：剑和光环会重新开始，但你会获得用于 PATH 技能树的代币，并开启下一个世界。</p></div><div class="card feat"><svg class="ic tile t3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg><h3>蛋里孵出的宠物</h3><p>每个世界都有专属的蛋：孵化水獭、海鸥、螃蟹、小龙、鲸鱼等等，带上你最强的队伍出发。</p></div><div class="card feat"><svg class="ic tile t4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><h3>剑、光环、药水</h3><p>购买在你周身发光的剑和光环，并在关键时刻喝下力量、幸运或治疗药水。</p></div><div class="card feat"><svg class="ic tile t7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M21.5 20a6.5 6.5 0 0 0-3.5-5.8"/></svg><h3>组队或单人</h3><p>单人或组成 2 到 4 名玩家的队伍攀登无尽之塔，加入樱花结社的一个社团，并在 PvP 竞技场中与其他玩家一较高下。</p></div><div class="card feat"><svg class="ic tile t5" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><h3>活动与入侵</h3><p>定期活动带来双倍修炼、幸运孵化、双倍金币或暗影之夜。暗影 Boss 会入侵各个世界，每个世界还有自己的专属活动，从灯笼节到雷暴应有尽有。</p></div></div>
+    
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5L4.5 13.5h7l-1 8 8.5-11h-7z"/></svg><div><h3>小游戏式修炼</h3><p>每个训练场玩法都不一样：戳泡泡、敲太鼓、凭记忆重复图案、追踪萤火虫、潜水寻找珍珠。每一轮都让你更强，自动修炼也能让你一直进步。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/></svg><div><h3>连招 Boss 战</h3><p>躲开攻击，发起反击，时机一到，就用点击、滑动和节奏精准完成连招。每个世界的大门都有小 Boss 把守。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5l-5.5 2v13l5.5-2 6 2 5.5-2v-13l-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/></svg><div><h3>等你解放的世界</h3><p>从被烧毁的樱花村，经过火山、天空山峰和雾气弥漫的森林，一直到港口、礁石和风暴肆虐的灯塔。每个世界都有自己的故事、任务和秘密，在某些任务中，你还要解救被囚禁的人们。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><div><h3>转生与「道」</h3><p>用金币购买剑和光环。当你的力量足够高时，可以转生：剑和光环会重新开始，但你会获得用于 PATH 技能树的代币，并开启下一个世界。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg><div><h3>蛋里孵出的宠物</h3><p>每个世界都有专属的蛋：孵化水獭、海鸥、螃蟹、小龙、鲸鱼等等，带上你最强的队伍出发。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><div><h3>剑、光环、药水</h3><p>购买在你周身发光的剑和光环，并在关键时刻喝下力量、幸运或治疗药水。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M21.5 20a6.5 6.5 0 0 0-3.5-5.8"/></svg><div><h3>组队或单人</h3><p>单人或组成 2 到 4 名玩家的队伍攀登无尽之塔，加入樱花结社的一个社团，并在 PvP 竞技场中与其他玩家一较高下。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><div><h3>活动与入侵</h3><p>定期活动带来双倍修炼、幸运孵化、双倍金币或暗影之夜。暗影 Boss 会入侵各个世界，每个世界还有自己的专属活动，从灯笼节到雷暴应有尽有。</p></div></div></div>
   </section>
 
   <section class="section features" aria-labelledby="m0-zh">
     <h2 class="eyebrow" id="m0-zh">战斗之余</h2>
     
-    <div class="grid n3"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2c3.3 4 5.7 7 5.7 10.2a5.7 5.7 0 0 1-11.4 0c0-3.2 2.4-6.2 5.7-10.2z"/><path d="M7 14.5c1.7-1 3.4-1 5 0s3.3 1 5 0"/></svg><h3>钓鱼与潜水</h3><p>在码头钓鱼，潜水寻找沉没的宝箱，还要留意在雾中漂荡的幽灵船。</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><h3>腰带考试</h3><p>通过半藏师父的考试，从白带一路晋升到黑带。</p></div><div class="card feat"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><h3>图鉴</h3><p>怪物、世界、宠物、装备和隐藏的秘密：你发现的一切都会收入图鉴，集齐还有奖励。</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/></svg><h3>称号与表情动作</h3><p>凭借你的成就赢得称号，比如「黑带」，还能用表情动作向其他玩家打招呼。</p></div><div class="card feat"><svg class="ic tile t3" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5S10.5 4 8 4a2.2 2.2 0 0 0 0 4.5M12 8.5S13.5 4 16 4a2.2 2.2 0 0 1 0 4.5"/></svg><h3>交易和融合宠物</h3><p>通过交易把宠物送给其他玩家，或者把多余的宠物融合成更强的宠物。</p></div><div class="card feat"><svg class="ic tile t4" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><h3>故事中的选择</h3><p>在某些任务中，角色会向你提问，而你的回答会被记住。</p></div></div>
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2c3.3 4 5.7 7 5.7 10.2a5.7 5.7 0 0 1-11.4 0c0-3.2 2.4-6.2 5.7-10.2z"/><path d="M7 14.5c1.7-1 3.4-1 5 0s3.3 1 5 0"/></svg><div><h3>钓鱼与潜水</h3><p>在码头钓鱼，潜水寻找沉没的宝箱，还要留意在雾中漂荡的幽灵船。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><div><h3>腰带考试</h3><p>通过半藏师父的考试，从白带一路晋升到黑带。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><div><h3>图鉴</h3><p>怪物、世界、宠物、装备和隐藏的秘密：你发现的一切都会收入图鉴，集齐还有奖励。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/></svg><div><h3>称号与表情动作</h3><p>凭借你的成就赢得称号，比如「黑带」，还能用表情动作向其他玩家打招呼。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5S10.5 4 8 4a2.2 2.2 0 0 0 0 4.5M12 8.5S13.5 4 16 4a2.2 2.2 0 0 1 0 4.5"/></svg><div><h3>交易和融合宠物</h3><p>通过交易把宠物送给其他玩家，或者把多余的宠物融合成更强的宠物。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><div><h3>故事中的选择</h3><p>在某些任务中，角色会向你提问，而你的回答会被记住。</p></div></div></div>
   </section>
 
   <p class="also">多种语言 · 电脑和手机 · 自动修炼 · 赛季通行证，分免费和黄金两条轨道</p>

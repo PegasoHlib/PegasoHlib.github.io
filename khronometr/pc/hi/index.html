@@ -135,7 +135,6 @@ main{max-width:960px}
 .qr p{margin:0;font-size:14px;color:var(--ink2)}
 @media (min-width:900px) and (hover:hover){.qr{display:flex}}
 .also{margin:28px 0 0;color:var(--ink2);font-size:15px;text-align:center;text-wrap:balance}
-.grid.n2>:last-child:nth-child(odd){grid-column:1/-1}
 .count .mini{width:15px;height:15px}
 .count b{color:var(--ink2);font-variant-numeric:tabular-nums}
 .pill{display:inline-block;margin:18px 0 0;font-size:13px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:999px;padding:4px 12px}
@@ -164,11 +163,34 @@ main{max-width:960px}
 .steps p{margin:0;color:rgba(255,255,255,.75);font-size:15px}
 .features{margin-top:48px}
 .sub{margin:-4px 0 14px;color:var(--ink2)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (min-width:760px){.grid.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:900px){.grid.n4{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.feat h3{margin:12px 0 4px;font-size:17.5px;line-height:1.3}
-.feat p{margin:0;color:var(--ink2);font-size:15.5px}
+.spots{display:grid;gap:14px;margin-bottom:34px}
+.spot{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:24px;background:color-mix(in srgb,var(--g1) 16%,var(--surface))}
+.say{padding:26px 26px 0}
+.say h3{margin:0 0 6px;font:700 20px/1.25 Unbounded,Onest,system-ui,sans-serif;letter-spacing:-.01em}
+.say p{margin:0;font-size:16px}
+.see{position:relative;margin-top:22px;overflow:hidden;flex:1}
+.see img{display:block;height:auto}
+.tall .see{height:330px;flex:none;margin-top:auto;padding-top:24px}
+.tall .see img{width:252px;margin:0 auto;border-radius:30px;border:6px solid #0B0D12;background:#0B0D12}
+.low .see img{height:330px;object-fit:cover;object-position:0 100%}
+.land .see img{width:calc(100% - 26px);margin-inline-start:26px;border-start-start-radius:12px}
+.land .see{display:flex;align-items:flex-end}
+@media (min-width:780px){
+  .spots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spot.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .spot.wide .say{padding:30px}
+  .spot.wide .say h3{font-size:24px}
+  .spot.wide .see{margin:0;padding-top:34px;height:340px}
+  .spot.wide.land{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .spot.wide.land .see{display:block;height:360px}
+  .spot.wide.land .see img{width:max(100% + 20px,620px);max-width:none;margin:0}
+}
+.list{display:grid;gap:22px 40px}
+@media (min-width:700px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 14px}
+.li .ic{width:24px;height:24px;color:var(--accent)}
+.li h3{margin:0 0 3px;font-size:17px;line-height:1.4}
+.li p{margin:0;color:var(--ink2);font-size:15.5px}
 .faq{margin-top:40px}
 .faqs{border-top:1px solid var(--line)}
 .faqs details{border-bottom:1px solid var(--line)}
@@ -194,10 +216,7 @@ main{max-width:960px}
   .steps h3{margin:4px 0 4px}
   .private{flex-direction:column;padding:22px}
   .private .btn{width:100%}
-  .grid,.grid.n3,.grid.n4{grid-template-columns:1fr;gap:10px}
-  .feat{display:grid;grid-template-columns:40px 1fr;gap:2px 14px;padding:16px}
-  .feat .tile{grid-row:span 2}
-  .feat h3{margin:0;align-self:end}
+  .say{padding:22px 20px 0}
   .faqs summary{padding:14px 16px}
   .faqs details p{padding:0 16px 16px}
 }</style>
@@ -243,7 +262,8 @@ main{max-width:960px}
 
   <section class="section features" aria-labelledby="f-hi">
     <h2 class="eyebrow" id="f-hi">यह क्या करता है</h2>
-    <div class="grid n3"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M7 17V11M12 17V6M17 17v-4"/></svg><h3>सारे आँकड़े</h3><p>दिन, हफ़्ता, महीना, साल और शुरू से अब तक: चार्ट, श्रेणियाँ, हर ऐप अलग से — सभी डिवाइस एक साथ या एक-एक करके।</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5M12 8v4.5l3 2"/></svg><h3>आपका पूरा इतिहास</h3><p>आपके फ़ोन और टैबलेट का समय, पुराना Android इतिहास और Steam का खेलने का समय। अगर आप अनुमति दें, तो Windows की अपनी जर्नल लगभग पिछले एक-दो महीने का समय और ट्रैफ़िक जोड़ सकती है।</p></div><div class="card feat"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M7.5 3v3.5a4 4 0 0 0 1.6 3.2L12 12l2.9-2.3a4 4 0 0 0 1.6-3.2V3M7.5 21v-3.5a4 4 0 0 1 1.6-3.2L12 12l2.9 2.3a4 4 0 0 1 1.6 3.2V21"/></svg><h3>यहाँ भी सीमाएँ</h3><p>सीमाएँ सीधे PC पर बनाएँ और बदलें। साइन इन करने पर वे आपके फ़ोन पर भी काम करती हैं; साइन इन के बिना वे सिर्फ़ इसी PC पर लागू होती हैं। “समय पूरा हुआ” स्क्रीन को हमेशा बंद किया जा सकता है।</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><h3>रिकॉर्ड और ट्रैफ़िक</h3><p>आपका सबसे ज़्यादा इस्तेमाल वाला दिन, सबसे लंबा सत्र, शुरू से अब तक के शीर्ष प्रोग्राम और हर प्रोग्राम का ट्रैफ़िक। Windows की जर्नल इंपोर्ट करने के बाद ट्रैफ़िक दिखता है, जिसके लिए एक बार एडमिन अधिकार माँगे जाते हैं।</p></div><div class="card feat"><svg class="ic tile t3" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><h3>ख़ुद अपडेट होता है</h3><p>नए वर्ज़न हर 6 घंटे में खोजे जाते हैं और अपने-आप इंस्टॉल हो जाते हैं; लेखक के डिजिटल हस्ताक्षर के बिना कोई फ़ाइल कभी इंस्टॉल नहीं की जाती।</p></div><div class="card feat"><svg class="ic tile t4" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5h10a4.5 4.5 0 0 0 .6-8.96A6 6 0 0 0 6.1 10.6 4 4 0 0 0 7 18.5z"/></svg><h3>सिर्फ़ आपकी Google Drive</h3><p>सिंक आपकी अपनी Drive के एक छिपे फ़ोल्डर से होता है। कोई सर्वर नहीं, कोई विज्ञापन नहीं।</p></div></div>
+    
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M7 17V11M12 17V6M17 17v-4"/></svg><div><h3>सारे आँकड़े</h3><p>दिन, हफ़्ता, महीना, साल और शुरू से अब तक: चार्ट, श्रेणियाँ, हर ऐप अलग से — सभी डिवाइस एक साथ या एक-एक करके।</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5M12 8v4.5l3 2"/></svg><div><h3>आपका पूरा इतिहास</h3><p>आपके फ़ोन और टैबलेट का समय, पुराना Android इतिहास और Steam का खेलने का समय। अगर आप अनुमति दें, तो Windows की अपनी जर्नल लगभग पिछले एक-दो महीने का समय और ट्रैफ़िक जोड़ सकती है।</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M7.5 3v3.5a4 4 0 0 0 1.6 3.2L12 12l2.9-2.3a4 4 0 0 0 1.6-3.2V3M7.5 21v-3.5a4 4 0 0 1 1.6-3.2L12 12l2.9 2.3a4 4 0 0 1 1.6 3.2V21"/></svg><div><h3>यहाँ भी सीमाएँ</h3><p>सीमाएँ सीधे PC पर बनाएँ और बदलें। साइन इन करने पर वे आपके फ़ोन पर भी काम करती हैं; साइन इन के बिना वे सिर्फ़ इसी PC पर लागू होती हैं। “समय पूरा हुआ” स्क्रीन को हमेशा बंद किया जा सकता है।</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><div><h3>रिकॉर्ड और ट्रैफ़िक</h3><p>आपका सबसे ज़्यादा इस्तेमाल वाला दिन, सबसे लंबा सत्र, शुरू से अब तक के शीर्ष प्रोग्राम और हर प्रोग्राम का ट्रैफ़िक। Windows की जर्नल इंपोर्ट करने के बाद ट्रैफ़िक दिखता है, जिसके लिए एक बार एडमिन अधिकार माँगे जाते हैं।</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><div><h3>ख़ुद अपडेट होता है</h3><p>नए वर्ज़न हर 6 घंटे में खोजे जाते हैं और अपने-आप इंस्टॉल हो जाते हैं; लेखक के डिजिटल हस्ताक्षर के बिना कोई फ़ाइल कभी इंस्टॉल नहीं की जाती।</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5h10a4.5 4.5 0 0 0 .6-8.96A6 6 0 0 0 6.1 10.6 4 4 0 0 0 7 18.5z"/></svg><div><h3>सिर्फ़ आपकी Google Drive</h3><p>सिंक आपकी अपनी Drive के एक छिपे फ़ोल्डर से होता है। कोई सर्वर नहीं, कोई विज्ञापन नहीं।</p></div></div></div>
   </section>
 
 

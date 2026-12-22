@@ -135,7 +135,6 @@ main{max-width:960px}
 .qr p{margin:0;font-size:14px;color:var(--ink2)}
 @media (min-width:900px) and (hover:hover){.qr{display:flex}}
 .also{margin:28px 0 0;color:var(--ink2);font-size:15px;text-align:center;text-wrap:balance}
-.grid.n2>:last-child:nth-child(odd){grid-column:1/-1}
 .count .mini{width:15px;height:15px}
 .count b{color:var(--ink2);font-variant-numeric:tabular-nums}
 .pill{display:inline-block;margin:18px 0 0;font-size:13px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:999px;padding:4px 12px}
@@ -164,11 +163,34 @@ main{max-width:960px}
 .steps p{margin:0;color:rgba(255,255,255,.75);font-size:15px}
 .features{margin-top:48px}
 .sub{margin:-4px 0 14px;color:var(--ink2)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (min-width:760px){.grid.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:900px){.grid.n4{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.feat h3{margin:12px 0 4px;font-size:17.5px;line-height:1.3}
-.feat p{margin:0;color:var(--ink2);font-size:15.5px}
+.spots{display:grid;gap:14px;margin-bottom:34px}
+.spot{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:24px;background:color-mix(in srgb,var(--g1) 16%,var(--surface))}
+.say{padding:26px 26px 0}
+.say h3{margin:0 0 6px;font:700 20px/1.25 Unbounded,Onest,system-ui,sans-serif;letter-spacing:-.01em}
+.say p{margin:0;font-size:16px}
+.see{position:relative;margin-top:22px;overflow:hidden;flex:1}
+.see img{display:block;height:auto}
+.tall .see{height:330px;flex:none;margin-top:auto;padding-top:24px}
+.tall .see img{width:252px;margin:0 auto;border-radius:30px;border:6px solid #0B0D12;background:#0B0D12}
+.low .see img{height:330px;object-fit:cover;object-position:0 100%}
+.land .see img{width:calc(100% - 26px);margin-inline-start:26px;border-start-start-radius:12px}
+.land .see{display:flex;align-items:flex-end}
+@media (min-width:780px){
+  .spots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spot.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .spot.wide .say{padding:30px}
+  .spot.wide .say h3{font-size:24px}
+  .spot.wide .see{margin:0;padding-top:34px;height:340px}
+  .spot.wide.land{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .spot.wide.land .see{display:block;height:360px}
+  .spot.wide.land .see img{width:max(100% + 20px,620px);max-width:none;margin:0}
+}
+.list{display:grid;gap:22px 40px}
+@media (min-width:700px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 14px}
+.li .ic{width:24px;height:24px;color:var(--accent)}
+.li h3{margin:0 0 3px;font-size:17px;line-height:1.4}
+.li p{margin:0;color:var(--ink2);font-size:15.5px}
 .faq{margin-top:40px}
 .faqs{border-top:1px solid var(--line)}
 .faqs details{border-bottom:1px solid var(--line)}
@@ -194,10 +216,7 @@ main{max-width:960px}
   .steps h3{margin:4px 0 4px}
   .private{flex-direction:column;padding:22px}
   .private .btn{width:100%}
-  .grid,.grid.n3,.grid.n4{grid-template-columns:1fr;gap:10px}
-  .feat{display:grid;grid-template-columns:40px 1fr;gap:2px 14px;padding:16px}
-  .feat .tile{grid-row:span 2}
-  .feat h3{margin:0;align-self:end}
+  .say{padding:22px 20px 0}
   .faqs summary{padding:14px 16px}
   .faqs details p{padding:0 16px 16px}
 }</style>
@@ -230,9 +249,9 @@ main{max-width:960px}
     
     </div>
     <div class="herofig"><div class="car" role="group" aria-roledescription="carousel">
-    <div class="track" tabindex="0"><figure class="slide"><img class="heroart" src="../img/en/home.webp?v=00febb62" alt="" width="1100" height="720"></figure><figure class="slide"><img class="heroart" src="../img/en/scan.webp?v=7f75423a" alt="" width="1100" height="720" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/protection.webp?v=7fd31eed" alt="" width="1100" height="720" loading="lazy"></figure><figure class="slide"><img class="heroart" src="../img/en/tips.webp?v=4416bc33" alt="" width="1100" height="720" loading="lazy"></figure></div>
+    <div class="track" tabindex="0"><figure class="slide"><img class="heroart" src="../img/en/home.webp?v=00febb62" alt="" width="1100" height="720"></figure><figure class="slide"><img class="heroart" src="../img/en/tips.webp?v=4416bc33" alt="" width="1100" height="720" loading="lazy"></figure></div>
     <button class="nav prev" type="button" tabindex="-1" aria-hidden="true"><svg class="ic flip flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="nav next" type="button" tabindex="-1" aria-hidden="true"><svg class="ic flip flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-    <div class="dots"><button type="button" aria-label="1 / 4" aria-current="true"></button><button type="button" aria-label="2 / 4"></button><button type="button" aria-label="3 / 4"></button><button type="button" aria-label="4 / 4"></button></div>
+    <div class="dots"><button type="button" aria-label="1 / 2" aria-current="true"></button><button type="button" aria-label="2 / 2"></button></div>
   </div></div>
   </header>
 
@@ -243,13 +262,14 @@ main{max-width:960px}
 
   <section class="section features" aria-labelledby="f-zh">
     <h2 class="eyebrow" id="f-zh">功能</h2>
-    <div class="grid n4"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.2 8.3-7.5 9.8-4.3-1.5-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg><h3>状态一目了然</h3><p>一面显示防护状态的盾牌，以及实时保护和云提供的保护、篡改防护、防火墙、内存完整性、病毒定义、Windows 更新、SmartScreen 等磁贴。</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg><h3>带进度的扫描</h3><p>快速扫描、全盘扫描、自定义扫描（文件夹或文件）和离线扫描。Defender 不报告进度，所以百分比和剩余时间是估算值。在别处启动的扫描也会显示出来。</p></div><div class="card feat"><svg class="ic tile t6" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="4.5" rx="1.5"/><path d="M4.5 8.5v10a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-10M10 12.5h4"/></svg><h3>威胁和历史记录</h3><p>Defender 发现了什么、涉及哪个程序、检测历史记录，以及你允许的威胁。在做任何有风险的操作之前，都会先给出清晰的警告。</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5v.2a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1h-.2a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3h0a1.6 1.6 0 0 0 1-1.5v-.2a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8v0a1.6 1.6 0 0 0 1.5 1h.2a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg><h3>每项设置都有说明</h3><p>30 多项 Microsoft Defender 设置集中在一处，用通俗的语言表述：云、不需要的应用、网络、扫描、计划、排除项。“推荐”标出安全的选择。</p></div><div class="card feat"><svg class="ic tile t3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><h3>附带现成修复方案的提示</h3><p>Oberih 会检查这台电脑，告诉你可以改进什么，并提供一个按钮来开启相应功能或打开对应的位置。另有 16 条关于密码、双重验证、网络钓鱼、游戏作弊器和诈骗的建议。</p></div><div class="card feat"><svg class="ic tile t4" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg><h3>勒索软件防护</h3><p>Oberih 可以开启 Defender 的受控文件夹访问，它能阻止未知应用更改“文档”“图片”和其他文件夹。</p></div><div class="card feat"><svg class="ic tile t7" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.2 0 1.8-.9 1.8-1.8 0-1.1-.9-1.5-.9-2.5s.8-1.7 1.8-1.7h2.3a3.5 3.5 0 0 0 3.5-3.5c0-4.2-3.8-7.5-8.5-7.5z"/><path d="M7.5 11.5h.01M10 7.5h.01M14.5 7.5h.01"/></svg><h3>你的语言，你的外观</h3><p>30 种语言，浅色、深色或跟随 Windows 的主题，文字大小可在 90 到 150 % 之间调整。</p></div><div class="card feat"><svg class="ic tile t5" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><h3>安全的自动更新</h3><p>它打开期间，会在启动时以及每 12 小时检查一次新版本，并且只有当你按下按钮时才会安装。更新由作者的密钥签名：Oberih 不会安装伪造的更新。</p></div></div>
+    <div class="spots"><div class="spot land"><div class="say"><h3>带进度的扫描</h3><p>快速扫描、全盘扫描、自定义扫描（文件夹或文件）和离线扫描。Defender 不报告进度，所以百分比和剩余时间是估算值。在别处启动的扫描也会显示出来。</p></div><div class="see"><img src="../img/en/scan.webp?v=7f75423a" alt="" width="1100" height="720" loading="lazy"></div></div><div class="spot land"><div class="say"><h3>每项设置都有说明</h3><p>30 多项 Microsoft Defender 设置集中在一处，用通俗的语言表述：云、不需要的应用、网络、扫描、计划、排除项。“推荐”标出安全的选择。</p></div><div class="see"><img src="../img/en/protection.webp?v=7fd31eed" alt="" width="1100" height="720" loading="lazy"></div></div></div>
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.2 8.3-7.5 9.8-4.3-1.5-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg><div><h3>状态一目了然</h3><p>一面显示防护状态的盾牌，以及实时保护和云提供的保护、篡改防护、防火墙、内存完整性、病毒定义、Windows 更新、SmartScreen 等磁贴。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="4.5" rx="1.5"/><path d="M4.5 8.5v10a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-10M10 12.5h4"/></svg><div><h3>威胁和历史记录</h3><p>Defender 发现了什么、涉及哪个程序、检测历史记录，以及你允许的威胁。在做任何有风险的操作之前，都会先给出清晰的警告。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5zM18.5 15.5c.3 1.7.9 2.3 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.2 2.2-.8 2.5-2.5z"/></svg><div><h3>附带现成修复方案的提示</h3><p>Oberih 会检查这台电脑，告诉你可以改进什么，并提供一个按钮来开启相应功能或打开对应的位置。另有 16 条关于密码、双重验证、网络钓鱼、游戏作弊器和诈骗的建议。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg><div><h3>勒索软件防护</h3><p>Oberih 可以开启 Defender 的受控文件夹访问，它能阻止未知应用更改“文档”“图片”和其他文件夹。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.2 0 1.8-.9 1.8-1.8 0-1.1-.9-1.5-.9-2.5s.8-1.7 1.8-1.7h2.3a3.5 3.5 0 0 0 3.5-3.5c0-4.2-3.8-7.5-8.5-7.5z"/><path d="M7.5 11.5h.01M10 7.5h.01M14.5 7.5h.01"/></svg><div><h3>你的语言，你的外观</h3><p>30 种语言，浅色、深色或跟随 Windows 的主题，文字大小可在 90 到 150 % 之间调整。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></svg><div><h3>安全的自动更新</h3><p>它打开期间，会在启动时以及每 12 小时检查一次新版本，并且只有当你按下按钮时才会安装。更新由作者的密钥签名：Oberih 不会安装伪造的更新。</p></div></div></div>
   </section>
 
   <section class="section features" aria-labelledby="m0-zh">
     <h2 class="eyebrow" id="m0-zh">一些实用的小功能</h2>
     
-    <div class="grid n4"><div class="card feat"><svg class="ic tile t0" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M7 17V11M12 17V6M17 17v-4"/></svg><h3>0 到 100 的评分</h3><p>Oberih 把它在这台电脑上发现的情况转换成一个数字，让你一眼就能看出自己的受保护程度。</p></div><div class="card feat"><svg class="ic tile t1" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><path d="M12 9.5V13l2.5 1.5M4 4.5l3-2M20 4.5l-3-2"/></svg><h3>发现新威胁时发出警报</h3><p>如果 Oberih 打开期间 Defender 发现了什么，你会看到警告并听到提示音。窗口关闭时它不会监视。</p></div><div class="card feat"><svg class="ic tile t6 flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg><h3>标出有风险的排除项</h3><p>当 Defender 被设置为跳过整个驱动器、你的用户文件夹、“下载”文件夹或 .exe 和 .ps1 之类的程序类型时，它会警告你。</p></div><div class="card feat"><svg class="ic tile t2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><h3>无需安装即可运行</h3><p>直接运行下载的文件：不需要安装 .NET，也不需要你做任何事。安装只是增加快捷方式和应用内更新。</p></div></div>
+    <div class="list"><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M7 17V11M12 17V6M17 17v-4"/></svg><div><h3>0 到 100 的评分</h3><p>Oberih 把它在这台电脑上发现的情况转换成一个数字，让你一眼就能看出自己的受保护程度。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><path d="M12 9.5V13l2.5 1.5M4 4.5l3-2M20 4.5l-3-2"/></svg><div><h3>发现新威胁时发出警报</h3><p>如果 Oberih 打开期间 Defender 发现了什么，你会看到警告并听到提示音。窗口关闭时它不会监视。</p></div></div><div class="li"><svg class="ic flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg><div><h3>标出有风险的排除项</h3><p>当 Defender 被设置为跳过整个驱动器、你的用户文件夹、“下载”文件夹或 .exe 和 .ps1 之类的程序类型时，它会警告你。</p></div></div><div class="li"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></svg><div><h3>无需安装即可运行</h3><p>直接运行下载的文件：不需要安装 .NET，也不需要你做任何事。安装只是增加快捷方式和应用内更新。</p></div></div></div>
   </section>
 
   <p class="also">免费 · 无广告、无跟踪 · 没有后台服务，不开机自启动</p>
