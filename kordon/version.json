@@ -1,11 +1,11 @@
 {
-    "versionCode":  5001,
-    "versionName":  "0.50.1",
+    "versionCode":  5002,
+    "versionName":  "0.50.2",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "2914e96701416d8fd18ad79d4188e87e20a60a648e7a54327177d0f23ee1575c",
-    "size":  347479346,
+    "sha256":  "e5961c7068c41060a34c4585371a2457f25f06deafd79aa61f796806c2e2e470",
+    "size":  347496234,
     "notes":  {
-                  "uk":  "Міста більше не накладаються одне на одного: кожен шматок забудови належить рівно одному місту, і нічиїх передмість не лишилося. Обране місто трохи світліше за сусідів, а натиснути можна на будь-який його шматок. Мілан стоїть на своїй землі, а Лондон, Гонконг і Сінгапур цілі, разом із людьми своїх районів.",
-                  "en":  "Cities no longer overlap: every piece of built-up land belongs to exactly one town, and no suburb is left without one. The city you pick is a little brighter than its neighbours, and you can tap any part of it. Milan stands on its own land, and London, Hong Kong and Singapore are whole, together with the people of their districts."
+                  "uk":  "Перевірено всю гру. Мова змінюється посеред гри без зупинки, рух двома пальцями більше не ріже провінцію, а збереження має запасну копію. Країни не здаються в перший день війни, столиці повертаються, міста не гальмують гру на Новий рік. Гори менше мерехтять. Коли твоєї країни не стало, гра про це каже.",
+                  "en":  "The whole game has been checked. Changing the language no longer stops a game, moving the map with two fingers no longer cuts a province, and your save has a spare copy. Countries do not give in on the first day of a war, lost capitals come back, and New Year no longer stalls the game. Mountains flicker less. The game now tells you when your country is no more."
               }
 }
