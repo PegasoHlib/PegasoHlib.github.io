@@ -1,11 +1,11 @@
 {
-    "versionCode":  5003,
-    "versionName":  "0.50.3",
+    "versionCode":  5100,
+    "versionName":  "0.51.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "656c6c13c117a3130812cd286b6fd81ae2e5189627fcfa7e5d1ba98b81996a13",
-    "size":  347561086,
+    "sha256":  "8a97cfa05e9b446b37052adf61264390324723d5bdcb1aa85e6fb13fd6e2dfcc",
+    "size":  391965828,
     "notes":  {
-                  "uk":  "Міста: кожен регіон має своє місто (додано 621 справжнє), і забудова більше не лишається нічиєю. Женева, Родос, Дубровник та інші стоять у своїх провінціях. Провінція з кількох регіонів зветься за тим, де живе найбільше людей. Виправлено назви регіонів Косова.",
-                  "en":  "Cities: every region has its own town (621 real ones added), so built-up land is no longer left without one. Geneva, Rhodes, Dubrovnik and others stand in their own provinces. A province made of several regions is named after the one most of its people live in. Names of Kosovo\u0027s regions corrected."
+                  "uk":  "Мапа більше не мерехтить: гори, ліси й міста спокійні на всіх висотах, а смужка між верхньою та нижньою картою зникла. Музика: 26 нових мелодій, окремо для сучасного світу й бронзової доби, для миру й для війни.",
+                  "en":  "The map no longer flickers: mountains, woods and cities stay calm at every height, and the stripe between the upper and lower map is gone. Music: 26 new tracks, separate ones for the modern world and the Bronze Age, for peace and for war."
               }
 }
