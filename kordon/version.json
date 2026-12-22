@@ -1,11 +1,11 @@
 {
-    "versionCode":  5200,
-    "versionName":  "0.52.0",
+    "versionCode":  5300,
+    "versionName":  "0.53.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "2d601aba23008f692f84bedd67db18bef634799630ae02b27ed7686edb96af66",
-    "size":  413121677,
+    "sha256":  "d92b024505a1cccea7d35d6c5b55234961b17e3f9b2ff81e6e26e75cf03f086d",
+    "size":  521870589,
     "notes":  {
-                  "uk":  "Екран завантаження: 61 справжня картина з усього світу, від давнини до 1940 року, поруч підпис із місцем, роком, автором і короткою історією. Українські тексти про війну й дипломатію виправлено: назви країн і числа тепер стоять правильно.",
-                  "en":  "Loading screen: 61 real paintings from all over the world, from antiquity to 1940, each with its place, year, painter and a short story. Ukrainian texts about war and diplomacy corrected."
+                  "uk":  "Музика: 100 записів, які написали й зіграли люди, майже 6 годин, усі без голосу; згенерованих пісень більше немає. Екран завантаження: глобус показує, де відбулася подія на картині, а кільце навколо нього заповнюється, поки вантажиться світ.",
+                  "en":  "Music: 100 recordings written and played by people, almost 6 hours, none with a voice; the generated tracks are gone. Loading screen: a globe shows where the scene in the painting took place, and the ring round it fills as the world loads."
               }
 }
