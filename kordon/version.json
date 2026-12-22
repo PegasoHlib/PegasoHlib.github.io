@@ -1,11 +1,11 @@
 {
-    "versionCode":  5002,
-    "versionName":  "0.50.2",
+    "versionCode":  5003,
+    "versionName":  "0.50.3",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "e5961c7068c41060a34c4585371a2457f25f06deafd79aa61f796806c2e2e470",
-    "size":  347496234,
+    "sha256":  "656c6c13c117a3130812cd286b6fd81ae2e5189627fcfa7e5d1ba98b81996a13",
+    "size":  347561086,
     "notes":  {
-                  "uk":  "Перевірено всю гру. Мова змінюється посеред гри без зупинки, рух двома пальцями більше не ріже провінцію, а збереження має запасну копію. Країни не здаються в перший день війни, столиці повертаються, міста не гальмують гру на Новий рік. Гори менше мерехтять. Коли твоєї країни не стало, гра про це каже.",
-                  "en":  "The whole game has been checked. Changing the language no longer stops a game, moving the map with two fingers no longer cuts a province, and your save has a spare copy. Countries do not give in on the first day of a war, lost capitals come back, and New Year no longer stalls the game. Mountains flicker less. The game now tells you when your country is no more."
+                  "uk":  "Міста: кожен регіон має своє місто (додано 621 справжнє), і забудова більше не лишається нічиєю. Женева, Родос, Дубровник та інші стоять у своїх провінціях. Провінція з кількох регіонів зветься за тим, де живе найбільше людей. Виправлено назви регіонів Косова.",
+                  "en":  "Cities: every region has its own town (621 real ones added), so built-up land is no longer left without one. Geneva, Rhodes, Dubrovnik and others stand in their own provinces. A province made of several regions is named after the one most of its people live in. Names of Kosovo\u0027s regions corrected."
               }
 }
