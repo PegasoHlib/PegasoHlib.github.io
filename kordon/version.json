@@ -1,11 +1,11 @@
 {
-    "versionCode":  5500,
-    "versionName":  "0.55.0",
+    "versionCode":  5600,
+    "versionName":  "0.56.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "652242f0c28b019cc50d36d0c50182f27944451b56193b1f88f6458d3e85827f",
-    "size":  389257097,
+    "sha256":  "97e02fcc04debcc550a97a80d005e7d7a98d94804c5931dc4d1072185379a62b",
+    "size":  399528040,
     "notes":  {
-                  "uk":  "Справжні дерева й заново зроблені міста, спокійні гори згори, вода без смужок. Гра малює менше зайвого, тож має йти легше. У налаштуваннях з\u0027явилася гучність музики й звуків, а в грі самі звуки.",
-                  "en":  "Real trees and cities made anew, calm mountains from high up, water without stripes. The game draws less that is not seen, so it should run lighter. Settings now have the volume of music and sounds, and the game has sounds."
+                  "uk":  "Міста стоять у 3D цілком, і видно це з більшої висоти. Земля більше не проступає крізь вулиці, а на пласкій мапі квартали тримаються разом. Уся мапа перевірена: нижні шари ніде не просвічують.",
+                  "en":  "Cities stand in 3D as a whole, and from higher up. The ground no longer shows through the streets, and on the flat map the quarters keep together. The whole map was checked: lower layers show through nowhere."
               }
 }
