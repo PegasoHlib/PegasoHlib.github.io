@@ -1,11 +1,11 @@
 {
-    "versionCode":  6101,
-    "versionName":  "0.61.1",
+    "versionCode":  6200,
+    "versionName":  "0.62.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "0a71cf8f8fbab55cfe9fcbbb5042c12dbcf693b00031f627d248e67f55ae6e30",
-    "size":  412094497,
+    "sha256":  "da2c0716ea6fdac411b1c5fb4a6e1a6f6ee7a275c0c95f0623906e2591a1db2c",
+    "size":  412156006,
     "notes":  {
-                  "uk":  "Кольори країн здалеку більше не мерехтять: маленькі озера зникають, коли віддаляєш мапу, і плавно з\u0027являються зблизька.",
-                  "en":  "The countries\u0027 colours no longer flicker from afar: small lakes fade out as you zoom away and come back closer in."
+                  "uk":  "Ліс можна вирубати й насадити. Найманці: 54 народи, кожен у своїх краях і роках. Таємні дії проти інших країн. Флот охороняє обози, що везуть їжу армії морем. Нові вигляди мапи: дороги й моря.",
+                  "en":  "Woods can be cut and planted. Mercenaries: 54 peoples, each in its own lands and years. Secret actions against other countries. Fleets escort the convoys that take food to an army by sea. New views of the map: roads and seas."
               }
 }
