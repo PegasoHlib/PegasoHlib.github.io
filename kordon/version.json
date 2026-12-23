@@ -1,11 +1,11 @@
 {
-    "versionCode":  6100,
-    "versionName":  "0.61.0",
+    "versionCode":  6101,
+    "versionName":  "0.61.1",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "4597ee07909f2540b704397ac86fda25e8247edeead6fd2f406c67bf22a315ac",
-    "size":  412092401,
+    "sha256":  "0a71cf8f8fbab55cfe9fcbbb5042c12dbcf693b00031f627d248e67f55ae6e30",
+    "size":  412094497,
     "notes":  {
-                  "uk":  "Стародавній світ: про далекі країни нічого не відомо, про сусідів і торгових партнерів приблизно. Сучасність: приблизно відомо про весь світ. Країни живуть самі: будують, заселяють землю, воюють і миряться. Провінції протестують і повстають, відкриття йдуть у чотирьох галузях. У армій є мораль, склад, обоз і їжа з міст, облоги тепер із кільцем і голодом. На морі пірати, протоки, канали й пора плавання. Також: вигляди мапи, хроніка, кілька ігор поруч, картини в меню. Виправлено падіння гри через текст на картці.",
-                  "en":  "Ancient world: nothing is known of far countries, neighbours and trade partners are known roughly. Today: the whole world is known roughly. Countries live by themselves: they build, settle, go to war and make peace. Provinces protest and rise, discoveries come in four branches. Armies have morale, kinds of soldiers, baggage and food from cities, sieges have a ring and hunger. The sea has pirates, straits, canals and a sailing season. Also: map views, a chronicle, several games side by side, paintings in the menu. Fixed: a crash caused by the text on a card."
+                  "uk":  "Кольори країн здалеку більше не мерехтять: маленькі озера зникають, коли віддаляєш мапу, і плавно з\u0027являються зблизька.",
+                  "en":  "The countries\u0027 colours no longer flicker from afar: small lakes fade out as you zoom away and come back closer in."
               }
 }
