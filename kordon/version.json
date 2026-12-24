@@ -1,11 +1,11 @@
 {
-    "versionCode":  6400,
-    "versionName":  "0.64.0",
+    "versionCode":  6800,
+    "versionName":  "0.68.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "1a52a5e2288e869fe2e985eece213a48d0749adb30f7a7a28cc861169dccd90f",
-    "size":  414576068,
+    "sha256":  "dd6a28fdfceb1baf2e2c2b88efe76afe04f3b2c7bff6b5cfa01044a2e2fb6eec",
+    "size":  425036856,
     "notes":  {
-                  "uk":  "Битви: загін можна поділити на скільки завгодно менших і кожному вибрати командира, зі свого штабу або з рядових. Командир їде до нового загону верхи. Генерал комп\u0027ютера тримає стрій і резерв, прикриває його лучниками, обходить з боків, чекає на висоті й відводить розбите військо; що кращий командир, то краще він це робить. Довший стрій охоплює коротший з боків, підйом угору втомлює, оточені без надії здаються.",
-                  "en":  "Battles: a unit can be split into any number of smaller ones, each with a commander you choose from your staff or from the ranks. The commander rides to the new unit. The computer\u0027s general keeps a line and a reserve, screens it with archers, goes round the flanks, waits on high ground and leads a beaten army away; the better the commander, the better he does it. A longer line wraps round a shorter one, climbing tires soldiers, and surrounded units without hope surrender."
+                  "uk":  "Чотири нові старти: 218 рік до н.е., 1096, 1648 (з Військом Запорозьким) і 1805. Кожен завантажується один раз, коли його обираєш уперше. Битви починаються просто з карти світу: у полі, під мурами міст і на морі. Є мушкети, гармати, вітрильники, козацькі чайки та звуки бою. Країни комп\u0027ютера мають свої цілі, готують війни й укладають договори. Додано віру, ідеології з революціями та залізниці, якими війська їдуть 300 км на день. Вкладку з картинами прибрано з меню.",
+                  "en":  "Four new starts: 218 BC, 1096, 1648 (with the Zaporozhian Host) and 1805. Each is downloaded once, when you first choose it. Battles begin right on the world map: in the field, under city walls and at sea. There are muskets, cannon, sailing ships, Cossack chaikas and the sounds of battle. The computer\u0027s countries have goals of their own, prepare wars and make treaties. Added: faith, ideologies with revolutions, and railways that carry armies 300 km a day. The paintings tab is gone from the menu."
               }
 }
