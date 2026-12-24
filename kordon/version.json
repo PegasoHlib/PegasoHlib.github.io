@@ -1,11 +1,11 @@
 {
-    "versionCode":  6800,
-    "versionName":  "0.68.0",
+    "versionCode":  7000,
+    "versionName":  "0.70.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "dd6a28fdfceb1baf2e2c2b88efe76afe04f3b2c7bff6b5cfa01044a2e2fb6eec",
-    "size":  425036856,
+    "sha256":  "f326ea906476cce7969cb5ebf7f10ca5b48846e8a0d241b14fb81ad28f2ae7d8",
+    "size":  464084724,
     "notes":  {
-                  "uk":  "Чотири нові старти: 218 рік до н.е., 1096, 1648 (з Військом Запорозьким) і 1805. Кожен завантажується один раз, коли його обираєш уперше. Битви починаються просто з карти світу: у полі, під мурами міст і на морі. Є мушкети, гармати, вітрильники, козацькі чайки та звуки бою. Країни комп\u0027ютера мають свої цілі, готують війни й укладають договори. Додано віру, ідеології з революціями та залізниці, якими війська їдуть 300 км на день. Вкладку з картинами прибрано з меню.",
-                  "en":  "Four new starts: 218 BC, 1096, 1648 (with the Zaporozhian Host) and 1805. Each is downloaded once, when you first choose it. Battles begin right on the world map: in the field, under city walls and at sea. There are muskets, cannon, sailing ships, Cossack chaikas and the sounds of battle. The computer\u0027s countries have goals of their own, prepare wars and make treaties. Added: faith, ideologies with revolutions, and railways that carry armies 300 km a day. The paintings tab is gone from the menu."
+                  "uk":  "Новий старт: Перша світова війна, 1914. Кораблі коштують стільки, скільки у своїй епосі, і на купівлю, і на утримання, а флоти на початку гри близькі до справжніх. Збереження на найбільшій карті більше не зависають під час відкриття. Дані про населення й відкриття країн в усіх стартах перевірено. Армія на карті тепер один якісний солдат. Великі війни рахуються швидше. Старти минулих епох один раз завантажаться заново.",
+                  "en":  "A new start: the Great War, 1914. Ships cost what they did in their age, to buy and to keep, and the navies at the start are close to the real ones. Saved games on the largest map no longer freeze when opened. The population and discoveries of the countries are checked in every start. An army on the map is now one detailed soldier. Great wars are worked out faster. The starts of the past download once more."
               }
 }
