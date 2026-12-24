@@ -1,11 +1,11 @@
 {
-    "versionCode":  6300,
-    "versionName":  "0.63.0",
+    "versionCode":  6400,
+    "versionName":  "0.64.0",
     "apk":  "https://github.com/PegasoHlib/PegasoHlib.github.io/releases/download/kordon/Kordon.apk",
-    "sha256":  "141e379af9086d27d8b7d76aaf75475ad35e2a8ca0fc810e045e8e38bd16bc64",
-    "size":  414542165,
+    "sha256":  "1a52a5e2288e869fe2e985eece213a48d0749adb30f7a7a28cc861169dccd90f",
+    "size":  414576068,
     "notes":  {
-                  "uk":  "Перші битви у 3D. У меню «Битва»: Мегіддо, Кадеш і рівні сили на будь-якому місці мапи світу. Поле 8×8 км зроблене з того, що сота про себе знає: рельєф, річки, ліс, поля, місто, пора року. Є пауза й чотири швидкості. Діють дощ, багно, сніг, туман, вітер, спека й темрява. Загони мають мораль, втому, командирів, ховаються в лісі, обоз підвозить стріли.",
-                  "en":  "The first battles in 3D. «Battle» in the menu: Megiddo, Kadesh and even forces at any place of the world map. The field is 8×8 km, made of what the cell of the map knows: relief, rivers, woods, fields, the city, the season. There is a pause and four speeds. Rain, mud, snow, fog, wind, heat and darkness count. Units have morale, weariness and leaders, hide in woods, and the baggage brings arrows."
+                  "uk":  "Битви: загін можна поділити на скільки завгодно менших і кожному вибрати командира, зі свого штабу або з рядових. Командир їде до нового загону верхи. Генерал комп\u0027ютера тримає стрій і резерв, прикриває його лучниками, обходить з боків, чекає на висоті й відводить розбите військо; що кращий командир, то краще він це робить. Довший стрій охоплює коротший з боків, підйом угору втомлює, оточені без надії здаються.",
+                  "en":  "Battles: a unit can be split into any number of smaller ones, each with a commander you choose from your staff or from the ranks. The commander rides to the new unit. The computer\u0027s general keeps a line and a reserve, screens it with archers, goes round the flanks, waits on high ground and leads a beaten army away; the better the commander, the better he does it. A longer line wraps round a shorter one, climbing tires soldiers, and surrounded units without hope surrender."
               }
 }
