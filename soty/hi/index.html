@@ -39,6 +39,7 @@
 <link rel="alternate" hreflang="sv" href="https://pegasohlib.com/soty/sv/">
 <link rel="alternate" hreflang="tr" href="https://pegasohlib.com/soty/tr/">
 <link rel="alternate" hreflang="ar" href="https://pegasohlib.com/soty/ar/">
+<link rel="alternate" hreflang="fa" href="https://pegasohlib.com/soty/fa/">
 <link rel="alternate" hreflang="hi" href="https://pegasohlib.com/soty/hi/">
 <link rel="alternate" hreflang="id" href="https://pegasohlib.com/soty/id/">
 <link rel="alternate" hreflang="vi" href="https://pegasohlib.com/soty/vi/">
@@ -72,10 +73,10 @@ h2.eyebrow{font-family:inherit}
 :root:lang(zh) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Hiragino Sans GB","Source Han Sans SC",sans-serif;line-height:1.3;letter-spacing:0}
 :root:lang(zh-Hant) body{font-family:Onest,"PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC","Source Han Sans TC",system-ui,sans-serif}
 :root:lang(zh-Hant) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC","Source Han Sans TC",sans-serif}
-:root:lang(ar) body{font-family:Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;line-height:1.75}
-:root:lang(ar) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",sans-serif;line-height:1.45}
-:root:lang(ar) *{letter-spacing:0!important}
-:root:is(:lang(hi),:lang(zh),:lang(ar)) :is(h1,h2,h3){hyphens:manual}
+:root:is(:lang(ar),:lang(fa)) body{font-family:Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;line-height:1.75}
+:root:is(:lang(ar),:lang(fa)) :is(h1,h2,.display,.card.app h3){font-family:Unbounded,Onest,"Noto Sans Arabic","Segoe UI","Geeza Pro",Tahoma,"Noto Naskh Arabic",sans-serif;line-height:1.45}
+:root:is(:lang(ar),:lang(fa)) *{letter-spacing:0!important}
+:root:is(:lang(hi),:lang(zh),:lang(ar),:lang(fa)) :is(h1,h2,h3){hyphens:manual}
 :root:is(:lang(kk),:lang(ky)) :is(h2.display,.app+h1,h1.ext){font-family:Onest,system-ui,sans-serif}
 [dir=rtl] .ic.flip{transform:scaleX(-1)}
 [dir=rtl] .ic.flip.down{transform:rotate(90deg)}
@@ -148,7 +149,7 @@ main{max-width:960px}
 .showtext h2{font-size:clamp(22px,4.6vw,30px);margin:0;line-height:1.2}
 .showtext p{margin:8px 0 0;color:rgba(255,255,255,.75)}
 .show a{color:var(--panel-ic)}
-.widgets{display:grid;grid-template-columns:1.05fr 1fr;grid-template-areas:"today week" "today plan";gap:16px;max-width:780px;margin:0 auto;align-items:start}
+.widgets{display:grid;grid-template-columns:1.35fr 1fr;grid-template-areas:"today week" "today plan";gap:16px;max-width:780px;margin:0 auto;align-items:start}
 .w{min-width:0}
 .w img{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 28px rgba(0,0,0,.35))}
 .w.today{grid-area:today}.w.week{grid-area:week}.w.plan{grid-area:plan}
@@ -229,7 +230,7 @@ main{max-width:960px}
   <a class="home" href="../hi/"><img src="../icon.svg?v=53ab147d" alt="" width="32" height="32"><span>SOTY: Honeycomb Kingdoms</span></a>
   
   <label class="lang"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/></svg><span class="sr" id="langlabel">भाषा</span>
-    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/soty/">English</option><option value="uk" lang="uk" data-url="/soty/uk/">Українська</option><option value="es" lang="es" data-url="/soty/es/">Español</option><option value="pt" lang="pt" data-url="/soty/pt/">Português</option><option value="pt-BR" lang="pt-BR" data-url="/soty/pt-BR/">Português (Brasil)</option><option value="fr" lang="fr" data-url="/soty/fr/">Français</option><option value="de" lang="de" data-url="/soty/de/">Deutsch</option><option value="nl" lang="nl" data-url="/soty/nl/">Nederlands</option><option value="it" lang="it" data-url="/soty/it/">Italiano</option><option value="pl" lang="pl" data-url="/soty/pl/">Polski</option><option value="cs" lang="cs" data-url="/soty/cs/">Čeština</option><option value="sk" lang="sk" data-url="/soty/sk/">Slovenčina</option><option value="ro" lang="ro" data-url="/soty/ro/">Română</option><option value="da" lang="da" data-url="/soty/da/">Dansk</option><option value="sv" lang="sv" data-url="/soty/sv/">Svenska</option><option value="tr" lang="tr" data-url="/soty/tr/">Türkçe</option><option value="ar" lang="ar" data-url="/soty/ar/">العربية</option><option value="hi" lang="hi" data-url="/soty/hi/" selected>हिन्दी</option><option value="id" lang="id" data-url="/soty/id/">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/soty/vi/">Tiếng Việt</option><option value="th" lang="th" data-url="/soty/th/">ไทย</option><option value="zh" lang="zh" data-url="/soty/zh/">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/soty/zh-Hant/">繁體中文</option><option value="ko" lang="ko" data-url="/soty/ko/">한국어</option><option value="ja" lang="ja" data-url="/soty/ja/">日本語</option><option value="kk" lang="kk" data-url="/soty/kk/">Қазақша</option><option value="ky" lang="ky" data-url="/soty/ky/">Кыргызча</option><option value="be" lang="be" data-url="/soty/be/">Беларуская</option><option value="bg" lang="bg" data-url="/soty/bg/">Български</option><option value="ru" lang="ru" data-url="/soty/ru/">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+    <select id="lang" aria-labelledby="langlabel"><option value="en" lang="en" data-url="/soty/">English</option><option value="uk" lang="uk" data-url="/soty/uk/">Українська</option><option value="es" lang="es" data-url="/soty/es/">Español</option><option value="pt" lang="pt" data-url="/soty/pt/">Português</option><option value="pt-BR" lang="pt-BR" data-url="/soty/pt-BR/">Português (Brasil)</option><option value="fr" lang="fr" data-url="/soty/fr/">Français</option><option value="de" lang="de" data-url="/soty/de/">Deutsch</option><option value="nl" lang="nl" data-url="/soty/nl/">Nederlands</option><option value="it" lang="it" data-url="/soty/it/">Italiano</option><option value="pl" lang="pl" data-url="/soty/pl/">Polski</option><option value="cs" lang="cs" data-url="/soty/cs/">Čeština</option><option value="sk" lang="sk" data-url="/soty/sk/">Slovenčina</option><option value="ro" lang="ro" data-url="/soty/ro/">Română</option><option value="da" lang="da" data-url="/soty/da/">Dansk</option><option value="sv" lang="sv" data-url="/soty/sv/">Svenska</option><option value="tr" lang="tr" data-url="/soty/tr/">Türkçe</option><option value="ar" lang="ar" data-url="/soty/ar/">العربية</option><option value="fa" lang="fa" data-url="/soty/fa/">فارسی</option><option value="hi" lang="hi" data-url="/soty/hi/" selected>हिन्दी</option><option value="id" lang="id" data-url="/soty/id/">Bahasa Indonesia</option><option value="vi" lang="vi" data-url="/soty/vi/">Tiếng Việt</option><option value="th" lang="th" data-url="/soty/th/">ไทย</option><option value="zh" lang="zh" data-url="/soty/zh/">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-url="/soty/zh-Hant/">繁體中文</option><option value="ko" lang="ko" data-url="/soty/ko/">한국어</option><option value="ja" lang="ja" data-url="/soty/ja/">日本語</option><option value="kk" lang="kk" data-url="/soty/kk/">Қазақша</option><option value="ky" lang="ky" data-url="/soty/ky/">Кыргызча</option><option value="be" lang="be" data-url="/soty/be/">Беларуская</option><option value="bg" lang="bg" data-url="/soty/bg/">Български</option><option value="ru" lang="ru" data-url="/soty/ru/">Русский</option></select><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
   </label>
   <button class="theme" id="theme" type="button"></button>
 </div></div>
